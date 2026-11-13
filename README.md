@@ -1,6 +1,8 @@
 <h1>TEV IV · Oblivion Remastered</h1>
 <p>A private archive of <i>The Elder Scrolls IV: Oblivion Remastered</i>, Steam build <code>19115871</code>, prepared for Unreal Engine porting.</p>
 
+<p><a href="catalog/README.md"><strong>Browse collections</strong></a> · <a href="index.html">HTML index</a> · <a href="https://github.com/kazooie64/tev4-remue/releases">Private archive volumes</a></p>
+
 <table>
 <tr><th align="left">Collection</th><th align="left">What you can pull</th></tr>
 <tr><td>Native code</td><td>Ghidra pseudocode, assembly fallbacks, engine callbacks and saved analysis projects for 67 modules.</td></tr>
@@ -9,3 +11,8 @@
 </table>
 
 <p>The archive preserves the retail files and decompiler output. Editor-only Blueprint graphs and original C++ source text were stripped during the build.</p>
+
+<h2>Find a part</h2>
+<p>In a clone with Python 3.11+, run the command below and open the local address it prints. Search 14,444,185 titles across 269 types, then use <b>Copy get</b> to retrieve an item. Downloads use your existing GitHub CLI sign-in.</p>
+<pre><code>python tools/parts.py serve</code></pre>
+<p>For terminal search, use <code>python tools/parts.py search SetStage</code>. For the complete offline tree, use <code>python tools/parts.py restore archive</code>. The <a href="catalog/volumes.json">release manifest</a> records filenames, volumes, sizes and SHA-256 checksums.</p>

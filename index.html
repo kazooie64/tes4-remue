@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Archive index · Oblivion Remastered</title>
+<style>
+:root{color-scheme:light;--paper:#f6f5ee;--ink:#192d26;--muted:#52645a;--line:#c9cec2;--green:#215b45;--accent:#b35e34;font:16px/1.45 "Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink)} a{color:var(--green);text-underline-offset:.22em}
+header{background:var(--ink);color:#eef2e7}.top,main{width:min(1160px,calc(100% - 64px));margin:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:62px}.wordmark{font:600 14px/1.2 ui-monospace,Consolas,monospace;letter-spacing:.06em}.top a{color:#ebede3;font-size:.87rem}
+main{padding:48px 0 64px}.intro{border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:26px}.build{font:12px/1.4 ui-monospace,Consolas,monospace;color:var(--muted)}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400}h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.02;letter-spacing:-.055em;margin:12px 0 9px}.intro p{margin:0;color:var(--muted)}
+.controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,26%);gap:14px;align-items:end}label{display:grid;gap:5px;font-size:.78rem;font-weight:650;color:var(--muted)}
+input,select,button{font:inherit}input,select{line-height:1.4;border:1px solid #939e93;background:#fffefa;color:var(--ink);border-radius:4px;padding:10px 12px;min-width:0;width:100%;font-size:1rem}
+button{cursor:pointer;border:1px solid #aab4a7;background:#fcfcf7;color:var(--ink);border-radius:4px;padding:6px 11px}button:hover{border-color:var(--green);background:#edf2e9}button:disabled{cursor:default;opacity:.45} :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.tabs{display:flex;gap:20px;border-bottom:1px solid var(--line);margin:22px 0 0}.tabs button{border:0;border-radius:0;border-bottom:3px solid transparent;background:none;padding:8px 0;color:var(--muted)}.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--green);font-weight:650}.status{font-size:.83rem;color:var(--muted);margin:14px 0;min-height:1.3rem}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{display:flex;flex-direction:column;justify-content:space-between;align-items:start;min-height:150px;padding:18px 18px 14px;border:1px solid var(--line);border-radius:5px;background:#fffef8}.card h2{font-size:1.35rem;line-height:1.1;margin:0 0 9px}.card p{font-size:.89rem;color:var(--muted);margin:0 0 14px}.card small{font:12px/1.5 ui-monospace,Consolas,monospace;color:var(--green)}.card button{padding:4px 8px;font-size:.85rem}.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%}
+.result{padding:12px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:155px 1fr auto;gap:14px;align-items:start}.result strong{display:block;overflow-wrap:anywhere}.result small,.result code{display:block;font-size:.77rem;color:var(--muted);overflow-wrap:anywhere}.type{color:var(--green);font-size:.85rem}.result button{font-size:.8rem;white-space:nowrap}
+details{border-top:1px solid var(--line);padding-top:15px;margin-top:26px}summary{cursor:pointer;color:var(--green)}code,pre{font-family:ui-monospace,Consolas,monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#ecede5;padding:14px;border-radius:4px;color:var(--ink);font-size:.85rem}#more{margin-top:14px}[hidden]{display:none!important}
+@media(max-width:760px){.top,main{width:calc(100% - 36px)}main{padding-top:32px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.result{grid-template-columns:1fr auto;gap:4px 10px}.type{grid-column:1}.result .identity{grid-column:1}.result button{grid-column:2;grid-row:1/3}}
+@media(max-width:520px){.controls,.grid{grid-template-columns:1fr}.top{min-height:52px}.card{min-height:108px}h1{font-size:2.8rem}.tabs{gap:18px}.top,main{width:calc(100% - 30px)}}
+</style>
+</head>
+<body>
+<header><div class="top"><span class="wordmark">TEV IV / REMUE</span><a href="https://github.com/kazooie64/tev4-remue">Private repository</a></div></header>
+<main>
+  <div class="intro"><span class="build">Steam build 19115871</span><h1>Archive index</h1><p>The Elder Scrolls IV: Oblivion Remastered</p></div>
+  <div class="controls"><label>Search<input id="query" type="search" placeholder="Mesh, quest, SetStage…" autocomplete="off"></label><label>Type<select id="type"><option value="">All types</option></select></label></div>
+  <div class="tabs" aria-label="Search scope"><button id="collections" aria-pressed="true">Collections</button><button id="items" aria-pressed="false">Individual items</button></div>
+  <p class="status" id="status" aria-live="polite"></p>
+  <div id="results" class="grid"></div><button id="more" hidden>Load more</button>
+  <details id="instructions"><summary>Open the full index and retrieve a part</summary>
+    <p>Run this from the cloned repository, then open the local address printed in the terminal.</p>
+    <pre>python tools/parts.py serve</pre>
+    <p>The item search can copy an exact retrieval command. GitHub CLI uses your existing access to download the required private volumes. Set <code>TEV4_ARCHIVE</code> to a restored archive to read its files locally.</p>
+  </details>
+  <noscript><p>Use <code>python tools/parts.py search "quest"</code> to search titles in a terminal.</p></noscript>
+</main>
+<script>
+"use strict";
+const data=[
+["Static meshes","Parts","Static mesh","27,675 GLBs","Geometry, triangle indices, UVs and material slots.","geometry models architecture props scenery gltf"],
+["Skinned meshes","Parts","Skinned mesh","2,661 GLBs","Character and equipment geometry with skin weights and bind poses.","characters armor armour clothing weapons rigged gltf"],
+["Textures","Parts","Texture","16,426 DDS files","Cooked texture surfaces, including tiled virtual textures.","materials diffuse normals surfaces images"],
+["Bone animations","Parts","Bone animation","3,936 GLBs","Playable clips with named bones and reference hierarchies.","animation motion clips movement poses gltf"],
+["Audio","Parts","Audio","100,000 WAVs","Decoded Wwise audio from the remaster.","music dialogue sound speech effects pcm"],
+["Native functions","Native code","Native function","1,029,707 bodies","Addressed pseudocode from the game executable and its libraries.","C C++ Ghidra binary module methods source"],
+["Assembly fallbacks","Native code","Native assembly","84 listings","Instructions and p-code for entries that yielded no pseudocode.","machine code disassembly opcodes"],
+["Script commands","Native code","Script command","371 commands","Gameplay command descriptors and native callback addresses.","SetStage GetStage GetDistance scripts dispatch opcodes"],
+["C++ types","Native code","C++ type","2,142 descriptors","Runtime type names for actors, quests and engine classes.","RTTI class native virtual tables TESPackage"],
+["Blueprint bytecode","Game data","Blueprint bytecode","9,886 functions","Decoded Kismet expressions and their package identities.","visual scripting Unreal blueprint opcodes functions"],
+["Quests","Game data","Quest","Quest records","Quest definitions, stages, conditions and scripts.","objectives questlines SE38 journal log stages"],
+["NPCs and schedules","Game data","NPC","Actors and packages","Character definitions and ordered AI package links.","NPC actor schedule sleep hours AI AloysBincal"],
+["AI packages","Game data","AI package","Gameplay records","Schedules, durations and conditions that select actor behavior.","npc AI patrol sleep activity schedule"],
+["Worlds and maps","Game data","World","15,689 maps","Cooked world identities and their package and level references.","worldspace umap level cell streaming placements"],
+["Materials","Game data","MaterialInstanceConstant","41,693 instances","Material instances and named overrides for scalar, vector and texture parameters.","material shader texture rendering"],
+["Legacy meshes","Parts","Legacy mesh","9,574 GLBs","Converted geometry from the Bethesda archives.","nif classic models furniture creatures"],
+["Legacy textures","Parts","Legacy texture","19,170 PNGs","Converted textures keyed to their original archive paths.","image legacy meshes skins"],
+["Legacy audio","Parts","Legacy audio","96,028 WAVs","Decoded speech, music and effects from the Bethesda layer.","dialog lines classic sound"],
+["Source snapshot","Source files","Retail file","340 files","The byte-verified Windows release that the archive was built from.","original installed disk files input binaries"],
+["Unreal asset registry","Game data","Unreal script object","46,366 script objects","Global Unreal script names and their outer and class references.","registry native classes package resolution"],
+["Cooked package chunks","Game data","IoStore chunk","485,270 chunks","Chunk IDs and metadata for the main and global containers.","uasset umap IoStore Zen bulk offset"],
+["Mapped objects","Game data","Unreal object","9,716,288 objects","Named properties for materials, world actors and serialized subobjects.","component box trigger collision actor transforms object fields schema"],
+["BSA members","Source files","BSA member","272,990 members","Original Bethesda archive members, accessible by file path and ordinal.","Bethesda classic resources bsa voice meshes"],
+["Shaders","Native code","Shader assembly","10,978 entries","Named legacy shader records and recovered assembly.","graphics vertex pixel D3D9 program"],
+["Cinematics","Parts","Movie","MP4 viewing copies","Local viewing copies of the shipped pre-rendered video.","movie video intro trailer media"]
+];
+const $=id=>document.getElementById(id), q=$("query"), select=$("type"), list=$("results"), status=$("status");
+const local=/^https?:$/.test(location.protocol) && ["127.0.0.1","localhost"].includes(location.hostname);
+const state={mode:"collections",types:null,request:0,rows:[],offset:0,more:false};
+let timer;
+const words=s=>s.toLowerCase().split(/\s+/).filter(Boolean);
+function el(tag,txt,cls){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e}
+function choices(){const prev=select.value;select.replaceChildren(new Option("All types",""));const values=state.mode==="items"?Object.keys(state.types||{}):[...new Set(data.map(x=>x[1]))];values.sort().forEach(x=>select.add(new Option(x,x)));if(values.includes(prev))select.value=prev;}
+function switchMode(mode,type){state.mode=mode;state.request++;q.value="";select.value="";choices();if(type)select.value=type;["collections","items"].forEach(id=>$(id).setAttribute("aria-pressed",String(mode===id)));render();}
+function instructions(){const d=$("instructions");d.open=true;d.scrollIntoView({block:"nearest"});}
+function collections(){const query=words(q.value);list.className="grid";list.replaceChildren();$("more").hidden=true;
+ const found=data.filter(x=>(!select.value||x[1]===select.value)&&query.every(t=>x.join(" ").toLowerCase().includes(t)));
+ status.textContent=found.length?found.length+" collections":"No matching collections. Try another title or type.";
+ for(const [name,group,type,count,desc] of found){const card=el("article",null,"card");const body=el("div");body.append(el("h2",name),el("p",desc));const foot=el("div",null,"foot");foot.append(el("small",count));const b=el("button","Browse");b.setAttribute("aria-label","Browse "+name);b.onclick=()=>{if(local&&state.types)switchMode("items",type);else{switchMode("items",type);instructions();}};foot.append(b);card.append(body,foot);list.append(card);}
+}
+const pyShell=s=>"'"+String(s).replaceAll("'","''")+"'";
+function pathOutput(r){if(r.kind==="file")return r.key.split("/").pop();if(r.kind==="native")return "function."+(r.type==="Native function"?"c":r.type==="Native assembly"?"asm":"json");if(r.kind==="bsa")return r.title.split("/").pop();if(r.kind==="shader")return "shader.asm";if(r.kind==="script")return "script.txt";return "part.json";}
+function showRow(r){const line=el("article",null,"result");line.append(el("span",r.type,"type"));const id=el("div",null,"identity");id.append(el("strong",r.title),el("small",r.hint),el("code",r.key));const b=el("button","Copy get");b.setAttribute("aria-label","Copy retrieval command for "+r.title);
+ b.onclick=async()=>{const cmd="python tools/parts.py get "+pyShell(r.kind)+" "+pyShell(r.key)+" --out "+pyShell(pathOutput(r));try{await navigator.clipboard.writeText(cmd);b.textContent="Copied";}catch{const code=el("pre",cmd);id.append(code);const range=document.createRange();range.selectNodeContents(code);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);b.textContent="Select command";}};
+ line.append(id,b);list.append(line);}
+async function items(append=false){const request=++state.request;list.className="";if(!append){state.offset=0;state.rows=[];list.replaceChildren();}else{$("more").disabled=true;}
+ if(!state.types){status.textContent="Run the local index to search individual items.";instructions();$("more").hidden=true;return;}
+ status.textContent="Searching…";
+ try{const p=new URLSearchParams({q:q.value,type:select.value,offset:String(state.offset),limit:"35"});const response=await fetch("/api/search?"+p);if(!response.ok)throw Error("Search returned "+response.status);const v=await response.json();if(request!==state.request)return;
+ for(const r of v.items)showRow(r);state.rows.push(...v.items);state.offset=state.rows.length;state.more=v.more;
+ status.textContent=state.rows.length?(state.rows.length.toLocaleString()+" results shown"+(v.more?" · More available":"")):"No matching items. Try another title or type.";
+ $("more").hidden=!v.more;$("more").disabled=false;
+ }catch(e){if(request===state.request){status.textContent="Could not read the local title index. "+e.message;$("more").hidden=true;}}}
+function render(){clearTimeout(timer);if(state.mode==="collections")collections();else items();}
+q.addEventListener("input",()=>{state.request++;clearTimeout(timer);timer=setTimeout(render,130)});select.onchange=render;
+$("collections").onclick=()=>switchMode("collections");$("items").onclick=()=>switchMode("items");$("more").onclick=()=>items(true);
+choices();collections();
+if(local){fetch("/api/types").then(r=>r.ok?r.json():null).then(t=>{if(t){state.types=t;if(state.mode==="items"){choices();items();}}}).catch(()=>{});}
+</script>
+</body></html>
