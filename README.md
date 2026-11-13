@@ -13,6 +13,6 @@
 <p>The archive preserves the retail files and decompiler output. Editor-only Blueprint graphs and original C++ source text were stripped during the build.</p>
 
 <h2>Find a part</h2>
-<p>In a clone with Python 3.11+, run the command below and open the local address it prints. Search 14,444,185 titles across 269 types, then use <b>Copy get</b> to retrieve an item. Downloads use your existing GitHub CLI sign-in.</p>
+<p>Open <code>index.html</code> in a clone and select its <code>catalog</code> folder, or start the faster Python 3.11+ index below. Search 14,444,185 titles across 269 types, then use <b>Copy get</b> to retrieve an item. Downloads use your existing GitHub CLI sign-in.</p>
 <pre><code>python tools/parts.py serve</code></pre>
 <p>For terminal search, use <code>python tools/parts.py search SetStage</code>. For the complete offline tree, use <code>python tools/parts.py restore archive</code>. The <a href="catalog/volumes.json">release manifest</a> records filenames, volumes, sizes and SHA-256 checksums.</p>

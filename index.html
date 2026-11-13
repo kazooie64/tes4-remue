@@ -28,6 +28,7 @@ details{border-top:1px solid var(--line);padding-top:15px;margin-top:26px}summar
   <div class="intro"><span class="build">Steam build 19115871</span><h1>Archive index</h1><p>The Elder Scrolls IV: Oblivion Remastered</p></div>
   <div class="controls"><label>Search<input id="query" type="search" placeholder="Mesh, quest, SetStage…" autocomplete="off"></label><label>Type<select id="type"><option value="">All types</option></select></label></div>
   <div class="tabs" aria-label="Search scope"><button id="collections" aria-pressed="true">Collections</button><button id="items" aria-pressed="false">Individual items</button></div>
+  <div id="folder-panel" hidden><p>Open the clone’s <code>catalog</code> folder to search individual items directly in this browser.</p><label>Local catalog folder<input type="file" id="folder" webkitdirectory multiple></label></div>
   <p class="status" id="status" aria-live="polite"></p>
   <div id="results" class="grid"></div><button id="more" hidden>Load more</button>
   <details id="instructions"><summary>Open the full index and retrieve a part</summary>
@@ -68,17 +69,17 @@ const data=[
 ];
 const $=id=>document.getElementById(id), q=$("query"), select=$("type"), list=$("results"), status=$("status");
 const local=/^https?:$/.test(location.protocol) && ["127.0.0.1","localhost"].includes(location.hostname);
-const state={mode:"collections",types:null,request:0,rows:[],offset:0,more:false};
+const state={mode:"collections",types:null,request:0,rows:[],offset:0,more:false,source:null};
 let timer;
 const words=s=>s.toLowerCase().split(/\s+/).filter(Boolean);
 function el(tag,txt,cls){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e}
 function choices(){const prev=select.value;select.replaceChildren(new Option("All types",""));const values=state.mode==="items"?Object.keys(state.types||{}):[...new Set(data.map(x=>x[1]))];values.sort().forEach(x=>select.add(new Option(x,x)));if(values.includes(prev))select.value=prev;}
-function switchMode(mode,type){state.mode=mode;state.request++;q.value="";select.value="";choices();if(type)select.value=type;["collections","items"].forEach(id=>$(id).setAttribute("aria-pressed",String(mode===id)));render();}
-function instructions(){const d=$("instructions");d.open=true;d.scrollIntoView({block:"nearest"});}
+let desiredType="";
+function switchMode(mode,type){state.mode=mode;state.request++;q.value="";select.value="";desiredType=type||"";choices();if(type)select.value=type;["collections","items"].forEach(id=>$(id).setAttribute("aria-pressed",String(mode===id)));$("folder-panel").hidden=mode!=="items"||!!state.types;render();}
 function collections(){const query=words(q.value);list.className="grid";list.replaceChildren();$("more").hidden=true;
  const found=data.filter(x=>(!select.value||x[1]===select.value)&&query.every(t=>x.join(" ").toLowerCase().includes(t)));
  status.textContent=found.length?found.length+" collections":"No matching collections. Try another title or type.";
- for(const [name,group,type,count,desc] of found){const card=el("article",null,"card");const body=el("div");body.append(el("h2",name),el("p",desc));const foot=el("div",null,"foot");foot.append(el("small",count));const b=el("button","Browse");b.setAttribute("aria-label","Browse "+name);b.onclick=()=>{if(local&&state.types)switchMode("items",type);else{switchMode("items",type);instructions();}};foot.append(b);card.append(body,foot);list.append(card);}
+ for(const [name,group,type,count,desc] of found){const card=el("article",null,"card");const body=el("div");body.append(el("h2",name),el("p",desc));const foot=el("div",null,"foot");foot.append(el("small",count));const b=el("button","Browse");b.setAttribute("aria-label","Browse "+name);b.onclick=()=>switchMode("items",type);foot.append(b);card.append(body,foot);list.append(card);}
 }
 const pyShell=s=>"'"+String(s).replaceAll("'","''")+"'";
 function pathOutput(r){if(r.kind==="file")return r.key.split("/").pop();if(r.kind==="native")return "function."+(r.type==="Native function"?"c":r.type==="Native assembly"?"asm":"json");if(r.kind==="bsa")return r.title.split("/").pop();if(r.kind==="shader")return "shader.asm";if(r.kind==="script")return "script.txt";return "part.json";}
@@ -86,9 +87,9 @@ function showRow(r){const line=el("article",null,"result");line.append(el("span"
  b.onclick=async()=>{const cmd="python tools/parts.py get "+pyShell(r.kind)+" "+pyShell(r.key)+" --out "+pyShell(pathOutput(r));try{await navigator.clipboard.writeText(cmd);b.textContent="Copied";}catch{const code=el("pre",cmd);id.append(code);const range=document.createRange();range.selectNodeContents(code);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);b.textContent="Select command";}};
  line.append(id,b);list.append(line);}
 async function items(append=false){const request=++state.request;list.className="";if(!append){state.offset=0;state.rows=[];list.replaceChildren();}else{$("more").disabled=true;}
- if(!state.types){status.textContent="Run the local index to search individual items.";instructions();$("more").hidden=true;return;}
+ if(!state.types){status.textContent="Choose the catalog folder above, or start the local index with Python.";$("more").hidden=true;return;}
  status.textContent="Searching…";
- try{const p=new URLSearchParams({q:q.value,type:select.value,offset:String(state.offset),limit:"35"});const response=await fetch("/api/search?"+p);if(!response.ok)throw Error("Search returned "+response.status);const v=await response.json();if(request!==state.request)return;
+ try{let v;if(state.source){v=await fileSearch(q.value,select.value,state.offset,request);}else{const p=new URLSearchParams({q:q.value,type:select.value,offset:String(state.offset),limit:"35"});const response=await fetch("/api/search?"+p);if(!response.ok)throw Error("Search returned "+response.status);v=await response.json();}if(request!==state.request)return;
  for(const r of v.items)showRow(r);state.rows.push(...v.items);state.offset=state.rows.length;state.more=v.more;
  status.textContent=state.rows.length?(state.rows.length.toLocaleString()+" results shown"+(v.more?" · More available":"")):"No matching items. Try another title or type.";
  $("more").hidden=!v.more;$("more").disabled=false;
@@ -97,6 +98,35 @@ function render(){clearTimeout(timer);if(state.mode==="collections")collections(
 q.addEventListener("input",()=>{state.request++;clearTimeout(timer);timer=setTimeout(render,130)});select.onchange=render;
 $("collections").onclick=()=>switchMode("collections");$("items").onclick=()=>switchMode("items");$("more").onclick=()=>items(true);
 choices();collections();
-if(local){fetch("/api/types").then(r=>r.ok?r.json():null).then(t=>{if(t){state.types=t;if(state.mode==="items"){choices();items();}}}).catch(()=>{});}
+if(local){fetch("/api/types").then(r=>r.ok?r.json():null).then(t=>{if(t){state.types=t;if(state.mode==="items"){$("folder-panel").hidden=true;choices();select.value=desiredType;items();}}}).catch(()=>{});}
+async function* scanFiles(query,type,ticket){
+ const terms=words(query),meta=state.source.meta,filter=type?meta.labels.indexOf(type):-1;
+ for(const chunk of meta.chunks){if(ticket!==sequence)return;
+   const packed=state.source.files.get(chunk.path);
+   const raw=await new Response(packed.stream().pipeThrough(new DecompressionStream("gzip"))).text();
+   const lines=raw.trimEnd().split("\n");
+   if(lines.length!==chunk.rows)throw Error("Invalid title shard "+chunk.path);
+   for(const line of lines){const row=JSON.parse(line);if(filter>=0&&row[0]!==filter)continue;
+     const r={type:meta.labels[row[0]],title:row[1],hint:row[2],kind:meta.kinds[row[3]],key:row[4]};
+     const hay=[r.title,r.hint,r.type,r.key].join(" ").toLowerCase();if(terms.every(t=>hay.includes(t)))yield r;
+   }
+ }
+}
+let iterator=null, held=null, activeQuery="",sequence=null;
+async function fileSearch(query,type,offset,request){
+ const key=JSON.stringify([query,type]);if(!offset||key!==activeQuery){sequence={};iterator=scanFiles(query,type,sequence);activeQuery=key;held=null;}
+ const mine=iterator;const rows=held?[held]:[];held=null;
+ while(rows.length<36){if(request!==state.request)return {items:[],more:false};const v=await mine.next();if(v.done)break;rows.push(v.value);}
+ if(rows.length>35)held=rows.pop();
+ return {items:rows,more:held!==null};
+}
+$("folder").addEventListener("change",async ev=>{
+ try{const all=new Map();for(const f of ev.target.files)all.set(f.webkitRelativePath.split("/").slice(1).join("/"),f);
+ const index=all.get("index.json");if(!index)throw Error("Choose the catalog folder that contains index.json.");
+ const meta=JSON.parse(await index.text());if(meta.build!==19115871||!Array.isArray(meta.chunks)||meta.chunks.some(x=>!all.has(x.path)))throw Error("The folder is missing index files for build 19115871.");
+ if(typeof DecompressionStream==="undefined")throw Error("This browser does not support gzip streams. Use the local Python index.");
+ state.source={files:all,meta};state.types=meta.counts;$("folder-panel").hidden=true;choices();select.value=desiredType;items();
+ }catch(e){status.textContent=e.message;}
+});
 </script>
 </body></html>
