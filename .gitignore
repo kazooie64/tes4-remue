@@ -1,0 +1,4 @@
+/archive/
+/.download-cache/
+__pycache__/
+*.pyc
