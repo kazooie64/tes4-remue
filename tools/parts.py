@@ -128,8 +128,11 @@ class Archive:
                                     f"repos/{REPOSITORY}/releases/assets/{v['asset']}"],
                                    stdout=stream,stderr=subprocess.PIPE)
                 if result.returncode==0:break
+                message=result.stderr.decode(errors="replace").strip()
+                if "rate limit" in message.lower():
+                    raise OSError("GitHub temporarily limited downloads. Retry after its limit resets, or set TEV4_ARCHIVE to an offline copy.")
                 if attempt==2:
-                    raise OSError(result.stderr.decode(errors="replace").strip() or "GitHub download failed.")
+                    raise OSError(message or "GitHub download failed.")
                 import time
                 time.sleep(2**attempt)
             if new.stat().st_size!=v["bytes"] or file_digest(new)!=v["sha"]:
