@@ -141,7 +141,10 @@ class Archive:
     def file(self,rel):
         safe_path(rel)
         r=self.db.execute("select * from file where path=?",(rel,)).fetchone()
-        if r is None:raise KeyError("Unknown archived path: "+rel)
+        if r is None:
+            if not json.loads((CATALOG/"volumes.json").read_bytes()).get("complete"):
+                raise FileNotFoundError("This file is outside the currently published manifest. After publication, run git pull: "+rel)
+            raise KeyError("Unknown archived path: "+rel)
         if self.source:
             local=self.source/rel
             if local.is_file():
@@ -268,6 +271,34 @@ class Archive:
         if kind=="ue-chunk":
             name,num=key.rsplit("#",1)
             return self.one("unreal/unreal.sqlite","select c.*,p.path from io_chunk c left join io_path p using(container,ordinal) where c.container=? and c.ordinal=?",(name,int(num)))
+        if kind=="ue-chunk-bytes":
+            row=self.resolve("ue-chunk",key)
+            container=self.one("unreal/unreal.sqlite","select relative_path from container where name=?",(row["container"],))
+            if os.name!="nt":
+                raise ValueError("Raw IoStore extraction requires the bundled Windows reader. Chunk metadata and portable assets work on other platforms.")
+            toc=PurePosixPath("snapshot",container["relative_path"])
+            # Split IoStore containers use the shipped _sN.ucas sibling naming convention.
+            prefix=toc.with_suffix("").as_posix()
+            names=[r[0] for r in self.db.execute("select path from file where path>=? and path<?",(prefix,prefix+"\uffff"))]
+            files=[p for p in names if re.fullmatch(re.escape(prefix)+r"(?:_s\d+)?\.ucas",p,re.I)]
+            if not files:raise FileNotFoundError("No IoStore payload found for "+str(toc))
+            staged=self.cache/"io"/toc.parent
+            staged.mkdir(parents=True,exist_ok=True)
+            for rel in [toc.as_posix(),*files]:
+                dest=staged/PurePosixPath(rel).name
+                if not dest.exists():
+                    try:os.link(self.file(rel),dest)
+                    except FileExistsError:pass
+            reader=self.file("unreal/tools/retoc.exe")
+            dll=self.file("unreal/tools/oo2core_9_win64.dll")
+            env=os.environ.copy()
+            env["PATH"]=str(dll.parent)+os.pathsep+env.get("PATH","")
+            with tempfile.TemporaryDirectory(dir=self.cache) as tmp:
+                out=Path(tmp)/"chunk"
+                subprocess.run([str(reader),"get",str(staged/toc.name),row["chunk_id"],str(out)],
+                               cwd=reader.parent,env=env,check=True,stdout=subprocess.DEVNULL)
+                if out.stat().st_size!=row["bytes"]:raise ValueError("Decoded chunk size mismatch")
+                return out.read_bytes()
         table,path,col = {
             "cpp-type":("types","catalog/native-types.sqlite","rva"),
             "source-path":("source_paths","catalog/native-types.sqlite","file_offset"),
@@ -330,6 +361,7 @@ def main():
     s.add_argument("--limit",type=int,default=20)
     s=sub.add_parser("serve");s.add_argument("--port",type=int,default=8783)
     s=sub.add_parser("get");s.add_argument("kind");s.add_argument("key");s.add_argument("--out",required=True,type=Path)
+    s.add_argument("--view",choices=["bytes"],help="Export raw decompressed payload for an IoStore chunk.")
     s=sub.add_parser("restore");s.add_argument("destination",type=Path);s.add_argument("--collection",action="append",default=[])
     args=parser.parse_args()
     try:
@@ -339,7 +371,9 @@ def main():
         arc=Archive(ROOT/".download-cache",os.environ.get("TEV4_ARCHIVE"))
         try:
             if args.action=="get":
-                save_item(args.out,arc.resolve(args.kind,args.key))
+                if args.view and args.kind!="ue-chunk":
+                    raise ValueError("--view bytes applies to ue-chunk entries.")
+                save_item(args.out,arc.resolve("ue-chunk-bytes" if args.view else args.kind,args.key))
                 print(as_json({"path":str(args.out.resolve()),"bytes":args.out.stat().st_size,"sha256":file_digest(args.out)}));return
             restore(arc,args.destination,args.collection)
         finally:arc.close()
