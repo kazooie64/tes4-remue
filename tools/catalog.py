@@ -1,5 +1,6 @@
 """Build or open the portable title index. Paths in this module are archive-relative."""
 import gzip
+import hashlib
 import itertools
 import json
 import os
@@ -130,7 +131,7 @@ def build_titles(archive):
                 ix=intern(label,names)
                 counts[label]=counts.get(label,0)+1
                 write_record(out,[ix,title,hint or "",intern(kind,hints),key])
-        chunks.append({"path":file,"rows":len(batch)})
+        chunks.append({"path":file,"rows":len(batch),"sha256":hashlib.sha256((CATALOG/file).read_bytes()).hexdigest()})
     structure={"format":1,"build":19115871,"labels":list(names),"kinds":list(hints),"counts":counts,"chunks":chunks}
     tmp=CATALOG/"index.pending"
     tmp.write_text(json.dumps(structure,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
@@ -139,7 +140,6 @@ def build_titles(archive):
 
 def index_db():
     """The key follows the git content; an atomic replacement allows independent callers."""
-    import hashlib
     import tempfile
     meta=(CATALOG/"index.json").read_bytes()
     info=json.loads(meta)
@@ -164,7 +164,10 @@ def index_db():
         db.executemany("insert into kind values(?,?)",enumerate(info["kinds"]))
         next_id=0
         for chunk in info["chunks"]:
-            with gzip.open(CATALOG/chunk["path"],"rt",encoding="utf-8") as f:
+            path=CATALOG/chunk["path"]
+            if chunk.get("sha256") and hashlib.sha256(path.read_bytes()).hexdigest()!=chunk["sha256"]:
+                raise ValueError("Title shard checksum mismatch: "+chunk["path"])
+            with gzip.open(path,"rt",encoding="utf-8") as f:
                 rows=[json.loads(line) for line in f]
             if len(rows)!=chunk["rows"]:raise ValueError("Title shard count mismatch")
             db.executemany("insert into item values(?,?,?,?,?,?)",((next_id+i,*r) for i,r in enumerate(rows,1)))
