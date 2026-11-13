@@ -144,16 +144,17 @@ class Archive:
     def file(self,rel):
         safe_path(rel)
         r=self.db.execute("select * from file where path=?",(rel,)).fetchone()
+        if self.source:
+            local=(self.source/rel).resolve()
+            if not local.is_relative_to(self.source):raise ValueError("File is outside the local archive.")
+            if local.is_file():
+                # Local WAL pages are part of a SQLite read. Release databases are checkpointed.
+                if r is None or rel.endswith(".sqlite") or (local.stat().st_size==r["size"] and file_digest(local)==r["sha"]):
+                    return local
         if r is None:
             if not json.loads((CATALOG/"volumes.json").read_bytes()).get("complete"):
                 raise FileNotFoundError("This file is outside the currently published manifest. After publication, run git pull: "+rel)
             raise KeyError("Unknown archived path: "+rel)
-        if self.source:
-            local=self.source/rel
-            if local.is_file():
-                # A local SQLite database may have an active WAL; its query connection reads both files.
-                if rel.endswith(".sqlite") or (local.stat().st_size==r["size"] and file_digest(local)==r["sha"]):
-                    return local
         dest=self.files/rel
         if dest.is_file() and dest.stat().st_size==r["size"] and file_digest(dest)==r["sha"]:
             return dest
@@ -283,7 +284,11 @@ class Archive:
             # Split IoStore containers use the shipped _sN.ucas sibling naming convention.
             prefix=toc.with_suffix("").as_posix()
             names=[r[0] for r in self.db.execute("select path from file where path>=? and path<?",(prefix,prefix+"\uffff"))]
-            files=[p for p in names if re.fullmatch(re.escape(prefix)+r"(?:_s\d+)?\.ucas",p,re.I)]
+            if self.source:
+                parents=self.source/toc.parent
+                if parents.is_dir():
+                    names.extend(p.relative_to(self.source).as_posix() for p in parents.glob(toc.stem+"*.ucas"))
+            files=sorted({p for p in names if re.fullmatch(re.escape(prefix)+r"(?:_s\d+)?\.ucas",p,re.I)})
             if not files:raise FileNotFoundError("No IoStore payload found for "+str(toc))
             staged=self.cache/"io"/toc.parent
             staged.mkdir(parents=True,exist_ok=True)
