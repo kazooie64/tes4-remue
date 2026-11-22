@@ -1,7 +1,7 @@
-<h1>TEV IV · Oblivion Remastered</h1>
+<h1>TES IV · Oblivion Remastered</h1>
 <p>A private archive of <i>The Elder Scrolls IV: Oblivion Remastered</i>, Steam build <code>19115871</code>, prepared for Unreal Engine porting.</p>
 
-<p><a href="catalog/README.md"><strong>Browse collections</strong></a> · <a href="index.html">HTML index</a> · <a href="https://github.com/kazooie64/tev4-remue/releases">Private archive volumes</a></p>
+<p><a href="catalog/README.md"><strong>Browse collections</strong></a> · <a href="index.html">HTML index</a> · <a href="https://github.com/kazooie64/tes4-remue/releases">Private archive volumes</a></p>
 
 <table>
 <tr><th align="left">Collection</th><th align="left">What you can pull</th></tr>

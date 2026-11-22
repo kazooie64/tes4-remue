@@ -21,7 +21,7 @@ from pathlib import Path, PurePosixPath
 from catalog import CATALOG, ROOT, index_db, read_db
 
 
-REPOSITORY = "kazooie64/tev4-remue"
+REPOSITORY = "kazooie64/tes4-remue"
 
 
 @functools.lru_cache(maxsize=1)
