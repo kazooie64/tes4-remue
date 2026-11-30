@@ -1,0 +1,85 @@
+{
+  "cell": "Oblivion.esm:0308BE",
+  "label": "item-053ED9",
+  "origin_cm": [
+    1125.297940979004,
+    -1022.3939314270026,
+    1.9610045814514336
+  ],
+  "vertices": 157,
+  "triangles": 212,
+  "textured_triangles": 0,
+  "architecture_triangles": 0,
+  "prop_triangles": 212,
+  "diffuse_source": null,
+  "bounds_min": [
+    -1165.6483154296875,
+    -249.36094665527344,
+    3.3771791458129883
+  ],
+  "bounds_max": [
+    -1147.6160888671875,
+    -231.7465057373047,
+    10.58473014831543
+  ],
+  "binary_sha256": "0bab03025fdc9d24f6b12f76c420942d6d9d15c16e78da19225e557a1b0270cf",
+  "placements": [
+    {
+      "ref": "Oblivion.esm:053ED9",
+      "base": "Oblivion.esm:033668",
+      "signature": "INGR",
+      "editor_id": "CheeseWedge",
+      "record_offset": 28634529,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/cheese01.nif",
+      "nif_sha256": "47b2c1de9891c7aa5154883607fe366f5c573bff41e2e9f5b9d91e753c066b39",
+      "glb_sha256": "38933213fa8209b446fb7d08794e6bca72e9d599f41f3776f952a5efaad3b6d1",
+      "placement": {
+        "tes_position": [
+          -21.322303771972656,
+          884.6436767578125,
+          3.762732744216919
+        ],
+        "tes_rotation": [
+          0.002791409147903323,
+          -0.0008153275121003389,
+          2.6086554527282715
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 0,
+          "index_count": 318,
+          "vertex_start": 0,
+          "vertex_count": 83
+        },
+        {
+          "section": 2,
+          "index_start": 318,
+          "index_count": 318,
+          "vertex_start": 83,
+          "vertex_count": 74
+        }
+      ],
+      "details": {
+        "meshes": 2,
+        "vertices": 157,
+        "triangles": 212,
+        "nodes": 4,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    }
+  ],
+  "skipped": [],
+  "limits": [
+    "Original legacy NIF architecture; remastered cooked geometry is not recovered.",
+    "Triangle collision is generated from visible render geometry, not authored Havok.",
+    "Textures and shader materials are omitted.",
+    "Only unconditional selected references with source BSA and supported transforms are included; props do not have runtime collision."
+  ]
+}

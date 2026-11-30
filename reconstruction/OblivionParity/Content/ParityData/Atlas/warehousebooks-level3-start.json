@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "purpose": "Frozen source-backed progression subset for the pre-first-book candidate comparison; no starting pose or book result is seeded.",
+  "build": 19115871,
+  "source_save_path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved_ParitySolLiveNativeMode20261128\\SaveGames\\Sol8BooksLevel3Before29 38, Playing Time 12.56.23 - Ragnarock - LOC_FN_ICWaterfrontAbandonedShack, Level 3.sav",
+  "source_save_sha256": "3e22761c1946d4f3e6feec2b70d1ca966c4972b63c08bb7ad945c655ff10c24c",
+  "source_readback_path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\book-crossing-20261129\\lead-level3-before.json",
+  "source_readback_sha256": "5621bb331f2abd7e249b6feb0b61b4fcb2a39402ab61407fbff905a5e8c8679c",
+  "level": 3,
+  "skills": [
+    {
+      "key": "armorer",
+      "rank": 31
+    },
+    {
+      "key": "athletics",
+      "rank": 18
+    },
+    {
+      "key": "blade",
+      "rank": 35
+    },
+    {
+      "key": "block",
+      "rank": 34
+    },
+    {
+      "key": "blunt",
+      "rank": 22
+    },
+    {
+      "key": "hand_to_hand",
+      "rank": 15
+    },
+    {
+      "key": "heavy_armor",
+      "rank": 43
+    },
+    {
+      "key": "alchemy",
+      "rank": 7
+    },
+    {
+      "key": "alteration",
+      "rank": 26
+    },
+    {
+      "key": "conjuration",
+      "rank": 5
+    },
+    {
+      "key": "destruction",
+      "rank": 28
+    },
+    {
+      "key": "illusion",
+      "rank": 5
+    },
+    {
+      "key": "mysticism",
+      "rank": 5
+    },
+    {
+      "key": "restoration",
+      "rank": 17
+    },
+    {
+      "key": "acrobatics",
+      "rank": 20
+    },
+    {
+      "key": "light_armor",
+      "rank": 14
+    },
+    {
+      "key": "marksman",
+      "rank": 12
+    },
+    {
+      "key": "mercantile",
+      "rank": 15
+    },
+    {
+      "key": "security",
+      "rank": 10
+    },
+    {
+      "key": "sneak",
+      "rank": 12
+    },
+    {
+      "key": "speechcraft",
+      "rank": 36
+    }
+  ],
+  "attributes": {
+    "Strength": 63,
+    "Intelligence": 48,
+    "Willpower": 40,
+    "Agility": 30,
+    "Speed": 30,
+    "Endurance": 63,
+    "Personality": 50,
+    "Luck": 50
+  },
+  "leveling_experience_pool": 959.926513671875,
+  "level3_threshold": 2350.311279296875,
+  "b_level_up_pending": false,
+  "excluded_source_state": [
+    "inventory",
+    "quest data",
+    "saved player pose"
+  ],
+  "entry_transform_source": "winning XTEL reference Oblivion.esm:024092 arrival into WarehouseBooks, loaded via the candidate atlas portal."
+}

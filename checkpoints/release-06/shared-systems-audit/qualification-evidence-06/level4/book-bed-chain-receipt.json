@@ -1,0 +1,4419 @@
+{
+  "schema": 1,
+  "purpose": "actual earned five-book L3 save through normal Waterfront atlas-menu travel, sourced door, ordinary rest/allocation, Slot 2 save and fresh title load",
+  "exe": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+  "exe_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "source_profile": "C:\\Dev\\gp-qual-shelf06\\userdir",
+  "source_slot1": "C:\\Dev\\gp-qual-shelf06\\userdir\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+  "source_slot1_sha256": "14ed29ae260aaee6573380cc92f8adc1f2356f232d2ab9785ba7ba03d692be2f",
+  "copied_profile": "C:\\Dev\\gp-qual-level4-06\\userdir",
+  "phases": [
+    {
+      "phase": "bed-bookchain",
+      "command": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-NoSteam",
+        "-usefixedtimestep",
+        "-fps=60",
+        "-benchmark",
+        "-UserDir=C:\\Dev\\gp-qual-level4-06\\userdir",
+        "-AbsLog=C:\\Dev\\gp-qual-level4-06\\phases\\bed-bookchain.log",
+        "-ParityScenario=bed-bookchain",
+        "-ParityReport=C:\\Dev\\gp-qual-level4-06\\phases\\bed-bookchain.json"
+      ],
+      "profile": "C:\\Dev\\gp-qual-level4-06\\userdir",
+      "pid": 70800,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 1.683,
+      "log_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report_path": "C:\\Dev\\gp-qual-level4-06\\phases\\bed-bookchain.json",
+      "report_sha256": "e3a871ba421849ddac34b24760d9ecbd1bd89dbb2aa708de7c064372d7e77a98",
+      "report": {
+        "mode": "bed-bookchain",
+        "phase": "bed-bookchain",
+        "save_dir": "C:/Dev/gp-qual-level4-06/userdir/Saved/",
+        "frames": [
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "fresh_title_slot_load",
+            "frame": 20,
+            "x": 1484.2550563049315,
+            "y": 776.9857567977906,
+            "z": -368.1676025390625,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:029571",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482339",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 1675.326815410471,
+            "aimed_ref": "Oblivion.esm:02963E",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:029571",
+            "snapshot_player_location": [
+              1484.2550563049315,
+              776.9857567977905,
+              -278.1676025390625
+            ],
+            "snapshot_player_yaw": 180,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 5.5,
+            "status": "",
+            "target_count": 6,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              1484.2550563049315,
+              776.9857567977906,
+              -278.1676025390625
+            ],
+            "player_control_yaw": 180,
+            "player_control_pitch": -47.06473695736412,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:02963E",
+            "current_aim_action": "ReadBook",
+            "current_aim_prompt": "Read"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "bookchain_source_verified_without_reseed",
+            "frame": 20,
+            "x": 1484.2550563049315,
+            "y": 776.9857567977906,
+            "z": -368.1676025390625,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:029571",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482339",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 1675.326815410471,
+            "aimed_ref": "Oblivion.esm:02963E",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:029571",
+            "snapshot_player_location": [
+              1484.2550563049315,
+              776.9857567977905,
+              -278.1676025390625
+            ],
+            "snapshot_player_yaw": 180,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 5.5,
+            "status": "",
+            "target_count": 6,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              1484.2550563049315,
+              776.9857567977906,
+              -278.1676025390625
+            ],
+            "player_control_yaw": 180,
+            "player_control_pitch": -47.06473695736412,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:02963E",
+            "current_aim_action": "ReadBook",
+            "current_aim_prompt": "Read"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "bookchain_normal_travel_menu_opened",
+            "frame": 24,
+            "x": 1484.2550563049315,
+            "y": 776.9857567977906,
+            "z": -368.1676025390625,
+            "speed": 0,
+            "page": 5,
+            "cell": "Atlas:Oblivion.esm:029571",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482339",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 1675.326815410471,
+            "aimed_ref": "",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:029571",
+            "snapshot_player_location": [
+              1484.2550563049315,
+              776.9857567977905,
+              -278.1676025390625
+            ],
+            "snapshot_player_yaw": 180,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 7.5,
+            "status": "",
+            "target_count": 6,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              1484.2550563049315,
+              776.9857567977906,
+              -278.1676025390625
+            ],
+            "player_control_yaw": 180,
+            "player_control_pitch": -47.06473695736412,
+            "aim_succeeded": false,
+            "current_aim_ref": "",
+            "current_aim_action": "",
+            "current_aim_prompt": ""
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "bookchain_normal_travel_menu_reached_waterfront",
+            "frame": 27,
+            "x": 0,
+            "y": -200,
+            "z": 0,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:005F4C",
+            "leg": 0,
+            "floor_component": "",
+            "authored_floor": false,
+            "horizontal_distance_from_start": 200,
+            "aimed_ref": "Oblivion.esm:0477E7",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:005F4C",
+            "snapshot_player_location": [
+              0,
+              -200,
+              90
+            ],
+            "snapshot_player_yaw": 90.00000000000003,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 9,
+            "status": "",
+            "target_count": 1,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              0,
+              -200,
+              90
+            ],
+            "player_control_yaw": 90.00000000000001,
+            "player_control_pitch": 0,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0477E7",
+            "current_aim_action": "Door",
+            "current_aim_prompt": "Open"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "outer_door_approach_begin",
+            "frame": 28,
+            "x": 0,
+            "y": -200,
+            "z": 0,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:005F4C",
+            "leg": 0,
+            "floor_component": "",
+            "authored_floor": false,
+            "horizontal_distance_from_start": 200,
+            "aimed_ref": "Oblivion.esm:0477E7",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:005F4C",
+            "snapshot_player_location": [
+              0,
+              -200,
+              90
+            ],
+            "snapshot_player_yaw": 90.00000000000003,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 9.5,
+            "status": "",
+            "target_count": 1,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              0,
+              -200,
+              90
+            ],
+            "player_control_yaw": 90,
+            "player_control_pitch": 16.69924423399362,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0477E7",
+            "current_aim_action": "Door",
+            "current_aim_prompt": "Open"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "before_normal_use",
+            "frame": 49,
+            "x": -4.5032624976924675e-15,
+            "y": -189.85955434672033,
+            "z": -60.02500626109556,
+            "speed": 346.5524529486228,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:005F4C",
+            "leg": 0,
+            "floor_component": "",
+            "authored_floor": false,
+            "horizontal_distance_from_start": 189.85955434672033,
+            "aimed_ref": "Oblivion.esm:0477E7",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:005F4C",
+            "snapshot_player_location": [
+              0,
+              -200,
+              90
+            ],
+            "snapshot_player_yaw": 90.00000000000003,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 20,
+            "status": "",
+            "target_count": 1,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -4.5032624976924675e-15,
+              -189.85955434672033,
+              29.974993738904438
+            ],
+            "player_control_yaw": 90,
+            "player_control_pitch": 32.30016782015192,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0477E7",
+            "current_aim_action": "Door",
+            "current_aim_prompt": "Open"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "after_normal_use_dispatch",
+            "frame": 49,
+            "x": -4.5032624976924675e-15,
+            "y": -189.85955434672033,
+            "z": -60.02500626109556,
+            "speed": 346.5524529486228,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:005F4C",
+            "leg": 0,
+            "floor_component": "",
+            "authored_floor": false,
+            "horizontal_distance_from_start": 189.85955434672033,
+            "aimed_ref": "Oblivion.esm:0477E7",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:005F4C",
+            "snapshot_player_location": [
+              0,
+              -200,
+              90
+            ],
+            "snapshot_player_yaw": 90.00000000000003,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 20,
+            "status": "",
+            "target_count": 1,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -4.5032624976924675e-15,
+              -189.85955434672033,
+              29.974993738904438
+            ],
+            "player_control_yaw": 90,
+            "player_control_pitch": 32.30016782015192,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0477E7",
+            "current_aim_action": "Door",
+            "current_aim_prompt": "Open"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "entered_sourced_abandoned_shack",
+            "frame": 54,
+            "x": -8.100203247070567,
+            "y": -120.74053710937505,
+            "z": 6.775175358495986,
+            "speed": 81.66667092591524,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "",
+            "authored_floor": false,
+            "horizontal_distance_from_start": 121.01194401423452,
+            "aimed_ref": "",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 22.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              96.77517535849599
+            ],
+            "player_control_yaw": -89.999996584905,
+            "player_control_pitch": 0,
+            "aim_succeeded": false,
+            "current_aim_ref": "",
+            "current_aim_action": "",
+            "current_aim_prompt": ""
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "bed_approach_begin",
+            "frame": 55,
+            "x": -8.100203247070567,
+            "y": -120.74053710937505,
+            "z": 8.006366146151507,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 121.01194401423452,
+            "aimed_ref": "",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 23,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              98.0063661461515
+            ],
+            "player_control_yaw": -115.77323342105578,
+            "player_control_pitch": -18.973956360233046,
+            "aim_succeeded": false,
+            "current_aim_ref": "",
+            "current_aim_action": "",
+            "current_aim_prompt": ""
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "bed_walking",
+            "frame": 84,
+            "x": -76.17681561201606,
+            "y": -264.5237959513867,
+            "z": 8.006366146151507,
+            "speed": 407.54483032226614,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 275.273946935263,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 37.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -76.17681561201606,
+              -264.5237959513867,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.0228173921728,
+            "player_control_pitch": -28.372362493943243,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "before_normal_use",
+            "frame": 98,
+            "x": -117.89126503602947,
+            "y": -349.97983849184976,
+            "z": 8.006366146151507,
+            "speed": 407.54483032226653,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 369.30236625640055,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 44.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -117.89126503602947,
+              -349.97983849184976,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "after_normal_use_dispatch",
+            "frame": 98,
+            "x": -117.89126503602947,
+            "y": -349.97983849184976,
+            "z": 8.006366146151507,
+            "speed": 407.54483032226653,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 369.30236625640055,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": false,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 720,
+            "game_clock_remainder_seconds": 44.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -117.89126503602947,
+              -349.97983849184976,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "pending_level_allocation_open",
+            "frame": 103,
+            "x": -130.66317645520914,
+            "y": -376.13878601443645,
+            "z": 8.006366146151507,
+            "speed": 310.5103403982395,
+            "page": 7,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 398.187458398402,
+            "aimed_ref": "",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": true,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 780,
+            "game_clock_remainder_seconds": 47,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -130.66317645520914,
+              -376.13878601443645,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": false,
+            "current_aim_ref": "",
+            "current_aim_action": "",
+            "current_aim_prompt": ""
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "allocation_group_complete",
+            "frame": 123,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151507,
+            "speed": 0,
+            "page": 7,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": true,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {
+              "Strength": 4
+            },
+            "levelup_points_remaining": 8,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 780,
+            "game_clock_remainder_seconds": 57,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": false,
+            "current_aim_ref": "",
+            "current_aim_action": "",
+            "current_aim_prompt": ""
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "allocation_group_complete",
+            "frame": 143,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151507,
+            "speed": 0,
+            "page": 7,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": true,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {
+              "Strength": 4,
+              "Intelligence": 4
+            },
+            "levelup_points_remaining": 4,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 781,
+            "game_clock_remainder_seconds": 7,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": false,
+            "current_aim_ref": "",
+            "current_aim_action": "",
+            "current_aim_prompt": ""
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "allocation_group_complete",
+            "frame": 163,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151507,
+            "speed": 0,
+            "page": 7,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": true,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {
+              "Strength": 4,
+              "Intelligence": 4,
+              "Endurance": 4
+            },
+            "levelup_points_remaining": 0,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 781,
+            "game_clock_remainder_seconds": 17,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": false,
+            "current_aim_ref": "",
+            "current_aim_action": "",
+            "current_aim_prompt": ""
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "level_confirm_key_down",
+            "frame": 164,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151507,
+            "speed": 0,
+            "page": 7,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 3,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 3,
+            "lessons_used_this_level": 0,
+            "pending": true,
+            "rest_levelup_open": true,
+            "xp": 2469.83154296875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 63,
+              "Intelligence": 48,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 63,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {
+              "Strength": 4,
+              "Intelligence": 4,
+              "Endurance": 4
+            },
+            "levelup_points_remaining": 0,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 781,
+            "game_clock_remainder_seconds": 17.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": false,
+            "current_aim_ref": "",
+            "current_aim_action": "",
+            "current_aim_prompt": ""
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "bookchain_level4_allocation_verified",
+            "frame": 166,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151507,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 4,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 4,
+            "lessons_used_this_level": 0,
+            "pending": false,
+            "rest_levelup_open": false,
+            "xp": 119.520263671875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 67,
+              "Intelligence": 52,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 67,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -8.100203247070567,
+              -120.74053710937505,
+              100.17795349121116
+            ],
+            "snapshot_player_yaw": -89.999996584905,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 781,
+            "game_clock_remainder_seconds": 18.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 1,
+            "selected_slot": 1,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "ordinary_save_menu_completed",
+            "frame": 175,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151507,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 4,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 4,
+            "lessons_used_this_level": 0,
+            "pending": false,
+            "rest_levelup_open": false,
+            "xp": 119.520263671875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 67,
+              "Intelligence": 52,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 67,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "snapshot_player_yaw": -116.02488791177673,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 781,
+            "game_clock_remainder_seconds": 23,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 2,
+            "selected_slot": 2,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "award_slot_saved",
+            "frame": 176,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151507,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482324",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 4,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 4,
+            "lessons_used_this_level": 0,
+            "pending": false,
+            "rest_levelup_open": false,
+            "xp": 119.520263671875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 67,
+              "Intelligence": 52,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 67,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "snapshot_player_yaw": -116.02488791177673,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 781,
+            "game_clock_remainder_seconds": 23.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 2,
+            "selected_slot": 2,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          }
+        ],
+        "rhi": "Null"
+      }
+    },
+    {
+      "phase": "bed-bookchain-reload",
+      "command": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-NoSteam",
+        "-usefixedtimestep",
+        "-fps=60",
+        "-benchmark",
+        "-UserDir=C:\\Dev\\gp-qual-level4-06\\userdir",
+        "-AbsLog=C:\\Dev\\gp-qual-level4-06\\phases\\bed-bookchain-reload.log",
+        "-ParityScenario=bed-bookchain-reload",
+        "-ParityReport=C:\\Dev\\gp-qual-level4-06\\phases\\bed-bookchain-reload.json"
+      ],
+      "profile": "C:\\Dev\\gp-qual-level4-06\\userdir",
+      "pid": 73316,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 1.728,
+      "log_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report_path": "C:\\Dev\\gp-qual-level4-06\\phases\\bed-bookchain-reload.json",
+      "report_sha256": "6cf65d35dae94a5564c1fa2ad33a3a625008803998eb5301861774e6f4fd569b",
+      "report": {
+        "mode": "bed-bookchain-reload",
+        "phase": "bed-bookchain-reload",
+        "save_dir": "C:/Dev/gp-qual-level4-06/userdir/Saved/",
+        "frames": [
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "fresh_title_slot_load",
+            "frame": 20,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151493,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482339",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 4,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 4,
+            "lessons_used_this_level": 0,
+            "pending": false,
+            "rest_levelup_open": false,
+            "xp": 119.520263671875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 67,
+              "Intelligence": 52,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 67,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "snapshot_player_yaw": -116.02488791177673,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 781,
+            "game_clock_remainder_seconds": 26.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 2,
+            "selected_slot": 2,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.00636614615149
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "bookchain_fresh_slot2_verified",
+            "frame": 20,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151493,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482339",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 4,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 4,
+            "lessons_used_this_level": 0,
+            "pending": false,
+            "rest_levelup_open": false,
+            "xp": 119.520263671875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 67,
+              "Intelligence": 52,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 67,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "snapshot_player_yaw": -116.02488791177673,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 781,
+            "game_clock_remainder_seconds": 26.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 2,
+            "selected_slot": 2,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.00636614615149
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "bookchain_before_no_pending_rest",
+            "frame": 20,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151493,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482339",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 4,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 4,
+            "lessons_used_this_level": 0,
+            "pending": false,
+            "rest_levelup_open": false,
+            "xp": 119.520263671875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 67,
+              "Intelligence": 52,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 67,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "snapshot_player_yaw": -116.02488791177673,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 781,
+            "game_clock_remainder_seconds": 26.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 2,
+            "selected_slot": 2,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.00636614615149
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "bookchain_no_pending_rest_dispatched",
+            "frame": 20,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151493,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482339",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 4,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 4,
+            "lessons_used_this_level": 0,
+            "pending": false,
+            "rest_levelup_open": false,
+            "xp": 119.520263671875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 67,
+              "Intelligence": 52,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 67,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "snapshot_player_yaw": -116.02488791177673,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 781,
+            "game_clock_remainder_seconds": 26.5,
+            "status": "",
+            "target_count": 2,
+            "loaded_slot": 2,
+            "selected_slot": 2,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.00636614615149
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          },
+          {
+            "hold": 1,
+            "dt": 0.01666666753590107,
+            "elapsed": 0,
+            "edge": "bookchain_no_pending_rest_preserved_state",
+            "frame": 25,
+            "x": -147.6923900136478,
+            "y": -411.0173792966563,
+            "z": 8.006366146151493,
+            "speed": 0,
+            "page": 0,
+            "cell": "Atlas:Oblivion.esm:0477C9",
+            "leg": 0,
+            "floor_component": "ProceduralMeshComponent_2147482339",
+            "authored_floor": true,
+            "horizontal_distance_from_start": 436.7474420667337,
+            "aimed_ref": "Oblivion.esm:0370ED",
+            "book_knowledge_fields_available": true,
+            "book_knowledge_schema": 1,
+            "read_skill_book_base_keys": [
+              "Oblivion.esm:024401",
+              "Oblivion.esm:024402",
+              "Oblivion.esm:024403",
+              "Oblivion.esm:024404",
+              "Oblivion.esm:024405"
+            ],
+            "level": 4,
+            "training_schema": 1,
+            "gold": 0,
+            "training_level": 4,
+            "lessons_used_this_level": 0,
+            "pending": false,
+            "rest_levelup_open": false,
+            "xp": 119.520263671875,
+            "progression_schema": 1,
+            "attributes": {
+              "Strength": 67,
+              "Intelligence": 52,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 67,
+              "Personality": 50,
+              "Luck": 50
+            },
+            "level_up_allocations": {},
+            "levelup_points_remaining": 12,
+            "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+            "snapshot_player_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "snapshot_player_yaw": -116.02488791177673,
+            "quest_stages": {},
+            "inventory": [],
+            "skills": [
+              {
+                "key": "armorer",
+                "rank": 31
+              },
+              {
+                "key": "athletics",
+                "rank": 18
+              },
+              {
+                "key": "blade",
+                "rank": 35
+              },
+              {
+                "key": "block",
+                "rank": 34
+              },
+              {
+                "key": "blunt",
+                "rank": 22
+              },
+              {
+                "key": "hand_to_hand",
+                "rank": 15
+              },
+              {
+                "key": "heavy_armor",
+                "rank": 48
+              },
+              {
+                "key": "alchemy",
+                "rank": 7
+              },
+              {
+                "key": "alteration",
+                "rank": 26
+              },
+              {
+                "key": "conjuration",
+                "rank": 5
+              },
+              {
+                "key": "destruction",
+                "rank": 28
+              },
+              {
+                "key": "illusion",
+                "rank": 5
+              },
+              {
+                "key": "mysticism",
+                "rank": 5
+              },
+              {
+                "key": "restoration",
+                "rank": 17
+              },
+              {
+                "key": "acrobatics",
+                "rank": 20
+              },
+              {
+                "key": "light_armor",
+                "rank": 14
+              },
+              {
+                "key": "marksman",
+                "rank": 12
+              },
+              {
+                "key": "mercantile",
+                "rank": 15
+              },
+              {
+                "key": "security",
+                "rank": 10
+              },
+              {
+                "key": "sneak",
+                "rank": 12
+              },
+              {
+                "key": "speechcraft",
+                "rank": 36
+              }
+            ],
+            "collected_refs": [],
+            "saved_npc_actors": [],
+            "se38_journal": [],
+            "se38_journal_keys": [],
+            "se38_done": [],
+            "se38_stage": 0,
+            "se38_complete": false,
+            "museum_contributions": 0,
+            "museum_target": false,
+            "museum_items": {},
+            "game_weekday": 0,
+            "game_minute_of_day": 841,
+            "game_clock_remainder_seconds": 29,
+            "status": "Rested for one hour",
+            "target_count": 2,
+            "loaded_slot": 2,
+            "selected_slot": 2,
+            "player_actor_location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.00636614615149
+            ],
+            "player_control_yaw": -116.02488791177673,
+            "player_control_pitch": -39.34525580722692,
+            "aim_succeeded": true,
+            "current_aim_ref": "Oblivion.esm:0370ED",
+            "current_aim_action": "RestBed",
+            "current_aim_prompt": "Sleep"
+          }
+        ],
+        "rhi": "Null"
+      }
+    }
+  ],
+  "save_inventory_before": {
+    "OblivionParitySlot1.sav": {
+      "path": "C:\\Dev\\gp-qual-level4-06\\userdir\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+      "size": 5853,
+      "sha256": "14ed29ae260aaee6573380cc92f8adc1f2356f232d2ab9785ba7ba03d692be2f"
+    }
+  },
+  "save_inventory_after_award": {
+    "OblivionParitySlot1.sav": {
+      "path": "C:\\Dev\\gp-qual-level4-06\\userdir\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+      "size": 5853,
+      "sha256": "14ed29ae260aaee6573380cc92f8adc1f2356f232d2ab9785ba7ba03d692be2f"
+    },
+    "OblivionParitySlot2.sav": {
+      "path": "C:\\Dev\\gp-qual-level4-06\\userdir\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+      "size": 5932,
+      "sha256": "f6e84dab7d906f5b7254ade86f1f72bb49a57c4e85816645a312ac518378e05e"
+    }
+  },
+  "save_inventory_after_fresh_load_and_negative": {
+    "OblivionParitySlot1.sav": {
+      "path": "C:\\Dev\\gp-qual-level4-06\\userdir\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+      "size": 5853,
+      "sha256": "14ed29ae260aaee6573380cc92f8adc1f2356f232d2ab9785ba7ba03d692be2f"
+    },
+    "OblivionParitySlot2.sav": {
+      "path": "C:\\Dev\\gp-qual-level4-06\\userdir\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+      "size": 5932,
+      "sha256": "f6e84dab7d906f5b7254ade86f1f72bb49a57c4e85816645a312ac518378e05e"
+    }
+  },
+  "checks": {
+    "both_separate_shipping_processes_succeeded": true,
+    "real_earned_source_loaded_without_reseed": true,
+    "five_known_book_bases_present_and_versioned": true,
+    "normal_travel_menu_and_sourced_door_were_used": true,
+    "level4_earned_pool_and_pending_state_match": true,
+    "all_eight_attributes_follow_the_recorded_12_point_allocation": true,
+    "all_21_skill_ranks_unchanged": true,
+    "fresh_title_load_slot2_restores_level4_state": true,
+    "no_pending_repeat_sleep_keeps_progression_and_five_keys": true,
+    "slot1_source_bytes_preserved": true,
+    "slot2_written_once_and_unchanged_by_fresh_load": true
+  },
+  "pass": true
+}

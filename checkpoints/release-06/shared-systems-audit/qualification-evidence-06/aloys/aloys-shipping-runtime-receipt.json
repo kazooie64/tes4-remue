@@ -1,0 +1,1684 @@
+{
+  "schema": 1,
+  "package": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06",
+  "executable": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+  "executable_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "runtime_platform": "Windows x64",
+  "rendering": "headless -nullrhi",
+  "normal_route_included": true,
+  "fresh_process_title_load_and_continue_included": true,
+  "offcell_clock_and_morning_boundary_included": true,
+  "source_fixture_is_packaged_input": true,
+  "runs": [
+    {
+      "phase": "aloys-schedule",
+      "argv": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-NoSteam",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-UserDir=C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-schedule",
+        "-AbsLog=C:\\Dev\\gp-qual-aloys06\\aloys-schedule.log",
+        "-ParityScenario=aloys-schedule",
+        "-ParityReport=C:\\Dev\\gp-qual-aloys06\\aloys-schedule.json"
+      ],
+      "pid": 77948,
+      "started_unix": 1795953957.6251485,
+      "elapsed_seconds": 1.703,
+      "exit_code": 0,
+      "timed_out": false,
+      "userdir": "C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-schedule",
+      "report": "C:\\Dev\\gp-qual-aloys06\\aloys-schedule.json",
+      "report_sha256": "332dd32cf6def470e9c55049962e530a91d7b099dafb34892969f8dd08ecd82b",
+      "result": {
+        "schema": 1,
+        "phase": "aloys-schedule",
+        "engine": "5.9.0-60738873+++UE5+Release-5.9",
+        "scope": "Isolated Shipping candidate: source-driven ordered package predicate evaluator and opaque placed-reference placement. It does not render a retail NPC or implement AI movement/actions.",
+        "source_plugin_identity": "Oblivion.esm:031867 winning base source AltarESPMain.esp; placed Oblivion.esm:031868; package-link order comes from AloysPackages.json link_ordinal.",
+        "normal_runtime_limits": "The ordinary world tick reads the persisted UParityState quest/time snapshot and live player, placed actor and marker transforms. TimeScale=30 is supported by the typed stock global readback. Candidate time advances with actual unpaused world delta while a player is active, including travel when Aloys is unloaded; the title/load-title flow is held at its loaded state. The current project's in-world menus do not pause UWorld, so this code does not freeze those pages by name. Retail title/menu clock semantics are unmeasured. Candidate schedule selection runs on source schedule activation boundary changes, quest-stage changes, actor/marker/player cell changes, or GetDistance threshold crossings; it does not reroll a random fallback at every game minute. Stock scheduler cadence and persistence/reevaluation lifecycle remain experimental. Per-evaluation FRandomStream uses a candidate-only seed. Root-only actors prove package selection state, not visible sleep/wake animation, locomotion or full-world presentation. Live selected-ref cases reported GetInSameCell(marker)=1 in camp and 0 when the exact actor moved to Anvil Lighthouse Basement; GetDistance(player) was 145.94 and 47.62 respectively. Native caller/0x14 identity is not fully mapped.",
+        "stock_natural_reevaluation_observation": {
+          "before_game_hour": 21.983333,
+          "before_sleep_033F03": 0,
+          "initial_evp_random_draws": [
+            29,
+            39
+          ],
+          "console_release_start_utc": "2026-11-29T05:57:09.876Z",
+          "console_release_end_utc": "2026-11-29T05:57:10.363Z",
+          "reopened_utc": "2026-11-29T05:57:32.153Z",
+          "after_game_hour": 22.17,
+          "after_sleep_033F03": 1,
+          "repeated_true_utc": "2026-11-29T05:57:55.835Z",
+          "max_wall_seconds_from_release_to_true_readback": 45.959,
+          "approx_unpaused_seconds": 22.3,
+          "exact_reevaluation_time_sampled": false,
+          "before_frame": "20261129005709_1.jpg sha256 BF28534C6B3D4514BB3AAA040A26BA68F0CA6C53A53A3261D281AE25BC89C5A1",
+          "after_frame": "20261129005806_1.jpg sha256 2FE1CBF5862349364A87AED4D03CA47970CFAC2EEA3C668A6E1D8F87703054E5",
+          "separation_note": "This was a natural unpaused interval after explicit paused-console time/stage setup. No EVP was entered after release. The test establishes an upper-bound observation, not an exact scheduler delay."
+        },
+        "stock_fin2_morning_active_package_continuation": {
+          "fin_stage": 2,
+          "weekday": 6,
+          "package_form": "Oblivion.esm:0BF1D1",
+          "package_name": "Eat",
+          "current_package_query_positive_at_05_59": true,
+          "current_package_query_positive_at_06_00": true,
+          "fresh_evaluator_output_emitted": false,
+          "selection_event_observed": false,
+          "classification": "Observed active-package continuity across two explicit readbacks; no fresh evaluator output was emitted, so whether a new selection occurred is unresolved. Do not count this as a natural selection match.",
+          "05_59_frame": "20261129011037_1.jpg sha256 d7795b1be828ddee97d5103d6ab775a9ee3ae455dda646412c4c1c6bd239ce2c",
+          "06_00_frame": "20261129011105_1.jpg sha256 29feef7982f68bacd3e7bdb2457a6b5247bc6a2536728c6645b85f1c39f7b988"
+        },
+        "normal_travel_api_entered_tamriel": true,
+        "source_actor_and_marker_spawned": true,
+        "actor_ref": "Oblivion.esm:031868",
+        "actor_base": "Oblivion.esm:031867",
+        "storage_parent_provenance": "Oblivion.esm:023777; retained as storage metadata, not used as geographic cell",
+        "geographic_cell": "Oblivion.esm:00607A",
+        "geographic_grid_x": 26,
+        "geographic_grid_y": 2,
+        "source_visual_asset_loaded": false,
+        "appearance_claim": "none; spawned AActor has a root only and no visible mesh",
+        "state_record_written": true,
+        "storage_parent_not_geography_test": "Oblivion.esm:00003C:Oblivion.esm:00607A:[26,2]",
+        "normal_tick_selected_source_package": true,
+        "candidate_current_package": "Oblivion.esm:01DC54",
+        "candidate_random_generator_is_retail": false,
+        "source_data_validated": true,
+        "source_validation_error": "",
+        "sleep_22_to_06_boundary_controls": [
+          {
+            "FIN2_or_3_stage": 2,
+            "minute_of_day": 1319,
+            "label_hhmm": 2159,
+            "model_sleep_predicate_eligible": false,
+            "matches_source_schedule_and_condition": true,
+            "source_predicate_control_only": true,
+            "stock_runtime_evidence_classification": "Stock evaluator selected fallback Eat 0BF1D1 with emitted draws; this does not mean the Sleep package was selected.",
+            "natural_sleep_selection_match_claimed": false,
+            "package_form_from_source_data": "Oblivion.esm:033F03"
+          },
+          {
+            "FIN2_or_3_stage": 2,
+            "minute_of_day": 1320,
+            "label_hhmm": 2200,
+            "model_sleep_predicate_eligible": false,
+            "matches_source_schedule_and_condition": true,
+            "source_predicate_control_only": true,
+            "stock_runtime_evidence_classification": "Stock evaluator selected fallback Eat 0BF1D1 with emitted draws; this does not mean the Sleep package was selected.",
+            "natural_sleep_selection_match_claimed": false,
+            "package_form_from_source_data": "Oblivion.esm:033F03"
+          },
+          {
+            "FIN2_or_3_stage": 2,
+            "minute_of_day": 359,
+            "label_hhmm": 559,
+            "model_sleep_predicate_eligible": false,
+            "matches_source_schedule_and_condition": true,
+            "source_predicate_control_only": true,
+            "stock_runtime_evidence_classification": "Active Eat 0BF1D1 query remained positive at both times, but fresh evaluator output was absent; selection event unresolved, not a natural-match claim.",
+            "natural_sleep_selection_match_claimed": false,
+            "package_form_from_source_data": "Oblivion.esm:033F03"
+          },
+          {
+            "FIN2_or_3_stage": 2,
+            "minute_of_day": 360,
+            "label_hhmm": 600,
+            "model_sleep_predicate_eligible": false,
+            "matches_source_schedule_and_condition": true,
+            "source_predicate_control_only": true,
+            "stock_runtime_evidence_classification": "Active Eat 0BF1D1 query remained positive at both times, but fresh evaluator output was absent; selection event unresolved, not a natural-match claim.",
+            "natural_sleep_selection_match_claimed": false,
+            "package_form_from_source_data": "Oblivion.esm:033F03"
+          },
+          {
+            "FIN2_or_3_stage": 3,
+            "minute_of_day": 1319,
+            "label_hhmm": 2159,
+            "model_sleep_predicate_eligible": false,
+            "matches_source_schedule_and_condition": true,
+            "source_predicate_control_only": true,
+            "stock_runtime_evidence_classification": "Stock evaluator selected fallback Explore 01DC54 with emitted draws; Sleep source predicate is false.",
+            "natural_sleep_selection_match_claimed": false,
+            "package_form_from_source_data": "Oblivion.esm:033F03"
+          },
+          {
+            "FIN2_or_3_stage": 3,
+            "minute_of_day": 1320,
+            "label_hhmm": 2200,
+            "model_sleep_predicate_eligible": true,
+            "matches_source_schedule_and_condition": true,
+            "source_predicate_control_only": true,
+            "stock_runtime_evidence_classification": "Stock evaluator readback selected Sleep 033F03 after EVP; direct selected-package observation.",
+            "natural_sleep_selection_match_claimed": false,
+            "package_form_from_source_data": "Oblivion.esm:033F03"
+          },
+          {
+            "FIN2_or_3_stage": 3,
+            "minute_of_day": 359,
+            "label_hhmm": 559,
+            "model_sleep_predicate_eligible": true,
+            "matches_source_schedule_and_condition": true,
+            "source_predicate_control_only": true,
+            "stock_runtime_evidence_classification": "Sleep 033F03 was active on explicit current-package readback; no distinct selection event is established by this row.",
+            "natural_sleep_selection_match_claimed": false,
+            "package_form_from_source_data": "Oblivion.esm:033F03"
+          },
+          {
+            "FIN2_or_3_stage": 3,
+            "minute_of_day": 360,
+            "label_hhmm": 600,
+            "model_sleep_predicate_eligible": false,
+            "matches_source_schedule_and_condition": true,
+            "source_predicate_control_only": true,
+            "stock_runtime_evidence_classification": "Stock evaluator selected fallback Find 0BF1D0 on emitted draw 5; Sleep source predicate is false.",
+            "natural_sleep_selection_match_claimed": false,
+            "package_form_from_source_data": "Oblivion.esm:033F03"
+          }
+        ],
+        "sleep_source_row_found": true,
+        "countdown_weekday6_stock_control": {
+          "weekday": 6,
+          "minute_of_day": 360,
+          "FIN_main_stage": 3,
+          "candidate_countdown_eligible": false,
+          "stock_readback_countdown_033F01": false,
+          "stock_evidence": "aloys-live-20261129 checkpoint: weekday 6 at 06:00 returned countdown 033F01=0"
+        },
+        "countdown_stage_controls": [
+          {
+            "synthetic_main_stage": 1,
+            "countdown_predicate_eligible": false,
+            "stock_main_quest_stage_observed": false
+          },
+          {
+            "synthetic_main_stage": 2,
+            "countdown_predicate_eligible": true,
+            "stock_main_quest_stage_observed": true
+          },
+          {
+            "synthetic_main_stage": 3,
+            "countdown_predicate_eligible": true,
+            "stock_main_quest_stage_observed": true
+          },
+          {
+            "synthetic_main_stage": 4,
+            "countdown_predicate_eligible": true,
+            "stock_main_quest_stage_observed": false
+          },
+          {
+            "synthetic_main_stage": 5,
+            "countdown_predicate_eligible": false,
+            "stock_main_quest_stage_observed": false
+          }
+        ],
+        "countdown_package_form_from_source_data": "Oblivion.esm:033F01",
+        "countdown_stage_limit_note": "Main-quest stages 2 and 3 were observed in the stock FIN boundary run; stages 1,4,5 are predicate controls. The separate side-quest MS46 stage list is 10,20,25,30,40,41,45,50,100; stage49 is not an authored stage.",
+        "countdown_source_row_found": true,
+        "source_predicate_controls": [
+          {
+            "case": "stock_MS46_stage45_false",
+            "main_quest_stage": 0,
+            "side_stage": 45,
+            "same_cell_input": true,
+            "actor_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "same_cell_marker_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "distance_argument_tes": 145.94,
+            "candidate_eligible": false,
+            "matches_decoded_ctda": true,
+            "stock_observed_control": true,
+            "stock_expected_active": false,
+            "model_matches_stock": true,
+            "stock_frame": "20261129012046_1.jpg",
+            "stock_frame_sha256": "35ed8f56276d8fa404aa4c1f9826e6a4be294d8dfbd14a8b7235ab6151766297",
+            "stock_result": "FIN0/MS46 stage45; wait 033F00 false"
+          },
+          {
+            "case": "stock_MS46_side_effect_stage100_true",
+            "main_quest_stage": 0,
+            "side_stage": 100,
+            "same_cell_input": true,
+            "actor_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "same_cell_marker_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "distance_argument_tes": 145.94,
+            "candidate_eligible": true,
+            "matches_decoded_ctda": true,
+            "stock_observed_control": true,
+            "stock_expected_active": true,
+            "model_matches_stock": true,
+            "stock_frame": "20261129012132_1.jpg",
+            "stock_frame_sha256": "c79a6d040215f61eaa6084b4bff1854d880c6c2eb3306577645f26f19707b0a0",
+            "stock_result": "SetStage MS46 50 caused actual stage100; same cell=1; distance=145.94; wait 033F00 current package=1"
+          },
+          {
+            "case": "stock_distance9999_true",
+            "main_quest_stage": 0,
+            "side_stage": 100,
+            "same_cell_input": true,
+            "actor_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "same_cell_marker_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "distance_argument_tes": 9999,
+            "candidate_eligible": true,
+            "matches_decoded_ctda": true,
+            "stock_observed_control": true,
+            "stock_expected_active": true,
+            "model_matches_stock": true,
+            "stock_frame": "20261129012325_1.jpg",
+            "stock_frame_sha256": "63251b338c7d9a9c78420ab40af841a7e83c6cf474ba44ce440780d2ea971edf",
+            "stock_result": "FIN0/MS46 stage100; same cell=1; distance=9999; wait=1"
+          },
+          {
+            "case": "stock_distance10000_false",
+            "main_quest_stage": 0,
+            "side_stage": 100,
+            "same_cell_input": true,
+            "actor_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "same_cell_marker_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "distance_argument_tes": 10000,
+            "candidate_eligible": false,
+            "matches_decoded_ctda": true,
+            "stock_observed_control": true,
+            "stock_expected_active": false,
+            "model_matches_stock": true,
+            "stock_frame": "20261129012359_1.jpg",
+            "stock_frame_sha256": "98dbe44b9eeacfe640384698f59c1df31a0e1a3b88f57c785459d4d8cec558b1",
+            "stock_result": "FIN0/MS46 stage100; same cell=1; distance=10000; wait=0"
+          },
+          {
+            "case": "stock_distance10001_false",
+            "main_quest_stage": 0,
+            "side_stage": 100,
+            "same_cell_input": true,
+            "actor_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "same_cell_marker_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "distance_argument_tes": 10001,
+            "candidate_eligible": false,
+            "matches_decoded_ctda": true,
+            "stock_observed_control": true,
+            "stock_expected_active": false,
+            "model_matches_stock": true,
+            "stock_frame": "20261129012427_1.jpg",
+            "stock_frame_sha256": "cacdf35d82399e7839c43a973fd909a14d1c6511cd008a25ee059243d5397b12",
+            "stock_result": "FIN0/MS46 stage100; same cell=1; distance=10001; wait=0"
+          },
+          {
+            "case": "stock_main_stage1_false",
+            "main_quest_stage": 1,
+            "side_stage": 100,
+            "same_cell_input": true,
+            "actor_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "same_cell_marker_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "distance_argument_tes": 9999,
+            "candidate_eligible": false,
+            "matches_decoded_ctda": true,
+            "stock_observed_control": true,
+            "stock_expected_active": false,
+            "model_matches_stock": true,
+            "stock_frame": "20261129012722_1.jpg",
+            "stock_frame_sha256": "78a0482e4ff23c7970d26240b3f34fe7a7ad28dab2c76b7cd682fc693aa9b581",
+            "stock_result": "FIN1/MS46 stage100; same cell=1; distance=9999; wait=0"
+          },
+          {
+            "case": "stock_same_cell_false_different_world_cell",
+            "main_quest_stage": 0,
+            "side_stage": 100,
+            "same_cell_input": false,
+            "actor_cell_key": "Oblivion.esm:AnvilLighthouseBasement",
+            "same_cell_marker_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "distance_argument_tes": 47.62,
+            "candidate_eligible": false,
+            "matches_decoded_ctda": true,
+            "stock_observed_control": true,
+            "stock_expected_active": false,
+            "model_matches_stock": true,
+            "actor_ref": "Oblivion.esm:031868",
+            "same_cell_marker_ref": "Oblivion.esm:031544",
+            "actual_quoted_actor_to_player_distance": 47.62,
+            "same_cell_marker_world_cell_grid_x": 26,
+            "same_cell_marker_world_cell_grid_y": 2,
+            "stock_frame": "20261129013310_1.jpg",
+            "stock_frame_sha256": "5185fbef70e2b95b467621cf69f6872f8b3ef563379b3e0ccf2aa6a5d111601a",
+            "stock_result": "In Anvil Lighthouse Basement, exact ref 031868 was moved near player; marker remained at camp grid26,2. Selected Aloys evaluator reported samecell=0, GetDistance player=47.62, wait=0.",
+            "spatial_cell_keys_derived_from_stock_observation": true
+          },
+          {
+            "case": "synthetic_side_stage49",
+            "main_quest_stage": 0,
+            "side_stage": 49,
+            "same_cell_input": true,
+            "actor_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "same_cell_marker_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "distance_argument_tes": 9999,
+            "candidate_eligible": false,
+            "matches_decoded_ctda": true,
+            "stock_observed_control": false
+          },
+          {
+            "case": "synthetic_side_stage50",
+            "main_quest_stage": 0,
+            "side_stage": 50,
+            "same_cell_input": true,
+            "actor_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "same_cell_marker_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "distance_argument_tes": 9999,
+            "candidate_eligible": true,
+            "matches_decoded_ctda": true,
+            "stock_observed_control": false
+          },
+          {
+            "case": "synthetic_same_cell_false",
+            "main_quest_stage": 0,
+            "side_stage": 100,
+            "same_cell_input": false,
+            "actor_cell_key": "Oblivion.esm:AnvilLighthouseBasement",
+            "same_cell_marker_cell_key": "Oblivion.esm:00003C:00607A:[26,2]",
+            "distance_argument_tes": 145.94,
+            "candidate_eligible": false,
+            "matches_decoded_ctda": true,
+            "stock_observed_control": false
+          }
+        ],
+        "wait_package_form_from_source_data": "Oblivion.esm:033F00",
+        "wait_package_source_row_found": true,
+        "native_predicate_limit": "Static decode proves strict GetDistance <10000 and GetInSameCell pointer equality at +0x80. Live evaluator on selected ref 031868 reports same-cell=1 against marker 031544 at camp, and same-cell=0 after ref 031868 moved to Anvil Lighthouse Basement while marker stayed at camp; matched distances are 145.94 and 47.62. Candidate derives its same-cell control from explicit actor and marker cell keys. Native scheduler thisObj and raw 0x14 referent are not fully mapped.",
+        "stock_fallback_fixture_loaded": true,
+        "stock_fallback_fixture_path": "C:/Dev/game-parity/scenarios/gameplay-rules/factory-20261127/review/shared-systems-audit/shared-release-06/Windows/OblivionParity/Content/ParityData/AloysFallbackComparison.json",
+        "stock_fallback_scope": "Selection among the final three fallback packages after earlier predicates fail. These are values emitted by the retail evaluator under EVP. The test consumes the recorded sequence; the stock random number generator and scheduler are not reproduced here.",
+        "stock_fallback_cases_present": true,
+        "fallback_first_link_ordinal_from_fixture_forms": 20,
+        "fallback_last_link_ordinal_from_fixture_forms": 22,
+        "synthetic_fallback_threshold_controls": [
+          {
+            "valid": true,
+            "error": "",
+            "selected_form": "Oblivion.esm:0BF1D0",
+            "selected_plugin": "Oblivion.esm",
+            "selected_kind": "Find",
+            "evaluated_count": 1,
+            "random_draws_consumed": 1,
+            "package_evaluations": [
+              {
+                "form": "Oblivion.esm:0BF1D0",
+                "plugin": "Oblivion.esm",
+                "kind": "Find",
+                "link_ordinal": 20,
+                "schedule_active": true,
+                "conditions_pass": true,
+                "eligible": true,
+                "conditions": [
+                  {
+                    "ordinal": 4,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 20,
+                    "threshold": 20,
+                    "supported": true,
+                    "passed": true
+                  }
+                ]
+              }
+            ],
+            "classification": "synthetic held-out threshold control; no retail outcome claimed"
+          },
+          {
+            "valid": true,
+            "error": "",
+            "selected_form": "Oblivion.esm:0BF1D1",
+            "selected_plugin": "Oblivion.esm",
+            "selected_kind": "Eat",
+            "evaluated_count": 2,
+            "random_draws_consumed": 2,
+            "package_evaluations": [
+              {
+                "form": "Oblivion.esm:0BF1D0",
+                "plugin": "Oblivion.esm",
+                "kind": "Find",
+                "link_ordinal": 20,
+                "schedule_active": true,
+                "conditions_pass": false,
+                "eligible": false,
+                "conditions": [
+                  {
+                    "ordinal": 4,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 21,
+                    "threshold": 20,
+                    "supported": true,
+                    "passed": false
+                  }
+                ]
+              },
+              {
+                "form": "Oblivion.esm:0BF1D1",
+                "plugin": "Oblivion.esm",
+                "kind": "Eat",
+                "link_ordinal": 21,
+                "schedule_active": true,
+                "conditions_pass": true,
+                "eligible": true,
+                "conditions": [
+                  {
+                    "ordinal": 3,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 50,
+                    "threshold": 50,
+                    "supported": true,
+                    "passed": true
+                  }
+                ]
+              }
+            ],
+            "classification": "synthetic held-out threshold control; no retail outcome claimed"
+          },
+          {
+            "valid": true,
+            "error": "",
+            "selected_form": "Oblivion.esm:01DC54",
+            "selected_plugin": "DLCBattlehornCastle.esp",
+            "selected_kind": "Wander",
+            "evaluated_count": 3,
+            "random_draws_consumed": 2,
+            "package_evaluations": [
+              {
+                "form": "Oblivion.esm:0BF1D0",
+                "plugin": "Oblivion.esm",
+                "kind": "Find",
+                "link_ordinal": 20,
+                "schedule_active": true,
+                "conditions_pass": false,
+                "eligible": false,
+                "conditions": [
+                  {
+                    "ordinal": 4,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 21,
+                    "threshold": 20,
+                    "supported": true,
+                    "passed": false
+                  }
+                ]
+              },
+              {
+                "form": "Oblivion.esm:0BF1D1",
+                "plugin": "Oblivion.esm",
+                "kind": "Eat",
+                "link_ordinal": 21,
+                "schedule_active": true,
+                "conditions_pass": false,
+                "eligible": false,
+                "conditions": [
+                  {
+                    "ordinal": 3,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 51,
+                    "threshold": 50,
+                    "supported": true,
+                    "passed": false
+                  }
+                ]
+              },
+              {
+                "form": "Oblivion.esm:01DC54",
+                "plugin": "DLCBattlehornCastle.esp",
+                "kind": "Wander",
+                "link_ordinal": 22,
+                "schedule_active": true,
+                "conditions_pass": true,
+                "eligible": true,
+                "conditions": []
+              }
+            ],
+            "classification": "synthetic held-out threshold control; no retail outcome claimed"
+          },
+          {
+            "valid": true,
+            "error": "",
+            "selected_form": "Oblivion.esm:01DC54",
+            "selected_plugin": "DLCBattlehornCastle.esp",
+            "selected_kind": "Wander",
+            "evaluated_count": 3,
+            "random_draws_consumed": 2,
+            "package_evaluations": [
+              {
+                "form": "Oblivion.esm:0BF1D0",
+                "plugin": "Oblivion.esm",
+                "kind": "Find",
+                "link_ordinal": 20,
+                "schedule_active": true,
+                "conditions_pass": false,
+                "eligible": false,
+                "conditions": [
+                  {
+                    "ordinal": 4,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 100,
+                    "threshold": 20,
+                    "supported": true,
+                    "passed": false
+                  }
+                ]
+              },
+              {
+                "form": "Oblivion.esm:0BF1D1",
+                "plugin": "Oblivion.esm",
+                "kind": "Eat",
+                "link_ordinal": 21,
+                "schedule_active": true,
+                "conditions_pass": false,
+                "eligible": false,
+                "conditions": [
+                  {
+                    "ordinal": 3,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 100,
+                    "threshold": 50,
+                    "supported": true,
+                    "passed": false
+                  }
+                ]
+              },
+              {
+                "form": "Oblivion.esm:01DC54",
+                "plugin": "DLCBattlehornCastle.esp",
+                "kind": "Wander",
+                "link_ordinal": 22,
+                "schedule_active": true,
+                "conditions_pass": true,
+                "eligible": true,
+                "conditions": []
+              }
+            ],
+            "classification": "synthetic held-out threshold control; no retail outcome claimed"
+          }
+        ],
+        "stock_fallback_case_results": [
+          {
+            "valid": true,
+            "error": "",
+            "selected_form": "Oblivion.esm:0BF1D1",
+            "selected_plugin": "Oblivion.esm",
+            "selected_kind": "Eat",
+            "evaluated_count": 2,
+            "random_draws_consumed": 2,
+            "package_evaluations": [
+              {
+                "form": "Oblivion.esm:0BF1D0",
+                "plugin": "Oblivion.esm",
+                "kind": "Find",
+                "link_ordinal": 20,
+                "schedule_active": true,
+                "conditions_pass": false,
+                "eligible": false,
+                "conditions": [
+                  {
+                    "ordinal": 4,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 97,
+                    "threshold": 20,
+                    "supported": true,
+                    "passed": false
+                  }
+                ]
+              },
+              {
+                "form": "Oblivion.esm:0BF1D1",
+                "plugin": "Oblivion.esm",
+                "kind": "Eat",
+                "link_ordinal": 21,
+                "schedule_active": true,
+                "conditions_pass": true,
+                "eligible": true,
+                "conditions": [
+                  {
+                    "ordinal": 3,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 47,
+                    "threshold": 50,
+                    "supported": true,
+                    "passed": true
+                  }
+                ]
+              }
+            ],
+            "case_time": "21:59",
+            "recorded_fin_stage": 2,
+            "stock_evaluator_draws": [
+              97,
+              47
+            ],
+            "stock_observed_selected_form": "Oblivion.esm:0BF1D1",
+            "matches_stock_case": true,
+            "stock_rng_reproduced": false,
+            "retail_frame_pins": {
+              "20261129005403_1.jpg": "0796007e8c493beb5a558ac5a857460c0b004130514f8d08e047b4e88095c724"
+            }
+          },
+          {
+            "valid": true,
+            "error": "",
+            "selected_form": "Oblivion.esm:0BF1D1",
+            "selected_plugin": "Oblivion.esm",
+            "selected_kind": "Eat",
+            "evaluated_count": 2,
+            "random_draws_consumed": 2,
+            "package_evaluations": [
+              {
+                "form": "Oblivion.esm:0BF1D0",
+                "plugin": "Oblivion.esm",
+                "kind": "Find",
+                "link_ordinal": 20,
+                "schedule_active": true,
+                "conditions_pass": false,
+                "eligible": false,
+                "conditions": [
+                  {
+                    "ordinal": 4,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 89,
+                    "threshold": 20,
+                    "supported": true,
+                    "passed": false
+                  }
+                ]
+              },
+              {
+                "form": "Oblivion.esm:0BF1D1",
+                "plugin": "Oblivion.esm",
+                "kind": "Eat",
+                "link_ordinal": 21,
+                "schedule_active": true,
+                "conditions_pass": true,
+                "eligible": true,
+                "conditions": [
+                  {
+                    "ordinal": 3,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 17,
+                    "threshold": 50,
+                    "supported": true,
+                    "passed": true
+                  }
+                ]
+              }
+            ],
+            "case_time": "22:00",
+            "recorded_fin_stage": 2,
+            "stock_evaluator_draws": [
+              89,
+              17
+            ],
+            "stock_observed_selected_form": "Oblivion.esm:0BF1D1",
+            "matches_stock_case": true,
+            "stock_rng_reproduced": false,
+            "retail_frame_pins": {
+              "20261129005403_1.jpg": "0796007e8c493beb5a558ac5a857460c0b004130514f8d08e047b4e88095c724",
+              "20261129005426_1.jpg": "731f85b2ad965d10a507a8000fd837ae68c2b4fec8d1973143a67ea147c7c03d"
+            }
+          },
+          {
+            "valid": true,
+            "error": "",
+            "selected_form": "Oblivion.esm:0BF1D0",
+            "selected_plugin": "Oblivion.esm",
+            "selected_kind": "Find",
+            "evaluated_count": 1,
+            "random_draws_consumed": 1,
+            "package_evaluations": [
+              {
+                "form": "Oblivion.esm:0BF1D0",
+                "plugin": "Oblivion.esm",
+                "kind": "Find",
+                "link_ordinal": 20,
+                "schedule_active": true,
+                "conditions_pass": true,
+                "eligible": true,
+                "conditions": [
+                  {
+                    "ordinal": 4,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 5,
+                    "threshold": 20,
+                    "supported": true,
+                    "passed": true
+                  }
+                ]
+              }
+            ],
+            "case_time": "06:00",
+            "recorded_fin_stage": 3,
+            "stock_evaluator_draws": [
+              5
+            ],
+            "stock_observed_selected_form": "Oblivion.esm:0BF1D0",
+            "matches_stock_case": true,
+            "stock_rng_reproduced": false,
+            "retail_frame_pins": {
+              "20261129005523_1.jpg": "20205d892dcb4e3aabbf536d9d3d1f5afef2f01e62f0b9eca54c7683f72f3bb0",
+              "20261129005541_1.jpg": "763aca631df0d11edeafda2c89d339ba430ed83b8b285d3da15c3f436f0f37b9"
+            }
+          },
+          {
+            "valid": true,
+            "error": "",
+            "selected_form": "Oblivion.esm:01DC54",
+            "selected_plugin": "DLCBattlehornCastle.esp",
+            "selected_kind": "Wander",
+            "evaluated_count": 3,
+            "random_draws_consumed": 2,
+            "package_evaluations": [
+              {
+                "form": "Oblivion.esm:0BF1D0",
+                "plugin": "Oblivion.esm",
+                "kind": "Find",
+                "link_ordinal": 20,
+                "schedule_active": true,
+                "conditions_pass": false,
+                "eligible": false,
+                "conditions": [
+                  {
+                    "ordinal": 4,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 86,
+                    "threshold": 20,
+                    "supported": true,
+                    "passed": false
+                  }
+                ]
+              },
+              {
+                "form": "Oblivion.esm:0BF1D1",
+                "plugin": "Oblivion.esm",
+                "kind": "Eat",
+                "link_ordinal": 21,
+                "schedule_active": true,
+                "conditions_pass": false,
+                "eligible": false,
+                "conditions": [
+                  {
+                    "ordinal": 3,
+                    "function": "GetRandomPercent",
+                    "param1_form": "",
+                    "op": "<=",
+                    "actual": 54,
+                    "threshold": 50,
+                    "supported": true,
+                    "passed": false
+                  }
+                ]
+              },
+              {
+                "form": "Oblivion.esm:01DC54",
+                "plugin": "DLCBattlehornCastle.esp",
+                "kind": "Wander",
+                "link_ordinal": 22,
+                "schedule_active": true,
+                "conditions_pass": true,
+                "eligible": true,
+                "conditions": []
+              }
+            ],
+            "case_time": "21:59",
+            "recorded_fin_stage": 3,
+            "stock_evaluator_draws": [
+              86,
+              54
+            ],
+            "stock_observed_selected_form": "Oblivion.esm:01DC54",
+            "matches_stock_case": true,
+            "stock_rng_reproduced": false,
+            "retail_frame_pins": {
+              "20261129005550_1.jpg": "9ee671de6872b369adb20da09a9e1eebf1c913a6431a39114503243d52f3a30e"
+            }
+          }
+        ],
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "phase": "aloys-clock-offcell",
+      "argv": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-NoSteam",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-UserDir=C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-clock-offcell",
+        "-AbsLog=C:\\Dev\\gp-qual-aloys06\\aloys-clock-offcell.log",
+        "-ParityScenario=aloys-clock-offcell",
+        "-ParityReport=C:\\Dev\\gp-qual-aloys06\\aloys-clock-offcell.json"
+      ],
+      "pid": 3460,
+      "started_unix": 1795953959.3289247,
+      "elapsed_seconds": 1.733,
+      "exit_code": 0,
+      "timed_out": false,
+      "userdir": "C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-clock-offcell",
+      "report": "C:\\Dev\\gp-qual-aloys06\\aloys-clock-offcell.json",
+      "report_sha256": "1664e3f0fde26c2c7d6d11c2c0b73f23efe93573e060967f2a462fc4b24c0e6f",
+      "result": {
+        "schema": 1,
+        "phase": "aloys-clock-offcell",
+        "engine": "5.9.0-60738873+++UE5+Release-5.9",
+        "scope": "Isolated Shipping candidate: source-driven ordered package predicate evaluator and opaque placed-reference placement. It does not render a retail NPC or implement AI movement/actions.",
+        "source_plugin_identity": "Oblivion.esm:031867 winning base source AltarESPMain.esp; placed Oblivion.esm:031868; package-link order comes from AloysPackages.json link_ordinal.",
+        "normal_runtime_limits": "The ordinary world tick reads the persisted UParityState quest/time snapshot and live player, placed actor and marker transforms. TimeScale=30 is supported by the typed stock global readback. Candidate time advances with actual unpaused world delta while a player is active, including travel when Aloys is unloaded; the title/load-title flow is held at its loaded state. The current project's in-world menus do not pause UWorld, so this code does not freeze those pages by name. Retail title/menu clock semantics are unmeasured. Candidate schedule selection runs on source schedule activation boundary changes, quest-stage changes, actor/marker/player cell changes, or GetDistance threshold crossings; it does not reroll a random fallback at every game minute. Stock scheduler cadence and persistence/reevaluation lifecycle remain experimental. Per-evaluation FRandomStream uses a candidate-only seed. Root-only actors prove package selection state, not visible sleep/wake animation, locomotion or full-world presentation. Live selected-ref cases reported GetInSameCell(marker)=1 in camp and 0 when the exact actor moved to Anvil Lighthouse Basement; GetDistance(player) was 145.94 and 47.62 respectively. Native caller/0x14 identity is not fully mapped.",
+        "stock_natural_reevaluation_observation": {
+          "before_game_hour": 21.983333,
+          "before_sleep_033F03": 0,
+          "initial_evp_random_draws": [
+            29,
+            39
+          ],
+          "console_release_start_utc": "2026-11-29T05:57:09.876Z",
+          "console_release_end_utc": "2026-11-29T05:57:10.363Z",
+          "reopened_utc": "2026-11-29T05:57:32.153Z",
+          "after_game_hour": 22.17,
+          "after_sleep_033F03": 1,
+          "repeated_true_utc": "2026-11-29T05:57:55.835Z",
+          "max_wall_seconds_from_release_to_true_readback": 45.959,
+          "approx_unpaused_seconds": 22.3,
+          "exact_reevaluation_time_sampled": false,
+          "before_frame": "20261129005709_1.jpg sha256 BF28534C6B3D4514BB3AAA040A26BA68F0CA6C53A53A3261D281AE25BC89C5A1",
+          "after_frame": "20261129005806_1.jpg sha256 2FE1CBF5862349364A87AED4D03CA47970CFAC2EEA3C668A6E1D8F87703054E5",
+          "separation_note": "This was a natural unpaused interval after explicit paused-console time/stage setup. No EVP was entered after release. The test establishes an upper-bound observation, not an exact scheduler delay."
+        },
+        "stock_fin2_morning_active_package_continuation": {
+          "fin_stage": 2,
+          "weekday": 6,
+          "package_form": "Oblivion.esm:0BF1D1",
+          "package_name": "Eat",
+          "current_package_query_positive_at_05_59": true,
+          "current_package_query_positive_at_06_00": true,
+          "fresh_evaluator_output_emitted": false,
+          "selection_event_observed": false,
+          "classification": "Observed active-package continuity across two explicit readbacks; no fresh evaluator output was emitted, so whether a new selection occurred is unresolved. Do not count this as a natural selection match.",
+          "05_59_frame": "20261129011037_1.jpg sha256 d7795b1be828ddee97d5103d6ab775a9ee3ae455dda646412c4c1c6bd239ce2c",
+          "06_00_frame": "20261129011105_1.jpg sha256 29feef7982f68bacd3e7bdb2457a6b5247bc6a2536728c6645b85f1c39f7b988"
+        },
+        "saved_and_loaded_before_offcell_wait": true,
+        "player_cell_during_wait": "0002C1C1",
+        "Aloys_unloaded_during_wait": true,
+        "seed_weekday": 6,
+        "seed_minute_of_day": 1319,
+        "stock_time_scale_game_seconds_per_real_second": 30,
+        "elapsed_world_seconds": 2.200358393602073,
+        "minute_after_offcell_wait": 1320,
+        "weekday_after_offcell_wait": 6,
+        "schedule_reevaluations_without_Aloys_loaded": 0,
+        "clock_advanced_without_Aloys_loaded": true,
+        "offcell_updated_clock_persisted_and_reloaded": true,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "phase": "aloys-normal-route",
+      "argv": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-NoSteam",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-UserDir=C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-normal-route",
+        "-AbsLog=C:\\Dev\\gp-qual-aloys06\\aloys-normal-route.log",
+        "-ParityScenario=aloys-normal-route",
+        "-ParityReport=C:\\Dev\\gp-qual-aloys06\\aloys-normal-route.json"
+      ],
+      "pid": 31244,
+      "started_unix": 1795953961.062303,
+      "elapsed_seconds": 1.726,
+      "exit_code": 0,
+      "timed_out": false,
+      "userdir": "C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-normal-route",
+      "report": "C:\\Dev\\gp-qual-aloys06\\aloys-normal-route.json",
+      "report_sha256": "2accfc766632d4956ba6e13aa9dca16de4a41e190c528c54bc06db99c18904b7",
+      "result": {
+        "schema": 1,
+        "phase": "aloys-normal-route",
+        "engine": "5.9.0-60738873+++UE5+Release-5.9",
+        "scope": "Isolated Shipping candidate: source-driven ordered package predicate evaluator and opaque placed-reference placement. It does not render a retail NPC or implement AI movement/actions.",
+        "source_plugin_identity": "Oblivion.esm:031867 winning base source AltarESPMain.esp; placed Oblivion.esm:031868; package-link order comes from AloysPackages.json link_ordinal.",
+        "normal_runtime_limits": "The ordinary world tick reads the persisted UParityState quest/time snapshot and live player, placed actor and marker transforms. TimeScale=30 is supported by the typed stock global readback. Candidate time advances with actual unpaused world delta while a player is active, including travel when Aloys is unloaded; the title/load-title flow is held at its loaded state. The current project's in-world menus do not pause UWorld, so this code does not freeze those pages by name. Retail title/menu clock semantics are unmeasured. Candidate schedule selection runs on source schedule activation boundary changes, quest-stage changes, actor/marker/player cell changes, or GetDistance threshold crossings; it does not reroll a random fallback at every game minute. Stock scheduler cadence and persistence/reevaluation lifecycle remain experimental. Per-evaluation FRandomStream uses a candidate-only seed. Root-only actors prove package selection state, not visible sleep/wake animation, locomotion or full-world presentation. Live selected-ref cases reported GetInSameCell(marker)=1 in camp and 0 when the exact actor moved to Anvil Lighthouse Basement; GetDistance(player) was 145.94 and 47.62 respectively. Native caller/0x14 identity is not fully mapped.",
+        "stock_natural_reevaluation_observation": {
+          "before_game_hour": 21.983333,
+          "before_sleep_033F03": 0,
+          "initial_evp_random_draws": [
+            29,
+            39
+          ],
+          "console_release_start_utc": "2026-11-29T05:57:09.876Z",
+          "console_release_end_utc": "2026-11-29T05:57:10.363Z",
+          "reopened_utc": "2026-11-29T05:57:32.153Z",
+          "after_game_hour": 22.17,
+          "after_sleep_033F03": 1,
+          "repeated_true_utc": "2026-11-29T05:57:55.835Z",
+          "max_wall_seconds_from_release_to_true_readback": 45.959,
+          "approx_unpaused_seconds": 22.3,
+          "exact_reevaluation_time_sampled": false,
+          "before_frame": "20261129005709_1.jpg sha256 BF28534C6B3D4514BB3AAA040A26BA68F0CA6C53A53A3261D281AE25BC89C5A1",
+          "after_frame": "20261129005806_1.jpg sha256 2FE1CBF5862349364A87AED4D03CA47970CFAC2EEA3C668A6E1D8F87703054E5",
+          "separation_note": "This was a natural unpaused interval after explicit paused-console time/stage setup. No EVP was entered after release. The test establishes an upper-bound observation, not an exact scheduler delay."
+        },
+        "stock_fin2_morning_active_package_continuation": {
+          "fin_stage": 2,
+          "weekday": 6,
+          "package_form": "Oblivion.esm:0BF1D1",
+          "package_name": "Eat",
+          "current_package_query_positive_at_05_59": true,
+          "current_package_query_positive_at_06_00": true,
+          "fresh_evaluator_output_emitted": false,
+          "selection_event_observed": false,
+          "classification": "Observed active-package continuity across two explicit readbacks; no fresh evaluator output was emitted, so whether a new selection occurred is unresolved. Do not count this as a natural selection match.",
+          "05_59_frame": "20261129011037_1.jpg sha256 d7795b1be828ddee97d5103d6ab775a9ee3ae455dda646412c4c1c6bd239ce2c",
+          "06_00_frame": "20261129011105_1.jpg sha256 29feef7982f68bacd3e7bdb2457a6b5247bc6a2536728c6645b85f1c39f7b988"
+        },
+        "fixture_state_saved_then_reloaded": true,
+        "quest_and_clock_values_came_from_loaded_snapshot": true,
+        "fixture_inputs_are_diagnostic_seed": true,
+        "seed_main_quest_stage": 3,
+        "seed_side_quest_stage": 0,
+        "seed_weekday": 6,
+        "seed_minute_of_day": 1319,
+        "clock_seed_evidence": "Candidate state in slot 1 before ordinary Tamriel travel; six-day/21:59 or 05:59 is a diagnostic fixture input.",
+        "ordinary_player_travel_api_entered_tamriel": true,
+        "source_placed_actor_and_marker_spawned": true,
+        "source_package_or_spawn_error": "",
+        "source_visual_asset_loaded": false,
+        "appearance_claim": "none; source identities use root-only AActor instances with no mesh or animation",
+        "storage_parent_provenance": "Oblivion.esm:023777; not used as the geographic cell",
+        "actor_ref": "Oblivion.esm:031868",
+        "actor_base": "Oblivion.esm:031867",
+        "same_cell_marker_ref": "Oblivion.esm:031544",
+        "geographic_cell": "Oblivion.esm:00607A",
+        "geographic_grid_x": 26,
+        "geographic_grid_y": 2,
+        "desired_actor_to_player_distance_tes": 145.94,
+        "player_capsule_half_height_cm": 90,
+        "player_horizontal_offset_cm_from_live_actor_origin": 188.08817164737027,
+        "player_pose_setup": "Diagnostic teleport from the live source actor origin: X plus computed horizontal offset, Z plus capsule half-height. Absolute source actor origin and post-tick player transform are both reported; this matches distance, not an exact stock pose.",
+        "ordinary_home_route_ready": true,
+        "ordinary_world_tick_evaluated_loaded_snapshot": true,
+        "runtime_player_cell": "TamrielLandscape",
+        "runtime_main_quest_stage": 3,
+        "runtime_side_quest_stage": 0,
+        "runtime_weekday": 6,
+        "runtime_minute_of_day": 1320,
+        "runtime_game_clock_remainder_seconds": 18.003982543945312,
+        "schedule_reevaluation_count": 2,
+        "stock_time_scale_game_seconds_per_real_second": 30,
+        "stock_time_scale_source_backed": true,
+        "stock_scheduler_cadence_verified": false,
+        "candidate_rng": "FMath::Rand seed -> local FRandomStream; not stock RNG",
+        "candidate_current_package": "Oblivion.esm:033F03",
+        "ordinary_tick_evaluations": [
+          {
+            "trigger": "persisted_quest_state_change",
+            "weekday": 6,
+            "minute_of_day": 1319,
+            "world_elapsed_seconds": 0.5324828028678894,
+            "selected_source_package": "Oblivion.esm:01DC54",
+            "used_recorded_stock_random_draws": false,
+            "random_draws_consumed": 0,
+            "distance_argument_tes": 145.93999999999784
+          },
+          {
+            "trigger": "package_schedule_boundary",
+            "weekday": 6,
+            "minute_of_day": 1320,
+            "world_elapsed_seconds": 2.40105938911438,
+            "selected_source_package": "Oblivion.esm:033F03",
+            "used_recorded_stock_random_draws": false,
+            "random_draws_consumed": 0,
+            "distance_argument_tes": 148.34480752647872
+          }
+        ],
+        "player_xyz_cm": [
+          51236.599168745255,
+          130397.41789672851,
+          -10556.076244740581
+        ],
+        "actor_xyz_cm": [
+          51048.91379882812,
+          130397.41789672851,
+          -10654.544542236328
+        ],
+        "marker_xyz_cm": [
+          50803.9836328125,
+          130166.10829467773,
+          -10639.019704971313
+        ],
+        "actor_to_player_distance_tes": 148.34480752647872,
+        "player_within_5_tes_of_measured_stock_distance": true,
+        "actor_and_marker_same_candidate_grid": true,
+        "player_near_actor_candidate_grid": true,
+        "presentation_limit": "No rendered NPC, body mesh, animation, sleep pose or locomotion is implemented; this capture verifies data-driven package state on the ordinary travel/tick path.",
+        "source_derived_expected_sleep_form": "Oblivion.esm:033F03",
+        "candidate_sleep_selection_matches_source_time": true,
+        "normal_tick_state_saved_and_reloaded": true,
+        "reloaded_package_and_quest_clock_match": true,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "phase": "aloys-title-clock",
+      "argv": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-NoSteam",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-UserDir=C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-normal-route",
+        "-AbsLog=C:\\Dev\\gp-qual-aloys06\\aloys-title-clock.log",
+        "-ParityScenario=aloys-title-clock",
+        "-ParityReport=C:\\Dev\\gp-qual-aloys06\\aloys-title-clock.json"
+      ],
+      "pid": 83828,
+      "started_unix": 1795953962.7889645,
+      "elapsed_seconds": 2.673,
+      "exit_code": 0,
+      "timed_out": false,
+      "userdir": "C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-normal-route",
+      "report": "C:\\Dev\\gp-qual-aloys06\\aloys-title-clock.json",
+      "report_sha256": "e10358cadb935c901d2c8009b0b58154a7a9519c0d25040dc56dc9f682d36c49",
+      "result": {
+        "schema": 1,
+        "phase": "aloys-title-clock",
+        "engine": "5.9.0-60738873+++UE5+Release-5.9",
+        "scope": "Isolated Shipping candidate: source-driven ordered package predicate evaluator and opaque placed-reference placement. It does not render a retail NPC or implement AI movement/actions.",
+        "source_plugin_identity": "Oblivion.esm:031867 winning base source AltarESPMain.esp; placed Oblivion.esm:031868; package-link order comes from AloysPackages.json link_ordinal.",
+        "normal_runtime_limits": "The ordinary world tick reads the persisted UParityState quest/time snapshot and live player, placed actor and marker transforms. TimeScale=30 is supported by the typed stock global readback. Candidate time advances with actual unpaused world delta while a player is active, including travel when Aloys is unloaded; the title/load-title flow is held at its loaded state. The current project's in-world menus do not pause UWorld, so this code does not freeze those pages by name. Retail title/menu clock semantics are unmeasured. Candidate schedule selection runs on source schedule activation boundary changes, quest-stage changes, actor/marker/player cell changes, or GetDistance threshold crossings; it does not reroll a random fallback at every game minute. Stock scheduler cadence and persistence/reevaluation lifecycle remain experimental. Per-evaluation FRandomStream uses a candidate-only seed. Root-only actors prove package selection state, not visible sleep/wake animation, locomotion or full-world presentation. Live selected-ref cases reported GetInSameCell(marker)=1 in camp and 0 when the exact actor moved to Anvil Lighthouse Basement; GetDistance(player) was 145.94 and 47.62 respectively. Native caller/0x14 identity is not fully mapped.",
+        "stock_natural_reevaluation_observation": {
+          "before_game_hour": 21.983333,
+          "before_sleep_033F03": 0,
+          "initial_evp_random_draws": [
+            29,
+            39
+          ],
+          "console_release_start_utc": "2026-11-29T05:57:09.876Z",
+          "console_release_end_utc": "2026-11-29T05:57:10.363Z",
+          "reopened_utc": "2026-11-29T05:57:32.153Z",
+          "after_game_hour": 22.17,
+          "after_sleep_033F03": 1,
+          "repeated_true_utc": "2026-11-29T05:57:55.835Z",
+          "max_wall_seconds_from_release_to_true_readback": 45.959,
+          "approx_unpaused_seconds": 22.3,
+          "exact_reevaluation_time_sampled": false,
+          "before_frame": "20261129005709_1.jpg sha256 BF28534C6B3D4514BB3AAA040A26BA68F0CA6C53A53A3261D281AE25BC89C5A1",
+          "after_frame": "20261129005806_1.jpg sha256 2FE1CBF5862349364A87AED4D03CA47970CFAC2EEA3C668A6E1D8F87703054E5",
+          "separation_note": "This was a natural unpaused interval after explicit paused-console time/stage setup. No EVP was entered after release. The test establishes an upper-bound observation, not an exact scheduler delay."
+        },
+        "stock_fin2_morning_active_package_continuation": {
+          "fin_stage": 2,
+          "weekday": 6,
+          "package_form": "Oblivion.esm:0BF1D1",
+          "package_name": "Eat",
+          "current_package_query_positive_at_05_59": true,
+          "current_package_query_positive_at_06_00": true,
+          "fresh_evaluator_output_emitted": false,
+          "selection_event_observed": false,
+          "classification": "Observed active-package continuity across two explicit readbacks; no fresh evaluator output was emitted, so whether a new selection occurred is unresolved. Do not count this as a natural selection match.",
+          "05_59_frame": "20261129011037_1.jpg sha256 d7795b1be828ddee97d5103d6ab775a9ee3ae455dda646412c4c1c6bd239ce2c",
+          "06_00_frame": "20261129011105_1.jpg sha256 29feef7982f68bacd3e7bdb2457a6b5247bc6a2536728c6645b85f1c39f7b988"
+        },
+        "fresh_process_started_on_title": true,
+        "prior_process_slot2_available": true,
+        "title_load_preselection_opened_without_loading": true,
+        "fresh_title_minute_before_wait": 720,
+        "fresh_title_weekday_before_wait": 0,
+        "selected_title_slot": 2,
+        "fresh_title_preselection_elapsed_world_seconds": 1.2000293731689453,
+        "fresh_title_minute_after_wait": 720,
+        "fresh_title_clock_unchanged_before_yes_load": true,
+        "fresh_process_yes_load_restored_saved_slot": true,
+        "loaded_slot_minute_of_day": 1320,
+        "loaded_slot_player_cell": "TamrielLandscape",
+        "loaded_slot_main_quest_stage": 3,
+        "loaded_slot_active_package": "Oblivion.esm:033F03",
+        "loaded_slot_schedule_evaluation_count": 2,
+        "active_play_elapsed_world_seconds": 2.4000396728515625,
+        "active_play_minute_after_wait": 1321,
+        "loaded_gameplay_clock_advanced_with_world_delta": true,
+        "active_package_after_first_gameplay_wait": "Oblivion.esm:033F03",
+        "active_package_schedule_evaluation_count_after_wait": 2,
+        "loaded_active_package_preserved_without_reselection": true,
+        "live_title_wait_elapsed_world_seconds": 1.2002712488174438,
+        "live_title_continue_clock_unchanged_before_confirm": true,
+        "live_title_continue_restored_latest_saved_slot": true,
+        "continued_saved_minute_of_day": 1320,
+        "stock_title_clock_semantics_measured": false,
+        "candidate_title_freeze_is_stock_verified": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "phase": "aloys-morning-route",
+      "argv": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-NoSteam",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-UserDir=C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-morning-route",
+        "-AbsLog=C:\\Dev\\gp-qual-aloys06\\aloys-morning-route.log",
+        "-ParityScenario=aloys-morning-route",
+        "-ParityReport=C:\\Dev\\gp-qual-aloys06\\aloys-morning-route.json"
+      ],
+      "pid": 5292,
+      "started_unix": 1795953965.4648597,
+      "elapsed_seconds": 2.72,
+      "exit_code": 0,
+      "timed_out": false,
+      "userdir": "C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-morning-route",
+      "report": "C:\\Dev\\gp-qual-aloys06\\aloys-morning-route.json",
+      "report_sha256": "137aca44ad793a3624ed80fd613df0ad512bc478d550da39a24ba4f411d5c088",
+      "result": {
+        "schema": 1,
+        "phase": "aloys-morning-route",
+        "engine": "5.9.0-60738873+++UE5+Release-5.9",
+        "scope": "Isolated Shipping candidate: source-driven ordered package predicate evaluator and opaque placed-reference placement. It does not render a retail NPC or implement AI movement/actions.",
+        "source_plugin_identity": "Oblivion.esm:031867 winning base source AltarESPMain.esp; placed Oblivion.esm:031868; package-link order comes from AloysPackages.json link_ordinal.",
+        "normal_runtime_limits": "The ordinary world tick reads the persisted UParityState quest/time snapshot and live player, placed actor and marker transforms. TimeScale=30 is supported by the typed stock global readback. Candidate time advances with actual unpaused world delta while a player is active, including travel when Aloys is unloaded; the title/load-title flow is held at its loaded state. The current project's in-world menus do not pause UWorld, so this code does not freeze those pages by name. Retail title/menu clock semantics are unmeasured. Candidate schedule selection runs on source schedule activation boundary changes, quest-stage changes, actor/marker/player cell changes, or GetDistance threshold crossings; it does not reroll a random fallback at every game minute. Stock scheduler cadence and persistence/reevaluation lifecycle remain experimental. Per-evaluation FRandomStream uses a candidate-only seed. Root-only actors prove package selection state, not visible sleep/wake animation, locomotion or full-world presentation. Live selected-ref cases reported GetInSameCell(marker)=1 in camp and 0 when the exact actor moved to Anvil Lighthouse Basement; GetDistance(player) was 145.94 and 47.62 respectively. Native caller/0x14 identity is not fully mapped.",
+        "stock_natural_reevaluation_observation": {
+          "before_game_hour": 21.983333,
+          "before_sleep_033F03": 0,
+          "initial_evp_random_draws": [
+            29,
+            39
+          ],
+          "console_release_start_utc": "2026-11-29T05:57:09.876Z",
+          "console_release_end_utc": "2026-11-29T05:57:10.363Z",
+          "reopened_utc": "2026-11-29T05:57:32.153Z",
+          "after_game_hour": 22.17,
+          "after_sleep_033F03": 1,
+          "repeated_true_utc": "2026-11-29T05:57:55.835Z",
+          "max_wall_seconds_from_release_to_true_readback": 45.959,
+          "approx_unpaused_seconds": 22.3,
+          "exact_reevaluation_time_sampled": false,
+          "before_frame": "20261129005709_1.jpg sha256 BF28534C6B3D4514BB3AAA040A26BA68F0CA6C53A53A3261D281AE25BC89C5A1",
+          "after_frame": "20261129005806_1.jpg sha256 2FE1CBF5862349364A87AED4D03CA47970CFAC2EEA3C668A6E1D8F87703054E5",
+          "separation_note": "This was a natural unpaused interval after explicit paused-console time/stage setup. No EVP was entered after release. The test establishes an upper-bound observation, not an exact scheduler delay."
+        },
+        "stock_fin2_morning_active_package_continuation": {
+          "fin_stage": 2,
+          "weekday": 6,
+          "package_form": "Oblivion.esm:0BF1D1",
+          "package_name": "Eat",
+          "current_package_query_positive_at_05_59": true,
+          "current_package_query_positive_at_06_00": true,
+          "fresh_evaluator_output_emitted": false,
+          "selection_event_observed": false,
+          "classification": "Observed active-package continuity across two explicit readbacks; no fresh evaluator output was emitted, so whether a new selection occurred is unresolved. Do not count this as a natural selection match.",
+          "05_59_frame": "20261129011037_1.jpg sha256 d7795b1be828ddee97d5103d6ab775a9ee3ae455dda646412c4c1c6bd239ce2c",
+          "06_00_frame": "20261129011105_1.jpg sha256 29feef7982f68bacd3e7bdb2457a6b5247bc6a2536728c6645b85f1c39f7b988"
+        },
+        "fixture_state_saved_then_reloaded": true,
+        "quest_and_clock_values_came_from_loaded_snapshot": true,
+        "fixture_inputs_are_diagnostic_seed": true,
+        "seed_main_quest_stage": 3,
+        "seed_side_quest_stage": 0,
+        "seed_weekday": 6,
+        "seed_minute_of_day": 359,
+        "clock_seed_evidence": "Candidate state in slot 1 before ordinary Tamriel travel; six-day/21:59 or 05:59 is a diagnostic fixture input.",
+        "ordinary_player_travel_api_entered_tamriel": true,
+        "source_placed_actor_and_marker_spawned": true,
+        "source_package_or_spawn_error": "",
+        "source_visual_asset_loaded": false,
+        "appearance_claim": "none; source identities use root-only AActor instances with no mesh or animation",
+        "storage_parent_provenance": "Oblivion.esm:023777; not used as the geographic cell",
+        "actor_ref": "Oblivion.esm:031868",
+        "actor_base": "Oblivion.esm:031867",
+        "same_cell_marker_ref": "Oblivion.esm:031544",
+        "geographic_cell": "Oblivion.esm:00607A",
+        "geographic_grid_x": 26,
+        "geographic_grid_y": 2,
+        "desired_actor_to_player_distance_tes": 145.94,
+        "player_capsule_half_height_cm": 90,
+        "player_horizontal_offset_cm_from_live_actor_origin": 188.08817164737027,
+        "player_pose_setup": "Diagnostic teleport from the live source actor origin: X plus computed horizontal offset, Z plus capsule half-height. Absolute source actor origin and post-tick player transform are both reported; this matches distance, not an exact stock pose.",
+        "ordinary_home_route_ready": true,
+        "ordinary_world_tick_evaluated_loaded_snapshot": true,
+        "runtime_player_cell": "TamrielLandscape",
+        "runtime_main_quest_stage": 3,
+        "runtime_side_quest_stage": 0,
+        "runtime_weekday": 6,
+        "runtime_minute_of_day": 360,
+        "runtime_game_clock_remainder_seconds": 18.007740020751953,
+        "schedule_reevaluation_count": 2,
+        "stock_time_scale_game_seconds_per_real_second": 30,
+        "stock_time_scale_source_backed": true,
+        "stock_scheduler_cadence_verified": false,
+        "candidate_rng": "FMath::Rand seed -> local FRandomStream; not stock RNG",
+        "candidate_current_package": "Oblivion.esm:01DC54",
+        "ordinary_tick_evaluations": [
+          {
+            "trigger": "persisted_quest_state_change",
+            "weekday": 6,
+            "minute_of_day": 359,
+            "world_elapsed_seconds": 0.5452530980110168,
+            "selected_source_package": "Oblivion.esm:033F03",
+            "used_recorded_stock_random_draws": false,
+            "random_draws_consumed": 0,
+            "distance_argument_tes": 145.93999999999784
+          },
+          {
+            "trigger": "package_schedule_boundary",
+            "weekday": 6,
+            "minute_of_day": 360,
+            "world_elapsed_seconds": 2.4010348320007324,
+            "selected_source_package": "Oblivion.esm:01DC54",
+            "used_recorded_stock_random_draws": false,
+            "random_draws_consumed": 0,
+            "distance_argument_tes": 148.34480752647872
+          }
+        ],
+        "uncontrolled_stock_draw_comparison": {
+          "row_type": "uncontrolled_candidate_rng_comparison",
+          "stock_fixture_case_found": true,
+          "stock_evaluator_draws": [
+            5
+          ],
+          "stock_selected_form": "Oblivion.esm:0BF1D0",
+          "candidate_selected_form": "Oblivion.esm:01DC54",
+          "package_form_matches_stock": false,
+          "stock_random_generator_reproduced": false,
+          "limit": "Uncontrolled candidate FRandomStream is not the retail RNG; a differing package form is an unmatched comparison row."
+        },
+        "player_xyz_cm": [
+          51236.599168745255,
+          130397.41789672851,
+          -10556.076244740581
+        ],
+        "actor_xyz_cm": [
+          51048.91379882812,
+          130397.41789672851,
+          -10654.544542236328
+        ],
+        "marker_xyz_cm": [
+          50803.9836328125,
+          130166.10829467773,
+          -10639.019704971313
+        ],
+        "actor_to_player_distance_tes": 148.34480752647872,
+        "player_within_5_tes_of_measured_stock_distance": true,
+        "actor_and_marker_same_candidate_grid": true,
+        "player_near_actor_candidate_grid": true,
+        "presentation_limit": "No rendered NPC, body mesh, animation, sleep pose or locomotion is implemented; this capture verifies data-driven package state on the ordinary travel/tick path.",
+        "source_derived_expected_sleep_form": "Oblivion.esm:033F03",
+        "candidate_sleep_selection_matches_source_time": true,
+        "normal_tick_state_saved_and_reloaded": true,
+        "reloaded_package_and_quest_clock_match": true,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "phase": "aloys-morning-draw-replay",
+      "argv": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-NoSteam",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-UserDir=C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-morning-draw-replay",
+        "-AbsLog=C:\\Dev\\gp-qual-aloys06\\aloys-morning-draw-replay.log",
+        "-ParityScenario=aloys-morning-draw-replay",
+        "-ParityReport=C:\\Dev\\gp-qual-aloys06\\aloys-morning-draw-replay.json"
+      ],
+      "pid": 86512,
+      "started_unix": 1795953968.1858275,
+      "elapsed_seconds": 1.742,
+      "exit_code": 0,
+      "timed_out": false,
+      "userdir": "C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-morning-draw-replay",
+      "report": "C:\\Dev\\gp-qual-aloys06\\aloys-morning-draw-replay.json",
+      "report_sha256": "def794a174c7f4bde3af1df5150fd4ad6822d64be5b64eb0ed416eae08d01294",
+      "result": {
+        "schema": 1,
+        "phase": "aloys-morning-draw-replay",
+        "engine": "5.9.0-60738873+++UE5+Release-5.9",
+        "scope": "Isolated Shipping candidate: source-driven ordered package predicate evaluator and opaque placed-reference placement. It does not render a retail NPC or implement AI movement/actions.",
+        "source_plugin_identity": "Oblivion.esm:031867 winning base source AltarESPMain.esp; placed Oblivion.esm:031868; package-link order comes from AloysPackages.json link_ordinal.",
+        "normal_runtime_limits": "The ordinary world tick reads the persisted UParityState quest/time snapshot and live player, placed actor and marker transforms. TimeScale=30 is supported by the typed stock global readback. Candidate time advances with actual unpaused world delta while a player is active, including travel when Aloys is unloaded; the title/load-title flow is held at its loaded state. The current project's in-world menus do not pause UWorld, so this code does not freeze those pages by name. Retail title/menu clock semantics are unmeasured. Candidate schedule selection runs on source schedule activation boundary changes, quest-stage changes, actor/marker/player cell changes, or GetDistance threshold crossings; it does not reroll a random fallback at every game minute. Stock scheduler cadence and persistence/reevaluation lifecycle remain experimental. Per-evaluation FRandomStream uses a candidate-only seed. Root-only actors prove package selection state, not visible sleep/wake animation, locomotion or full-world presentation. Live selected-ref cases reported GetInSameCell(marker)=1 in camp and 0 when the exact actor moved to Anvil Lighthouse Basement; GetDistance(player) was 145.94 and 47.62 respectively. Native caller/0x14 identity is not fully mapped.",
+        "stock_natural_reevaluation_observation": {
+          "before_game_hour": 21.983333,
+          "before_sleep_033F03": 0,
+          "initial_evp_random_draws": [
+            29,
+            39
+          ],
+          "console_release_start_utc": "2026-11-29T05:57:09.876Z",
+          "console_release_end_utc": "2026-11-29T05:57:10.363Z",
+          "reopened_utc": "2026-11-29T05:57:32.153Z",
+          "after_game_hour": 22.17,
+          "after_sleep_033F03": 1,
+          "repeated_true_utc": "2026-11-29T05:57:55.835Z",
+          "max_wall_seconds_from_release_to_true_readback": 45.959,
+          "approx_unpaused_seconds": 22.3,
+          "exact_reevaluation_time_sampled": false,
+          "before_frame": "20261129005709_1.jpg sha256 BF28534C6B3D4514BB3AAA040A26BA68F0CA6C53A53A3261D281AE25BC89C5A1",
+          "after_frame": "20261129005806_1.jpg sha256 2FE1CBF5862349364A87AED4D03CA47970CFAC2EEA3C668A6E1D8F87703054E5",
+          "separation_note": "This was a natural unpaused interval after explicit paused-console time/stage setup. No EVP was entered after release. The test establishes an upper-bound observation, not an exact scheduler delay."
+        },
+        "stock_fin2_morning_active_package_continuation": {
+          "fin_stage": 2,
+          "weekday": 6,
+          "package_form": "Oblivion.esm:0BF1D1",
+          "package_name": "Eat",
+          "current_package_query_positive_at_05_59": true,
+          "current_package_query_positive_at_06_00": true,
+          "fresh_evaluator_output_emitted": false,
+          "selection_event_observed": false,
+          "classification": "Observed active-package continuity across two explicit readbacks; no fresh evaluator output was emitted, so whether a new selection occurred is unresolved. Do not count this as a natural selection match.",
+          "05_59_frame": "20261129011037_1.jpg sha256 d7795b1be828ddee97d5103d6ab775a9ee3ae455dda646412c4c1c6bd239ce2c",
+          "06_00_frame": "20261129011105_1.jpg sha256 29feef7982f68bacd3e7bdb2457a6b5247bc6a2536728c6645b85f1c39f7b988"
+        },
+        "fixture_state_saved_then_reloaded": true,
+        "quest_and_clock_values_came_from_loaded_snapshot": true,
+        "fixture_inputs_are_diagnostic_seed": true,
+        "seed_main_quest_stage": 3,
+        "seed_side_quest_stage": 0,
+        "seed_weekday": 6,
+        "seed_minute_of_day": 359,
+        "clock_seed_evidence": "Candidate state in slot 1 before ordinary Tamriel travel; six-day/21:59 or 05:59 is a diagnostic fixture input.",
+        "ordinary_player_travel_api_entered_tamriel": true,
+        "source_placed_actor_and_marker_spawned": true,
+        "source_package_or_spawn_error": "",
+        "source_visual_asset_loaded": false,
+        "appearance_claim": "none; source identities use root-only AActor instances with no mesh or animation",
+        "storage_parent_provenance": "Oblivion.esm:023777; not used as the geographic cell",
+        "actor_ref": "Oblivion.esm:031868",
+        "actor_base": "Oblivion.esm:031867",
+        "same_cell_marker_ref": "Oblivion.esm:031544",
+        "geographic_cell": "Oblivion.esm:00607A",
+        "geographic_grid_x": 26,
+        "geographic_grid_y": 2,
+        "desired_actor_to_player_distance_tes": 145.94,
+        "player_capsule_half_height_cm": 90,
+        "player_horizontal_offset_cm_from_live_actor_origin": 188.08817164737027,
+        "player_pose_setup": "Diagnostic teleport from the live source actor origin: X plus computed horizontal offset, Z plus capsule half-height. Absolute source actor origin and post-tick player transform are both reported; this matches distance, not an exact stock pose.",
+        "ordinary_home_route_ready": true,
+        "stock_fallback_case_loaded_from_fixture": true,
+        "stock_selected_form_from_fixture": "Oblivion.esm:0BF1D0",
+        "normal_preboundary_evaluation_succeeded": true,
+        "recorded_stock_draws_queued_for_next_ordinary_tick": true,
+        "ordinary_world_tick_evaluated_loaded_snapshot": true,
+        "runtime_player_cell": "TamrielLandscape",
+        "runtime_main_quest_stage": 3,
+        "runtime_side_quest_stage": 0,
+        "runtime_weekday": 6,
+        "runtime_minute_of_day": 360,
+        "runtime_game_clock_remainder_seconds": 18.01020622253418,
+        "schedule_reevaluation_count": 2,
+        "stock_time_scale_game_seconds_per_real_second": 30,
+        "stock_time_scale_source_backed": true,
+        "stock_scheduler_cadence_verified": false,
+        "candidate_rng": "FMath::Rand seed -> local FRandomStream; not stock RNG",
+        "candidate_current_package": "Oblivion.esm:0BF1D0",
+        "ordinary_tick_evaluations": [
+          {
+            "trigger": "pre_boundary_seed_evaluation",
+            "weekday": 6,
+            "minute_of_day": 359,
+            "world_elapsed_seconds": 0.40090832114219666,
+            "selected_source_package": "Oblivion.esm:033F03",
+            "used_recorded_stock_random_draws": false,
+            "random_draws_consumed": 0,
+            "distance_argument_tes": 145.93999999999784
+          },
+          {
+            "trigger": "package_schedule_boundary",
+            "weekday": 6,
+            "minute_of_day": 360,
+            "world_elapsed_seconds": 2.401215076446533,
+            "selected_source_package": "Oblivion.esm:0BF1D0",
+            "used_recorded_stock_random_draws": true,
+            "random_draws_consumed": 1,
+            "distance_argument_tes": 148.34480752647872,
+            "recorded_random_draw_input": [
+              5
+            ]
+          }
+        ],
+        "paired_stock_draw_ordinary_tick_matched": true,
+        "stock_draw_ordinary_tick_replay": {
+          "row_type": "recorded_stock_draw_injected_at_model_generator_boundary",
+          "stock_fixture_case_found": true,
+          "stock_evaluator_draws": [
+            5
+          ],
+          "stock_selected_form": "Oblivion.esm:0BF1D0",
+          "candidate_selected_form": "Oblivion.esm:0BF1D0",
+          "package_form_matches_stock": true,
+          "stock_random_generator_reproduced": false,
+          "limit": "Recorded stock draw was supplied to FAloysPackageModel input on the ordinary world-tick reevaluation; the selector and live placed actor/player state still ran.",
+          "ordinary_tick_consumed_recorded_draw_and_selected_stock_form": true
+        },
+        "player_xyz_cm": [
+          51236.599168745255,
+          130397.41789672851,
+          -10556.076244740581
+        ],
+        "actor_xyz_cm": [
+          51048.91379882812,
+          130397.41789672851,
+          -10654.544542236328
+        ],
+        "marker_xyz_cm": [
+          50803.9836328125,
+          130166.10829467773,
+          -10639.019704971313
+        ],
+        "actor_to_player_distance_tes": 148.34480752647872,
+        "player_within_5_tes_of_measured_stock_distance": true,
+        "actor_and_marker_same_candidate_grid": true,
+        "player_near_actor_candidate_grid": true,
+        "presentation_limit": "No rendered NPC, body mesh, animation, sleep pose or locomotion is implemented; this capture verifies data-driven package state on the ordinary travel/tick path.",
+        "source_derived_expected_sleep_form": "Oblivion.esm:033F03",
+        "candidate_sleep_selection_matches_source_time": true,
+        "normal_tick_state_saved_and_reloaded": true,
+        "reloaded_package_and_quest_clock_match": true,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "phase": "aloys-distance-crossings",
+      "argv": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-NoSteam",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-UserDir=C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-distance-crossings",
+        "-AbsLog=C:\\Dev\\gp-qual-aloys06\\aloys-distance-crossings.log",
+        "-ParityScenario=aloys-distance-crossings",
+        "-ParityReport=C:\\Dev\\gp-qual-aloys06\\aloys-distance-crossings.json"
+      ],
+      "pid": 85340,
+      "started_unix": 1795953969.9293294,
+      "elapsed_seconds": 1.64,
+      "exit_code": 0,
+      "timed_out": false,
+      "userdir": "C:\\Dev\\gp-qual-aloys06\\profiles\\aloys-distance-crossings",
+      "report": "C:\\Dev\\gp-qual-aloys06\\aloys-distance-crossings.json",
+      "report_sha256": "524100c8426fdaf7dc645251fd31b58bb9f9f2285b5ee0028e4b446cc683862c",
+      "result": {
+        "schema": 1,
+        "phase": "aloys-distance-crossings",
+        "engine": "5.9.0-60738873+++UE5+Release-5.9",
+        "scope": "Isolated Shipping candidate: source-driven ordered package predicate evaluator and opaque placed-reference placement. It does not render a retail NPC or implement AI movement/actions.",
+        "source_plugin_identity": "Oblivion.esm:031867 winning base source AltarESPMain.esp; placed Oblivion.esm:031868; package-link order comes from AloysPackages.json link_ordinal.",
+        "normal_runtime_limits": "The ordinary world tick reads the persisted UParityState quest/time snapshot and live player, placed actor and marker transforms. TimeScale=30 is supported by the typed stock global readback. Candidate time advances with actual unpaused world delta while a player is active, including travel when Aloys is unloaded; the title/load-title flow is held at its loaded state. The current project's in-world menus do not pause UWorld, so this code does not freeze those pages by name. Retail title/menu clock semantics are unmeasured. Candidate schedule selection runs on source schedule activation boundary changes, quest-stage changes, actor/marker/player cell changes, or GetDistance threshold crossings; it does not reroll a random fallback at every game minute. Stock scheduler cadence and persistence/reevaluation lifecycle remain experimental. Per-evaluation FRandomStream uses a candidate-only seed. Root-only actors prove package selection state, not visible sleep/wake animation, locomotion or full-world presentation. Live selected-ref cases reported GetInSameCell(marker)=1 in camp and 0 when the exact actor moved to Anvil Lighthouse Basement; GetDistance(player) was 145.94 and 47.62 respectively. Native caller/0x14 identity is not fully mapped.",
+        "stock_natural_reevaluation_observation": {
+          "before_game_hour": 21.983333,
+          "before_sleep_033F03": 0,
+          "initial_evp_random_draws": [
+            29,
+            39
+          ],
+          "console_release_start_utc": "2026-11-29T05:57:09.876Z",
+          "console_release_end_utc": "2026-11-29T05:57:10.363Z",
+          "reopened_utc": "2026-11-29T05:57:32.153Z",
+          "after_game_hour": 22.17,
+          "after_sleep_033F03": 1,
+          "repeated_true_utc": "2026-11-29T05:57:55.835Z",
+          "max_wall_seconds_from_release_to_true_readback": 45.959,
+          "approx_unpaused_seconds": 22.3,
+          "exact_reevaluation_time_sampled": false,
+          "before_frame": "20261129005709_1.jpg sha256 BF28534C6B3D4514BB3AAA040A26BA68F0CA6C53A53A3261D281AE25BC89C5A1",
+          "after_frame": "20261129005806_1.jpg sha256 2FE1CBF5862349364A87AED4D03CA47970CFAC2EEA3C668A6E1D8F87703054E5",
+          "separation_note": "This was a natural unpaused interval after explicit paused-console time/stage setup. No EVP was entered after release. The test establishes an upper-bound observation, not an exact scheduler delay."
+        },
+        "stock_fin2_morning_active_package_continuation": {
+          "fin_stage": 2,
+          "weekday": 6,
+          "package_form": "Oblivion.esm:0BF1D1",
+          "package_name": "Eat",
+          "current_package_query_positive_at_05_59": true,
+          "current_package_query_positive_at_06_00": true,
+          "fresh_evaluator_output_emitted": false,
+          "selection_event_observed": false,
+          "classification": "Observed active-package continuity across two explicit readbacks; no fresh evaluator output was emitted, so whether a new selection occurred is unresolved. Do not count this as a natural selection match.",
+          "05_59_frame": "20261129011037_1.jpg sha256 d7795b1be828ddee97d5103d6ab775a9ee3ae455dda646412c4c1c6bd239ce2c",
+          "06_00_frame": "20261129011105_1.jpg sha256 29feef7982f68bacd3e7bdb2457a6b5247bc6a2536728c6645b85f1c39f7b988"
+        },
+        "fixture_loaded_and_travelled_normally": true,
+        "source_actor_and_marker_are_live_instances": true,
+        "actual_actor_ref": "Oblivion.esm:031868",
+        "actual_marker_ref": "Oblivion.esm:031544",
+        "FIN_main_stage": 0,
+        "MS46_side_stage": 100,
+        "weekday": 6,
+        "minute_of_day_at_start": 840,
+        "parameter_identity_limit": "Runtime distance is measured between the named live Aloys actor instance and player actor transform; stock GetDistance caller/0x14 referent remains incompletely mapped.",
+        "placement_method": "The normal travel API spawned the sourced actor and marker; diagnostic player teleports then placed the live capsule center at measured radii. CharacterMovement was set to MOVE_None only to hold those controlled probes steady.",
+        "initial_target_distance_tes": 9999,
+        "initial_actual_distance_tes": 9999.000000000004,
+        "initial_schedule_evaluation_count": 1,
+        "source_case10_wait_and_far_rows_found": true,
+        "source_wait_form_from_predicates": "Oblivion.esm:033F00",
+        "source_far_form_from_predicates": "Oblivion.esm:02F81C",
+        "initial_candidate_package": "Oblivion.esm:033F00",
+        "live_actor_xyz_cm": [
+          51048.91379882812,
+          130397.41789672851,
+          -10654.544542236328
+        ],
+        "initial_player_xyz_cm": [
+          65334.70155309903,
+          130397.41789672851,
+          -10564.544542236328
+        ],
+        "exact_10000_actual_distance_tes": 10000.000000000004,
+        "exact_10000_evaluation_count": 2,
+        "exact_10000_crossing_reevaluated_once": true,
+        "exact_10000_candidate_package": "Oblivion.esm:02F81C",
+        "exact_10000_player_xyz_cm": [
+          65336.13033144917,
+          130397.41789672851,
+          -10564.544542236328
+        ],
+        "above_10001_actual_distance_tes": 10001,
+        "above_10001_evaluation_count": 2,
+        "10000_to_10001_same_side_did_not_reevaluate": true,
+        "above_10001_candidate_package": "Oblivion.esm:02F81C",
+        "above_10001_player_xyz_cm": [
+          65337.55910979363,
+          130397.41789672851,
+          -10564.544542236328
+        ],
+        "return_below_9999_actual_distance_tes": 9999.000000000004,
+        "return_below_9999_evaluation_count": 3,
+        "above_to_below_crossing_reevaluated_once": true,
+        "return_below_9999_candidate_package": "Oblivion.esm:033F00",
+        "same_camp_grid_for_actor_and_marker": true,
+        "actor_geo_grid": "[26,2]",
+        "marker_geo_grid": "[26,2]",
+        "runtime_FIN_main_stage": 0,
+        "runtime_MS46_side_stage": 100,
+        "runtime_player_minute_after_probes": 840,
+        "return_below_9999_player_xyz_cm": [
+          65334.70155309903,
+          130397.41789672851,
+          -10564.544542236328
+        ],
+        "case10_same_saved_source_state": true,
+        "probe_sequence_elapsed_world_seconds": 1.6005114316940308,
+        "candidate_package_transitions_match_source_rows": true,
+        "distance_strict_threshold_runtime_sequence_passed": true,
+        "threshold_state_persisted_and_reloaded": true,
+        "stock_control": "Live retail: same named actor, FIN=0/MS46=100, same-cell camp, distances 9999=>wait true; 10000 and 10001=>false. Candidate here measures the named actor/player transforms and exercises its normal Tick threshold transitions; native GetDistance caller referent is still unresolved.",
+        "normal_tick_evaluation_samples": [
+          {
+            "trigger": "distance_fixture_initial_below",
+            "minute_of_day": 840,
+            "distance_argument_tes": 9999.000000000004,
+            "world_elapsed_seconds": 0,
+            "selected_package_form": "Oblivion.esm:033F00"
+          },
+          {
+            "trigger": "distance_threshold_crossing",
+            "minute_of_day": 840,
+            "distance_argument_tes": 10000.000000000004,
+            "world_elapsed_seconds": 0.40088367462158203,
+            "selected_package_form": "Oblivion.esm:02F81C"
+          },
+          {
+            "trigger": "distance_threshold_crossing",
+            "minute_of_day": 840,
+            "distance_argument_tes": 9999.000000000004,
+            "world_elapsed_seconds": 1.200960397720337,
+            "selected_package_form": "Oblivion.esm:033F00"
+          }
+        ],
+        "passed": true
+      },
+      "passed": true
+    }
+  ],
+  "passed": true
+}

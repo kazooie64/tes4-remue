@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "build": 19115871,
+  "purpose": "Evidence-bounded ordinary Armorer training offer. Costs are exact observed inputs, not a generated price curve.",
+  "source_receipts": {
+    "price_and_gold_gate": {
+      "path": "scenarios/gameplay-rules/factory-20261127/quests/training-save-readback/training-price-source-receipt.json",
+      "sha256": "42d45487f44c37894b198c2a49b92029ed855584edfb684e15ddcb95c244c92e",
+      "gold_gate": "Greater_IntInt(TrainingProperties.PlayedGold, TrainingProperties.Costs)",
+      "cost_and_availability_producer": "unresolved"
+    },
+    "training_click_boundary": {
+      "path": "scenarios/gameplay-rules/factory-20261127/quests/training-award-callsite-receipt.json",
+      "sha256": "27b9d1a315b5d100c0f2eea0f12fdb78e18f99b967c7dcab8ca9dfdf75f57930",
+      "boundary": "registered click delegate reaches virtual event dispatch; XP/pending writer unresolved"
+    },
+    "natural_transaction": {
+      "path": "scenarios/gameplay-rules/factory-20261127/quests/case8-natural-progression-20261129/training-transaction-comparison.json",
+      "sha256": "d9884145581788fe440407392ae2ac84516effe3c44af8b3bf135c1d3ededcdd",
+      "pre_save_sha256": "306b2b044076eede4b0395b630350f9b62c0bc41461f50262564a3264a27ef66",
+      "post_save_sha256": "1d92fc0757b3dea702ccfd8616ea282f2113cd96b70ea343d4d32ba45c6eeff8",
+      "reload_save_sha256": "de9fdddff35366c5a5b5ff06fd63b6016541b23bb349c4eaec9af7b77252769b"
+    },
+    "trainer_identity_and_placement": {
+      "path": "scenarios/gameplay-rules/factory-20261127/quests/rohssan-training-gate-receipt.json",
+      "sha256": "0d44f56bd18370e1afe935be6cf972bcd2b08bf28aeb8e97fef5e794edae71208",
+      "placed_ref": "Oblivion.esm:01D15A",
+      "base_form": "Oblivion.esm:01C14C",
+      "cell": "Oblivion.esm:02C170"
+    },
+    "natural_talk_and_training_ui": {
+      "path": "scenarios/gameplay-rules/factory-20261127/review/sol-native/case8-natural-20261129/training-observation.md",
+      "sha256": "3903ac057bdc2baeaf5f2bce7e93e36ac4beed984f0ee09dabbd179b4ab8ef6b",
+      "scope": "Selected named Rohssan and invoked StartConversation; no physical E dispatch claim"
+    },
+    "progression_boundary": {
+      "path": "scenarios/gameplay-rules/factory-20261127/quests/training-progress-source-receipt.json",
+      "sha256": "198c5b44654c43cbe9e756c565761177dd055ccd1e9d08018f9bb8db3f931f07",
+      "classification": "normal_training_click_resolves_to_viewmodel_delegate; award_handoff_unresolved"
+    },
+    "starting_attributes": {
+      "readback_path": "scenarios/gameplay-rules/factory-20261127/persistence/case8-training/case8-attribute-readback.json",
+      "readback_sha256": "83b018d536b5cb9e6eece842dc17542b70cc308536cebef7eab62fd3d9932251",
+      "typed_stock_survey_path": "scenarios/gameplay-rules/factory-20261127/review/sol-native/case8-pending-20261129/lead-original-xp-survey.json",
+      "typed_stock_survey_sha256": "560a8cd65aa0afb135dab91c5fcef0d520034afc6ec1410ba23e754d7222ce07",
+      "player_skills_baseline_path": "scenarios/gameplay-rules/factory-20261127/quests/player-skills/observed-baseline.json",
+      "player_skills_baseline_sha256": "3f014fb24640b0a59f452ad75e6344b960be6953e988cb18274c274cb06a2a76",
+      "values": {
+        "Strength": 55,
+        "Intelligence": 40,
+        "Willpower": 40,
+        "Agility": 30,
+        "Speed": 30,
+        "Endurance": 55,
+        "Personality": 50,
+        "Luck": 50
+      },
+      "scope": "The fixed reconstructed level-1 Ragnarock baseline; not a universal class default."
+    }
+  },
+  "trainer": {
+    "form_key": "Oblivion.esm:01C14C",
+    "placed_ref_key": "Oblivion.esm:01D15A",
+    "cell_key": "Oblivion.esm:02C170",
+    "editor_id": "MerchSmith",
+    "display_name": "Rohssan",
+    "service_enabled": true,
+    "taught_skill_enum": 0,
+    "skill_key": "armorer",
+    "maximum_training_rank": 70,
+    "menu_location": "A Fighting Chance"
+  },
+  "lesson_capacity": {
+    "observed_maximum": 5,
+    "scope": "Observed UI 0/5 before and 1/5 after; level-one save remained level 1. A natural level transition was not measured in this run.",
+    "reset_on_level_change": "candidate model; not independently observed in the stock transaction"
+  },
+  "currency": {
+    "stock_inventory_base_key": "Oblivion.esm:00000F",
+    "stock_inventory_name": "Gold001",
+    "candidate_storage": "PlayerGold scalar is the single candidate balance; Gold001 is never inserted as an item because candidate inventory rows do not encode stack counts.",
+    "stock_evidence": "typed saved Gold001 net is 303 before, 3 after and 3 after reload; same-session console separately reports 303 and 3"
+  },
+  "offer": {
+    "id": "rohssan-armorer-case8-observed",
+    "observed_visible_ranks": [
+      30,
+      31
+    ],
+    "observed_quotes": [
+      {
+        "skill_rank": 30,
+        "cost": 300,
+        "source": "stock pre-lesson screenshot",
+        "evidence_path": "scenarios/gameplay-rules/factory-20261127/review/sol-native/case8-natural-20261129/20261129002207_1.jpg",
+        "evidence_sha256": "02301b29aa637bce9d5928ddc721b9295b35adeda0f4155a355e5f0e28ca05f6"
+      },
+      {
+        "skill_rank": 31,
+        "cost": 310,
+        "source": "stock post-lesson screenshot; repeated after fresh-process reload",
+        "evidence_path": "scenarios/gameplay-rules/factory-20261127/review/sol-native/case8-natural-20261129/20261129002215_1.jpg",
+        "evidence_sha256": "99c0907a9c6c9aa1738ba1747e812d8f4c4355b95856800c3dc578eda2695a38"
+      }
+    ],
+    "price_model": "none; all other ranks have no quote and fail closed",
+    "availability_model": "The UI exposed the offer at ranks 30 and 31. The upstream TrainAvailable producer is unresolved; no formula is inferred."
+  },
+  "case8_fixture": {
+    "baseline": {
+      "player_level": 1,
+      "attributes": {
+        "Strength": 55,
+        "Intelligence": 40,
+        "Willpower": 40,
+        "Agility": 30,
+        "Speed": 30,
+        "Endurance": 55,
+        "Personality": 50,
+        "Luck": 50
+      },
+      "armorer_rank": 30,
+      "gold": 303,
+      "lessons_used_this_level": 0,
+      "leveling_experience_pool": 4937.4248046875,
+      "source_save": "Sol8PreLesson29",
+      "source_save_sha256": "306b2b044076eede4b0395b630350f9b62c0bc41461f50262564a3264a27ef66"
+    },
+    "after_purchase": {
+      "player_level": 1,
+      "attributes": {
+        "Strength": 55,
+        "Intelligence": 40,
+        "Willpower": 40,
+        "Agility": 30,
+        "Speed": 30,
+        "Endurance": 55,
+        "Personality": 50,
+        "Luck": 50
+      },
+      "armorer_rank": 31,
+      "gold": 3,
+      "lessons_used_this_level": 1,
+      "leveling_experience_pool": 5101.74169921875,
+      "next_observed_quote": 310,
+      "source_save": "Sol8PostLesson29",
+      "source_save_sha256": "1d92fc0757b3dea702ccfd8616ea282f2113cd96b70ea343d4d32ba45c6eeff8"
+    },
+    "after_fresh_process_reload": {
+      "player_level": 1,
+      "attributes": {
+        "Strength": 55,
+        "Intelligence": 40,
+        "Willpower": 40,
+        "Agility": 30,
+        "Speed": 30,
+        "Endurance": 55,
+        "Personality": 50,
+        "Luck": 50
+      },
+      "armorer_rank": 31,
+      "gold": 3,
+      "lessons_used_this_level": 1,
+      "leveling_experience_pool": 5101.74169921875,
+      "next_observed_quote": 310,
+      "source_save": "Sol8ReloadLesson29",
+      "source_save_sha256": "de9fdddff35366c5a5b5ff06fd63b6016541b23bb349c4eaec9af7b77252769b"
+    },
+    "xp_and_pending_level": "Typed PlayerCharacter change-record tail float32 agrees with native PlayerCharacter+0x36c: prelesson 4937.4248046875, postlesson 5101.74169921875. Runtime CDO threshold getters resolve to base 1940, factor 60, exponent 1.75; level 1 requires 2000, so this pending flag is derived from the XP pool."
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "executable": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+  "exe_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "trainer": "C:\\Dev\\gp-qual-training06",
+  "trainer_receipt_sha256": "34d36c626eb24a7ab1d71ae050e4f5aa771b2129098ad4fa6b1ff713e12cf21c",
+  "purchased_a_sha256": "b776109f20275f1663d297fdf435dc4efad94a67082996f33d5f8f07421d2156",
+  "allocated_b_sha256": "a53c4c1bf682f1082d5ee6d3ef8c3582ed6e0e400416bfc734a2f0d80665e763",
+  "profile": "C:\\Dev\\gp-qual-bed06\\profile",
+  "fields": [
+    "cell",
+    "xp",
+    "level",
+    "pending",
+    "gold",
+    "lessons_used_this_level",
+    "skills",
+    "attributes",
+    "inventory",
+    "collected_refs",
+    "saved_npc_actors",
+    "se38_journal",
+    "se38_done",
+    "se38_stage",
+    "snapshot_player_cell",
+    "snapshot_player_yaw",
+    "snapshot_player_location"
+  ],
+  "slot_a": {
+    "cell": "Atlas:Oblivion.esm:02C170",
+    "xp": 5101.74169921875,
+    "level": 1,
+    "pending": true,
+    "gold": 3,
+    "lessons_used_this_level": 1,
+    "skills": [
+      {
+        "key": "armorer",
+        "rank": 31
+      },
+      {
+        "key": "athletics",
+        "rank": 18
+      },
+      {
+        "key": "blade",
+        "rank": 35
+      },
+      {
+        "key": "block",
+        "rank": 34
+      },
+      {
+        "key": "blunt",
+        "rank": 22
+      },
+      {
+        "key": "hand_to_hand",
+        "rank": 15
+      },
+      {
+        "key": "heavy_armor",
+        "rank": 43
+      },
+      {
+        "key": "alchemy",
+        "rank": 7
+      },
+      {
+        "key": "alteration",
+        "rank": 26
+      },
+      {
+        "key": "conjuration",
+        "rank": 5
+      },
+      {
+        "key": "destruction",
+        "rank": 28
+      },
+      {
+        "key": "illusion",
+        "rank": 5
+      },
+      {
+        "key": "mysticism",
+        "rank": 5
+      },
+      {
+        "key": "restoration",
+        "rank": 17
+      },
+      {
+        "key": "acrobatics",
+        "rank": 20
+      },
+      {
+        "key": "light_armor",
+        "rank": 14
+      },
+      {
+        "key": "marksman",
+        "rank": 12
+      },
+      {
+        "key": "mercantile",
+        "rank": 15
+      },
+      {
+        "key": "security",
+        "rank": 10
+      },
+      {
+        "key": "sneak",
+        "rank": 12
+      },
+      {
+        "key": "speechcraft",
+        "rank": 36
+      }
+    ],
+    "attributes": {
+      "Strength": 55,
+      "Intelligence": 40,
+      "Willpower": 40,
+      "Agility": 30,
+      "Speed": 30,
+      "Endurance": 55,
+      "Personality": 50,
+      "Luck": 50
+    },
+    "inventory": [],
+    "collected_refs": [],
+    "saved_npc_actors": [],
+    "se38_journal": [],
+    "se38_done": [],
+    "se38_stage": 0,
+    "snapshot_player_cell": "Atlas:Oblivion.esm:02C170",
+    "snapshot_player_yaw": 121.45302980035193,
+    "snapshot_player_location": [
+      -524.7863545138622,
+      603.6653113393326,
+      56.36866440690146
+    ]
+  },
+  "slot_b": {
+    "cell": "Atlas:Oblivion.esm:0477C9",
+    "xp": 3101.74169921875,
+    "level": 2,
+    "pending": true,
+    "gold": 3,
+    "lessons_used_this_level": 0,
+    "skills": [
+      {
+        "key": "armorer",
+        "rank": 31
+      },
+      {
+        "key": "athletics",
+        "rank": 18
+      },
+      {
+        "key": "blade",
+        "rank": 35
+      },
+      {
+        "key": "block",
+        "rank": 34
+      },
+      {
+        "key": "blunt",
+        "rank": 22
+      },
+      {
+        "key": "hand_to_hand",
+        "rank": 15
+      },
+      {
+        "key": "heavy_armor",
+        "rank": 43
+      },
+      {
+        "key": "alchemy",
+        "rank": 7
+      },
+      {
+        "key": "alteration",
+        "rank": 26
+      },
+      {
+        "key": "conjuration",
+        "rank": 5
+      },
+      {
+        "key": "destruction",
+        "rank": 28
+      },
+      {
+        "key": "illusion",
+        "rank": 5
+      },
+      {
+        "key": "mysticism",
+        "rank": 5
+      },
+      {
+        "key": "restoration",
+        "rank": 17
+      },
+      {
+        "key": "acrobatics",
+        "rank": 20
+      },
+      {
+        "key": "light_armor",
+        "rank": 14
+      },
+      {
+        "key": "marksman",
+        "rank": 12
+      },
+      {
+        "key": "mercantile",
+        "rank": 15
+      },
+      {
+        "key": "security",
+        "rank": 10
+      },
+      {
+        "key": "sneak",
+        "rank": 12
+      },
+      {
+        "key": "speechcraft",
+        "rank": 36
+      }
+    ],
+    "attributes": {
+      "Strength": 59,
+      "Intelligence": 44,
+      "Willpower": 40,
+      "Agility": 30,
+      "Speed": 30,
+      "Endurance": 59,
+      "Personality": 50,
+      "Luck": 50
+    },
+    "inventory": [],
+    "collected_refs": [],
+    "saved_npc_actors": [],
+    "se38_journal": [],
+    "se38_done": [],
+    "se38_stage": 0,
+    "snapshot_player_cell": "Atlas:Oblivion.esm:0477C9",
+    "snapshot_player_yaw": -116.02488791177673,
+    "snapshot_player_location": [
+      -147.6923900136478,
+      -411.0173792966563,
+      98.0063661461515
+    ]
+  },
+  "phase_hashes": {
+    "bed-award": "4165e104a759271a863ac58b98e1317713337ba0b4b63e2561c90ff706d91246",
+    "bed-cancel": "571e5e7f05bdfc58892c960300a5aab997054834068973e51c7eeb72dc0bccfe",
+    "bed-level3": "36fee6410fa641c0924dfa33d680b5a2d2a75cb0e00378386c94cd99556c85d7"
+  },
+  "scope": "The ordinary trainer purchase produced slot A. The test used the atlas travel handler to stage the Waterfront exterior. The external door, bed, one-hour sleep, allocation, save and fresh title menu loads used gameplay handlers. Equal empty quest or inventory fields do not cover mutations in those systems."
+}

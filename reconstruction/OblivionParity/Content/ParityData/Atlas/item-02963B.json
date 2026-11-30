@@ -1,0 +1,85 @@
+{
+  "cell": "Oblivion.esm:029571",
+  "label": "item-02963B",
+  "origin_cm": [
+    -931.661417312622,
+    -352.3018534469604,
+    292.6818161010742
+  ],
+  "vertices": 204,
+  "triangles": 136,
+  "textured_triangles": 0,
+  "architecture_triangles": 0,
+  "prop_triangles": 136,
+  "diffuse_source": null,
+  "bounds_min": [
+    1295.85986328125,
+    749.0552368164062,
+    -292.5813293457031
+  ],
+  "bounds_max": [
+    1326.546630859375,
+    795.1039428710938,
+    -283.4779968261719
+  ],
+  "binary_sha256": "b8e3ca302c6088448cb3b1d982c1d62165fa358d912ae747a80bcb43ecb0a3da",
+  "placements": [
+    {
+      "ref": "Oblivion.esm:02963B",
+      "base": "Oblivion.esm:024402",
+      "signature": "BOOK",
+      "editor_id": "SKLxHeavyArmor2",
+      "record_offset": 35402592,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/books/folio04.nif",
+      "nif_sha256": "000881d8e207b02dd8c13eaf6ca4ccdaaa1a822d40485ad16f074cfa734d886e",
+      "glb_sha256": "e4ef069125572d635b2753548027aa382cb497e3344a78a46e5d4b4c523e50e8",
+      "placement": {
+        "tes_position": [
+          265.64605712890625,
+          -293.80767822265625,
+          3.256101608276367
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 0,
+          "index_count": 54,
+          "vertex_start": 0,
+          "vertex_count": 24
+        },
+        {
+          "section": 2,
+          "index_start": 54,
+          "index_count": 354,
+          "vertex_start": 24,
+          "vertex_count": 180
+        }
+      ],
+      "details": {
+        "meshes": 2,
+        "vertices": 204,
+        "triangles": 136,
+        "nodes": 4,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    }
+  ],
+  "skipped": [],
+  "limits": [
+    "Original legacy NIF architecture; remastered cooked geometry is not recovered.",
+    "Triangle collision is generated from visible render geometry, not authored Havok.",
+    "Textures and shader materials are omitted.",
+    "Only unconditional selected references with source BSA and supported transforms are included; props do not have runtime collision."
+  ]
+}

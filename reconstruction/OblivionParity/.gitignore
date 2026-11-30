@@ -1,0 +1,7 @@
+/Binaries/
+/Build/**/FileOpenOrder/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+__pycache__/
+*.pyc

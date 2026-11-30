@@ -1,0 +1,211 @@
+{
+  "utc": "2026-11-29T11:38:18.795145+00:00",
+  "operator": "Sol independent retail comparison manager",
+  "app_id": 2623190,
+  "build_id": 19115871,
+  "exe_sha256": "b7be7e6ebe9424f6fdf274f5e7a59372de103e043ab5b66c60e021c0c89df457",
+  "pids": [
+    89484,
+    65960,
+    77796
+  ],
+  "session": 1,
+  "cell": "ICWaterfrontTheBloatedFloat",
+  "base": "Oblivion.esm:07588E",
+  "refs": [
+    "Oblivion.esm:03FEA3",
+    "Oblivion.esm:03FEB4"
+  ],
+  "control": "Official game console exact-ref Activate player; coc is location staging and cell re-entry control. Title Load in each fresh process. No physical E pickup claim.",
+  "sequence": [
+    {
+      "phase": "baseline",
+      "count": 0,
+      "native_actors": 2,
+      "slot": "SolOrangeBefore29"
+    },
+    {
+      "phase": "activate03FEA3",
+      "count": 1,
+      "native_actors": 1,
+      "slot": "SolOrangeOne29"
+    },
+    {
+      "phase": "coc museum then return Float",
+      "count": 1,
+      "native_actors": 1,
+      "slot": "SolOrangeReentry29"
+    },
+    {
+      "phase": "fresh PID65960 title reload Reentry",
+      "count": 1,
+      "native_actors": 1
+    },
+    {
+      "phase": "activate03FEB4",
+      "count": 2,
+      "native_actors": 0,
+      "slot": "SolOrangeBoth29"
+    },
+    {
+      "phase": "fresh PID77796 title reload Both",
+      "count": 2,
+      "native_actors": 0,
+      "slot": "SolOrangeBothReload29"
+    }
+  ],
+  "frames": [
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\screenshots\\20261129062808_1.jpg",
+      "sha256": "c60f8f688bcfef7a50951fcb8647916ed885bda7d881c73678c456197cfe80ef",
+      "meaning": "baseline count0",
+      "local_time": "062808",
+      "timezone": "America/New_York"
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\screenshots\\20261129062815_1.jpg",
+      "sha256": "e41d1e3a67638b06eaf5e43b3a735a65b3b0fc92016a9293bdecb706048f6bfc",
+      "meaning": "two native Orange actors",
+      "local_time": "062815",
+      "timezone": "America/New_York"
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\screenshots\\20261129062857_1.jpg",
+      "sha256": "5c1528557dd26a5df72b67c1acfd41d189cea12eef083640cefa11333a5d9b2d",
+      "meaning": "both GetDisabled0 and baseline saved",
+      "local_time": "062857",
+      "timezone": "America/New_York"
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\screenshots\\20261129062920_1.jpg",
+      "sha256": "e780fea49243fa3341f63e9b4a521068f9ed3e040f14cbaa4a7a84bd56637add",
+      "meaning": "first Activate count1 and one remaining actor",
+      "local_time": "062920",
+      "timezone": "America/New_York"
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\screenshots\\20261129063059_1.jpg",
+      "sha256": "e622b1a9fc746fed94e42ec3fded31ae38ec2e460056d1dc8fbbec98a54a1025",
+      "meaning": "re-entry one remaining actor",
+      "local_time": "063059",
+      "timezone": "America/New_York"
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\screenshots\\20261129063231_1.jpg",
+      "sha256": "48cb1eb0a80fc13b69c623f2e976f7c0794004bc1a048f305c289936f89d933f",
+      "meaning": "cold title SolOrangeReentry29 selection",
+      "local_time": "063231",
+      "timezone": "America/New_York"
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\screenshots\\20261129063330_1.jpg",
+      "sha256": "1aa49634dcb92b029f5070de0142df184eab41092d0a1f792f24fcbf317245fc",
+      "meaning": "cold count1 and one remaining actor",
+      "local_time": "063330",
+      "timezone": "America/New_York"
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\screenshots\\20261129063440_1.jpg",
+      "sha256": "c50a5b884f564ca19673ab457021e1289e77c55d9048e091e9ffede4fb48b109",
+      "meaning": "second Activate count2 and no remaining actor rows",
+      "local_time": "063440",
+      "timezone": "America/New_York"
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\screenshots\\20261129063630_1.jpg",
+      "sha256": "c789f968a3dc672c6de3df3fdbc0ff118f56bd3a4d297041e49e2dc9f0d64bfa",
+      "meaning": "final cold title SolOrangeBoth29 selection",
+      "local_time": "063630",
+      "timezone": "America/New_York"
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\screenshots\\20261129063722_1.jpg",
+      "sha256": "9be470cf7d9665608cf843eba56fad28cbef7f524c49d90082ff2ee9d8c7a850",
+      "meaning": "final cold count2 no Orange rows and saved",
+      "local_time": "063722",
+      "timezone": "America/New_York"
+    }
+  ],
+  "saves": [
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\saves\\SolOrangeBefore29 55, Playing Time 12.41.07 - Ragnarock - LOC_FN_ICWaterfrontTheBloatedFloat, Level 1.sav",
+      "sha256": "d1a4c1c430bfc2a7be46f4b57d4fc524b12f8a585d1160216ce61048797fe0ee",
+      "bytes": 474058
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\saves\\SolOrangeBoth29 58, Playing Time 12.44.54 - Ragnarock - LOC_FN_ICWaterfrontTheBloatedFloat, Level 1.sav",
+      "sha256": "58005b0dbf6f3d3164dea9e4f3ed74a5b52688b5174130daa7c69162fe701a49",
+      "bytes": 474906
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\saves\\SolOrangeBothReload29 59, Playing Time 12.45.33 - Ragnarock - LOC_FN_ICWaterfrontTheBloatedFloat, Level 1.sav",
+      "sha256": "40fa9eb98f3eed915d4f131456f7382d83e7c324230c3916f32c8c9443478ccb",
+      "bytes": 474772
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\saves\\SolOrangeOne29 56, Playing Time 12.41.39 - Ragnarock - LOC_FN_ICWaterfrontTheBloatedFloat, Level 1.sav",
+      "sha256": "e88c58f3650128369363f52fe8927d42bc023ebee1ae2e9dde5d7c60cb4c91c0",
+      "bytes": 473990
+    },
+    {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\saves\\SolOrangeReentry29 57, Playing Time 12.43.10 - Ragnarock - LOC_FN_ICWaterfrontTheBloatedFloat, Level 1.sav",
+      "sha256": "6a9922d6dbdf7758c879614a7877a925b2b0f2a82016b75c747704050a7a77a9",
+      "bytes": 473763
+    }
+  ],
+  "independent_readback": {
+    "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\stock-oranges-01.json",
+    "sha256": "4aa9211043f5db36e843cfeaa2816411a24f817f19ad2a305984548d639b5660",
+    "chronological_slots": [
+      "SolOrangeBefore29",
+      "SolOrangeOne29",
+      "SolOrangeReentry29",
+      "SolOrangeBoth29",
+      "SolOrangeBothReload29"
+    ],
+    "counts": [
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "placed_flags": [
+      [
+        "00000004",
+        "00000004"
+      ],
+      [
+        "40000005",
+        "00000004"
+      ],
+      [
+        "40000005",
+        "00000004"
+      ],
+      [
+        "40000005",
+        "40000005"
+      ],
+      [
+        "40000005",
+        "40000005"
+      ]
+    ],
+    "limit": "Held-out payload bytes change across re-entry from other serialized fields; no bytewise equality claim."
+  },
+  "handback": {
+    "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\orange-same-base-20261129\\handback.json",
+    "sha256": "d0fe4b866e79af31bf88ad281fdb8f13347cd536c792c700d7f01e15cb2dfde2",
+    "protected_originals": 77,
+    "all_match": true,
+    "all_test_pids_exited": true,
+    "settings_restored": true
+  },
+  "limitations": [
+    "No natural walking route or HUD aim/prompt comparison in this run.",
+    "Initial rapid F12/text/Return trials did not all dispatch. Only visible echoed commands, counts, actual saves and final controls are counted.",
+    "Native UObject instance suffix changes across cell/process reloads; placed ref identity is anchored by exact dispatch and independent saved REFR readback.",
+    "Earlier Una screenshots were accidentally copied with the time-filter batch; retained as unrelated provenance and excluded from frame selection above."
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "method": "independent raw-offset reread after extraction; reciprocal pairs in Battlehorn, Cheydinhal, Bruma and Anvil",
+  "pairs": [
+    [
+      {
+        "ref": "DLCBattlehornCastle.esp:0011A0",
+        "cell": "DLCBattlehornCastle.esp:001197",
+        "destination_ref": "DLCBattlehornCastle.esp:012EDE",
+        "destination_cell": "DLCBattlehornCastle.esp:00125B",
+        "source": [
+          2617.419921875,
+          -286.859375,
+          -32.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "arrival": [
+          209.5521697998047,
+          -90.76431274414062,
+          -32.0,
+          0.0,
+          -0.0,
+          1.5707963705062866
+        ],
+        "plugin": "AltarESPMain.esp",
+        "offset": 14064387
+      },
+      {
+        "ref": "DLCBattlehornCastle.esp:012EDE",
+        "cell": "DLCBattlehornCastle.esp:00125B",
+        "destination_ref": "DLCBattlehornCastle.esp:0011A0",
+        "destination_cell": "DLCBattlehornCastle.esp:001197",
+        "source": [
+          160.0,
+          -95.1650390625,
+          -32.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "arrival": [
+          2568.673828125,
+          -289.21099853515625,
+          -32.0,
+          0.0,
+          -0.0,
+          -1.5707956552505493
+        ],
+        "plugin": "AltarESPMain.esp",
+        "offset": 27571642
+      }
+    ],
+    [
+      {
+        "ref": "Oblivion.esm:003894",
+        "cell": "Oblivion.esm:03041C",
+        "destination_ref": "Oblivion.esm:0362D4",
+        "destination_cell": "Oblivion.esm:0353E3",
+        "source": [
+          244.0015411376953,
+          184.1025390625,
+          -494.8359375,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "arrival": [
+          -64.0,
+          1216.0,
+          -128.0,
+          0.0,
+          -0.0,
+          -1.570796251296997
+        ],
+        "plugin": "AltarESPMain.esp",
+        "offset": 9113981
+      },
+      {
+        "ref": "Oblivion.esm:0362D4",
+        "cell": "Oblivion.esm:0353E3",
+        "destination_ref": "Oblivion.esm:003894",
+        "destination_cell": "Oblivion.esm:03041C",
+        "source": [
+          -0.342041015625,
+          1265.37353515625,
+          -129.3955841064453,
+          0.0,
+          0.0,
+          1.5707963705062866
+        ],
+        "arrival": [
+          291.77105712890625,
+          144.8630828857422,
+          -491.182861328125,
+          0.0,
+          -0.0,
+          -3.0663671493530273
+        ],
+        "plugin": "AltarESPMain.esp",
+        "offset": 15508572
+      }
+    ],
+    [
+      {
+        "ref": "Oblivion.esm:00505C",
+        "cell": "Oblivion.esm:003AAF",
+        "destination_ref": "Oblivion.esm:00517B",
+        "destination_cell": "Oblivion.esm:0302ED",
+        "source": [
+          945.7466430664062,
+          -791.3040161132812,
+          -226.78948974609375,
+          0.0,
+          -0.0,
+          -1.5707957744598389
+        ],
+        "arrival": [
+          -854.5344848632812,
+          841.357177734375,
+          -116.12858581542969,
+          0.0,
+          -0.0,
+          1.5707963705062866
+        ],
+        "plugin": "AltarESPMain.esp",
+        "offset": 14302509
+      },
+      {
+        "ref": "Oblivion.esm:00517B",
+        "cell": "Oblivion.esm:0302ED",
+        "destination_ref": "Oblivion.esm:00505C",
+        "destination_cell": "Oblivion.esm:003AAF",
+        "source": [
+          -891.0479736328125,
+          842.8220825195312,
+          -32.12858581542969,
+          0.0,
+          -0.0,
+          -1.5707956552505493
+        ],
+        "arrival": [
+          898.4551391601562,
+          -794.0874633789062,
+          -301.498291015625,
+          0.0,
+          -0.0,
+          -1.3542029857635498
+        ],
+        "plugin": "AltarESPMain.esp",
+        "offset": 22766805
+      }
+    ],
+    [
+      {
+        "ref": "Oblivion.esm:00967D",
+        "cell": "Oblivion.esm:035DB0",
+        "destination_ref": "Oblivion.esm:035DB6",
+        "destination_cell": "Oblivion.esm:0308D3",
+        "source": [
+          6.707278728485107,
+          -406.2822265625,
+          -217.68983459472656,
+          0.0,
+          -0.0,
+          3.1301887035369873
+        ],
+        "arrival": [
+          -142.78631591796875,
+          190.8256378173828,
+          23.560768127441406,
+          0.0,
+          -0.0,
+          3.0892326831817627
+        ],
+        "plugin": "AltarESPMain.esp",
+        "offset": 13755042
+      },
+      {
+        "ref": "Oblivion.esm:035DB6",
+        "cell": "Oblivion.esm:0308D3",
+        "destination_ref": "Oblivion.esm:00967D",
+        "destination_cell": "Oblivion.esm:035DB0",
+        "source": [
+          -154.59033203125,
+          252.12486267089844,
+          96.08074188232422,
+          0.0,
+          0.0,
+          6.230825424194336
+        ],
+        "arrival": [
+          5.5057148933410645,
+          -353.4742431640625,
+          -293.39385986328125,
+          0.0,
+          -0.0,
+          -0.011403927579522133
+        ],
+        "plugin": "AltarESPMain.esp",
+        "offset": 22955621
+      }
+    ]
+  ]
+}

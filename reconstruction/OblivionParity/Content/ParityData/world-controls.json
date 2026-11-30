@@ -1,0 +1,61 @@
+{
+  "build": 19115871,
+  "source": "scenarios/gameplay-rules/factory-cycle/apple-controls.json; coordinates are winning plugin REFR DATA",
+  "conversion": "TES X,-Y,Z multiplied by 1.42875 to UE centimeters",
+  "description": "Static ownership controls; geometry and travel points are proxies, apple prompt outcomes unverified.",
+  "cells": [
+    {
+      "key": "Oblivion.esm:0560A4",
+      "editor_id": "AnvilTheCountsArmsPrivateRooms",
+      "owner": "Oblivion.esm:00A272",
+      "placements": [
+        {
+          "ref": "Oblivion.esm:0564EE",
+          "base": "Oblivion.esm:03365D",
+          "owner": "Oblivion.esm:000007",
+          "effective_owner": "Oblivion.esm:000007",
+          "xyz_tes": [
+            -121.50341796875,
+            -553.659912109375,
+            71.87832641601562
+          ],
+          "name": "Apple",
+          "category": "different_explicit_owner"
+        },
+        {
+          "ref": "Oblivion.esm:0564D0",
+          "base": "Oblivion.esm:03365D",
+          "owner": "",
+          "effective_owner": "Oblivion.esm:00A272",
+          "xyz_tes": [
+            -493.129150390625,
+            -60.64111328125,
+            69.2651596069336
+          ],
+          "name": "Apple",
+          "category": "inherited"
+        }
+      ]
+    },
+    {
+      "key": "DLCBattlehornCastle.esp:00131F",
+      "editor_id": "BattlehornCastleBasement",
+      "owner": "",
+      "placements": [
+        {
+          "ref": "DLCBattlehornCastle.esp:005A71",
+          "base": "Oblivion.esm:03365D",
+          "owner": "",
+          "effective_owner": "",
+          "xyz_tes": [
+            2998.8037109375,
+            3067.5751953125,
+            2337.55517578125
+          ],
+          "name": "Apple",
+          "category": "unowned_fields"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+	"schema": 1,
+	"phase": "shared-write",
+	"engine": "5.9.0-60738873+++UE5+Release-5.9",
+	"save_dir": "C:/Dev/gp-qual-sol06/profile/Saved/",
+	"cell_id": "0002C1C1",
+	"visual_triangles": 245995,
+	"collision_components": 17,
+	"interaction_basis": "Packaged candidate normal title-load/save handlers, Atlas page travel, UCharacterMovementComponent movement input, normal Aim/Use, sourced placed references. No inventory or quest state is injected.",
+	"slot2_start_snapshot":
+	{
+		"format_version": 1,
+		"player_cell": "Atlas:Oblivion.esm:0477C9",
+		"player_transform":
+		{
+			"location": [
+				-147.69239001364781,
+				-411.01737929665632,
+				98.006366146151507
+			],
+			"rotation": [
+				-39.34525580722692,
+				-116.02488791177673,
+				0
+			],
+			"scale": [
+				1,
+				1,
+				1
+			]
+		},
+		"level": 2,
+		"skill_schema_version": 1,
+		"training_state_schema_version": 1,
+		"player_gold": 3,
+		"training_level": 2,
+		"training_lessons_used_this_level": 0,
+		"progression_state_schema_version": 1,
+		"leveling_experience_pool": 3101.74169921875,
+		"legacy_pending_level_awards": 0,
+		"level_up_pending": true,
+		"rest_level_up_open": false,
+		"se38_stage": 0,
+		"se38_complete": false,
+		"museum_contributions": 0,
+		"museum_target": false,
+		"game_weekday": 0,
+		"game_minute_of_day": 782,
+		"game_clock_remainder_seconds": 48.5,
+		"schedule_reevaluation_count": 0,
+		"attributes":
+		{
+			"Strength": 59,
+			"Intelligence": 44,
+			"Willpower": 40,
+			"Agility": 30,
+			"Speed": 30,
+			"Endurance": 59,
+			"Personality": 50,
+			"Luck": 50
+		},
+		"level_up_allocations":
+		{
+		},
+		"quest_stages":
+		{
+		},
+		"museum_items":
+		{
+		},
+		"skills": [
+			{
+				"key": "armorer",
+				"rank": 31
+			},
+			{
+				"key": "athletics",
+				"rank": 18
+			},
+			{
+				"key": "blade",
+				"rank": 35
+			},
+			{
+				"key": "block",
+				"rank": 34
+			},
+			{
+				"key": "blunt",
+				"rank": 22
+			},
+			{
+				"key": "hand_to_hand",
+				"rank": 15
+			},
+			{
+				"key": "heavy_armor",
+				"rank": 43
+			},
+			{
+				"key": "alchemy",
+				"rank": 7
+			},
+			{
+				"key": "alteration",
+				"rank": 26
+			},
+			{
+				"key": "conjuration",
+				"rank": 5
+			},
+			{
+				"key": "destruction",
+				"rank": 28
+			},
+			{
+				"key": "illusion",
+				"rank": 5
+			},
+			{
+				"key": "mysticism",
+				"rank": 5
+			},
+			{
+				"key": "restoration",
+				"rank": 17
+			},
+			{
+				"key": "acrobatics",
+				"rank": 20
+			},
+			{
+				"key": "light_armor",
+				"rank": 14
+			},
+			{
+				"key": "marksman",
+				"rank": 12
+			},
+			{
+				"key": "mercantile",
+				"rank": 15
+			},
+			{
+				"key": "security",
+				"rank": 10
+			},
+			{
+				"key": "sneak",
+				"rank": 12
+			},
+			{
+				"key": "speechcraft",
+				"rank": 36
+			}
+		],
+		"inventory": [],
+		"npcs": [],
+		"collected_refs": [],
+		"se38_done": [],
+		"se38_journal": [],
+		"se38_journal_keys": []
+	},
+	"slot2_start_live_actor_location_cm": [
+		-147.69239001364781,
+		-411.01737929665632,
+		98.006366146151493
+	],
+	"slot2_start_live_actor_rotation_degrees": [
+		0,
+		-116.02488791177673,
+		0
+	],
+	"slot2_start_live_control_rotation_degrees": [
+		-39.34525580722692,
+		-116.02488791177673,
+		0
+	],
+	"slot2_start_snapshot_player_location_cm": [
+		-147.69239001364781,
+		-411.01737929665632,
+		98.006366146151507
+	],
+	"slot2_start_snapshot_player_rotation_degrees": [
+		-39.34525580722692,
+		-116.02488791177673,
+		0
+	],
+	"slot2_start_live_minus_snapshot_location_cm": [
+		0,
+		0,
+		-1.4210854715202004e-14
+	],
+	"slot2_start_live_actor_yaw_error_degrees": 0,
+	"slot2_start_live_position_matches_snapshot": true,
+	"slot2_start_live_actor_yaw_matches_snapshot": true,
+	"slot2_start_live_pose_matches_snapshot": true,
+	"authentic_slot2_loaded_by_title_menu": true,
+	"authentic_post_bed_start_state_matches_receipt": true,
+	"float_entry_route": "Selected Bloated Float interior from the ordinary atlas. Spawn uses the 0355F0 arrival. The capsule follows original PGRD 01571B to the first orange.",
+	"atlas_menu_entered_real_bloated_float_cell": true,
+	"both_independent_unowned_same_base_source_refs_present": true,
+	"first_orange_walk_steps": 307,
+	"first_orange_walk_start": [
+		-523.61991382598876,
+		505.91037706375124,
+		213.63896400451665
+	],
+	"first_orange_walk_end": [
+		209.25228663758168,
+		807.57114931748083,
+		88.60938560464146
+	],
+	"first_orange_authored_path_node_positions": [
+		[
+			-523.61991382598876,
+			505.91037706375124,
+			213.63896400451665
+		],
+		[
+			-352.11569867846259,
+			504.70374358660075,
+			95.469455611926364
+		],
+		[
+			-255.68681665754269,
+			587.89912604585606,
+			88.859642143032573
+		],
+		[
+			-77.304855785368389,
+			776.79335895680811,
+			88.60938560464146
+		],
+		[
+			53.321928450627361,
+			782.55921716770524,
+			88.60938560464146
+		],
+		[
+			209.25228663758168,
+			807.57114931748083,
+			88.60938560464146
+		]
+	],
+	"first_orange_path_source": "Oblivion.esm PGRD 01571B, held-out route for ref 03FEA3 in review/shared-systems-audit/actor-source-pathgrid-02.json",
+	"first_orange_prompt": "Take  Orange",
+	"first_orange_aimed_ref": "Oblivion.esm:03FEA3",
+	"first_orange_aimed_base": "Oblivion.esm:07588E",
+	"first_orange_inventory_owner": "",
+	"orange_stack_count_after_first_use": 1,
+	"walked_aimed_and_used_first_orange_normally": true,
+	"first_orange_ref_added_unowned_and_removed": true,
+	"same_base_second_ref_remained_after_first_pickup": true,
+	"left_and_returned_through_atlas_menu": true,
+	"picked_ref_stays_removed_after_return": true,
+	"held_out_same_base_ref_stays_present_after_return": true,
+	"museum_access_route": "Selected the museum interior from the ordinary atlas. The player starts at the 0451D4 arrival and follows the original PGRD 013143 toward Una.",
+	"una_walk_steps": 989,
+	"una_walk_start": [
+		-47.952073059082068,
+		1.862251882553096,
+		46.692831535339337
+	],
+	"una_walk_end": [
+		-890.5050461739454,
+		70.259625235176031,
+		-677.25583570828064
+	],
+	"una_authored_path_node_positions": [
+		[
+			-47.952073059082068,
+			1.862251882553096,
+			46.692831535339337
+		],
+		[
+			-140.9849410033882,
+			-6.3622006249401792,
+			48.659017581939679
+		],
+		[
+			-522.06466936674008,
+			-83.788191891358309,
+			48.659017581939679
+		],
+		[
+			-865.7477707042267,
+			-305.96317547670043,
+			48.659017581939679
+		],
+		[
+			-1118.0935112372736,
+			-324.38726756613437,
+			48.659017581939679
+		],
+		[
+			-1550.9244554062559,
+			-337.05935578604397,
+			-181.86409705030258
+		],
+		[
+			-1601.4623867885987,
+			51.933359058280708,
+			-372.84125727047547
+		],
+		[
+			-1457.1864910858808,
+			96.934589411376351,
+			-382.13392752041443
+		],
+		[
+			-1412.430697531732,
+			22.792513226052762,
+			-382.13392752041443
+		],
+		[
+			-1296.0870326142581,
+			-88.958289570643842,
+			-463.61629217495545
+		],
+		[
+			-1145.0385073032719,
+			-93.957070971302556,
+			-562.57368009914978
+		],
+		[
+			-1068.4210338048038,
+			81.968724539953229,
+			-677.25583570828064
+		],
+		[
+			-890.5050461739454,
+			70.259625235176031,
+			-677.25583570828064
+		]
+	],
+	"una_path_source": "Winning Oblivion.esm PGRD 013143, route from review/shared-systems-audit/actor-source-pathgrid-01.json; movement follows the authored stair nodes through both landings.",
+	"una_prompt": "Talk  Una Armina",
+	"entered_source_museum_cell": true,
+	"una_sourced_target_found": true,
+	"ordinary_una_talk_opens_named_conversation": true,
+	"ordinary_greeting_sets_stage10_without_tour_stage5": true,
+	"ulfgar_walk_steps": 202,
+	"ulfgar_walk_start": [
+		-318.2662056541443,
+		-1057.1180546379092,
+		333.25764371871946
+	],
+	"ulfgar_walk_end": [
+		91.520018989134812,
+		-1115.2839178358754,
+		333.25764371871946
+	],
+	"ulfgar_authored_path_node_positions": [
+		[
+			-325.64904615227067,
+			-1036.7648800577847,
+			333.25764371871946
+		],
+		[
+			-220.8220400143363,
+			-964.43715553596792,
+			333.25764371871946
+		],
+		[
+			-49.491404169017869,
+			-956.62914691944366,
+			333.25764371871946
+		],
+		[
+			91.520018989134812,
+			-1115.2839178358754,
+			333.25764371871946
+		]
+	],
+	"ulfgar_path_source": "Winning Oblivion.esm PGRD 0308E3, route for ref 00BC82 from review/shared-systems-audit/actor-source-pathgrid-01.json.",
+	"ulfgar_prompt": "Talk  Ulfgar Fog-Eye",
+	"ulfgar_source_target_and_identity_found": true,
+	"ordinary_ulfgar_talk_opens_named_conversation": true,
+	"other_actor_talk_leaves_se38_unchanged": true,
+	"slot2_saved_snapshot":
+	{
+		"format_version": 1,
+		"player_cell": "Atlas:Oblivion.esm:0308D3",
+		"player_transform":
+		{
+			"location": [
+				91.520018989134812,
+				-1115.2839178358754,
+				333.25764371871946
+			],
+			"rotation": [
+				-54.604702629891847,
+				-99.168324264954592,
+				5.4911538942749187e-15
+			],
+			"scale": [
+				1,
+				1,
+				1
+			]
+		},
+		"level": 2,
+		"skill_schema_version": 1,
+		"training_state_schema_version": 1,
+		"player_gold": 3,
+		"training_level": 2,
+		"training_lessons_used_this_level": 0,
+		"progression_state_schema_version": 1,
+		"leveling_experience_pool": 3101.74169921875,
+		"legacy_pending_level_awards": 0,
+		"level_up_pending": true,
+		"rest_level_up_open": false,
+		"se38_stage": 10,
+		"se38_complete": false,
+		"museum_contributions": 0,
+		"museum_target": false,
+		"game_weekday": 0,
+		"game_minute_of_day": 782,
+		"game_clock_remainder_seconds": 48.5,
+		"schedule_reevaluation_count": 0,
+		"attributes":
+		{
+			"Strength": 59,
+			"Intelligence": 44,
+			"Willpower": 40,
+			"Agility": 30,
+			"Speed": 30,
+			"Endurance": 59,
+			"Personality": 50,
+			"Luck": 50
+		},
+		"level_up_allocations":
+		{
+		},
+		"quest_stages":
+		{
+		},
+		"museum_items":
+		{
+		},
+		"skills": [
+			{
+				"key": "armorer",
+				"rank": 31
+			},
+			{
+				"key": "athletics",
+				"rank": 18
+			},
+			{
+				"key": "blade",
+				"rank": 35
+			},
+			{
+				"key": "block",
+				"rank": 34
+			},
+			{
+				"key": "blunt",
+				"rank": 22
+			},
+			{
+				"key": "hand_to_hand",
+				"rank": 15
+			},
+			{
+				"key": "heavy_armor",
+				"rank": 43
+			},
+			{
+				"key": "alchemy",
+				"rank": 7
+			},
+			{
+				"key": "alteration",
+				"rank": 26
+			},
+			{
+				"key": "conjuration",
+				"rank": 5
+			},
+			{
+				"key": "destruction",
+				"rank": 28
+			},
+			{
+				"key": "illusion",
+				"rank": 5
+			},
+			{
+				"key": "mysticism",
+				"rank": 5
+			},
+			{
+				"key": "restoration",
+				"rank": 17
+			},
+			{
+				"key": "acrobatics",
+				"rank": 20
+			},
+			{
+				"key": "light_armor",
+				"rank": 14
+			},
+			{
+				"key": "marksman",
+				"rank": 12
+			},
+			{
+				"key": "mercantile",
+				"rank": 15
+			},
+			{
+				"key": "security",
+				"rank": 10
+			},
+			{
+				"key": "sneak",
+				"rank": 12
+			},
+			{
+				"key": "speechcraft",
+				"rank": 36
+			}
+		],
+		"inventory": [
+			{
+				"ref": "Oblivion.esm:03FEA3",
+				"base": "Oblivion.esm:07588E",
+				"owner": "",
+				"display": "Orange"
+			}
+		],
+		"npcs": [
+			{
+				"ref": "Oblivion.esm:00BC82",
+				"base": "Oblivion.esm:00A27B",
+				"cell": "Oblivion.esm:0308D3",
+				"transform":
+				{
+					"location": [
+						83.919223594665525,
+						-1162.3775962829591,
+						241.1211789226532
+					],
+					"rotation": [
+						0,
+						0,
+						-0
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"health": 86,
+				"dead": false,
+				"active_package": ""
+			}
+		],
+		"collected_refs": [
+			"Oblivion.esm:03FEA3"
+		],
+		"se38_done": [
+			10
+		],
+		"se38_journal": [
+			"Una Armina, the proprietor of the Museum of Oddities in Crucible, told me that she is always looking for new exhibits for her museum. If I find anything \"odd,\" I should bring it to her."
+		],
+		"se38_journal_keys": [
+			"LOC_LE_SE38_STAGE10_LOG0"
+		]
+	},
+	"slot2_saved_format_version": 1,
+	"slot2_saved_ulfgar_health": 86,
+	"slot2_saved_ulfgar_ref": "Oblivion.esm:00BC82",
+	"slot2_saved_ulfgar_base": "Oblivion.esm:00A27B",
+	"slot2_saved_ulfgar_cell": "Oblivion.esm:0308D3",
+	"slot2_saved_ulfgar_live_health": 86,
+	"slot2_saved_orange_stack_count": 1,
+	"slot2_saved_by_normal_save_page": true,
+	"slot2_saved_only_first_orange_and_unowned": true,
+	"slot2_saved_greeting_journal_and_named_ulfgar": true,
+	"passed": true,
+	"samples":
+	{
+	}
+}

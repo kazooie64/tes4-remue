@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "build": 19115871,
+  "source_cell": "Oblivion.esm:02C170",
+  "source_map": {
+    "ordinal": 438505,
+    "package": "/Game/Maps/Interiors/A_Fighting_Chance/L_ICMarketDistrictAFightingChance"
+  },
+  "entries": [
+    {
+      "ref": "Oblivion.esm:01D15A",
+      "base": "Oblivion.esm:01C14C",
+      "name": "Rohssan",
+      "action": "Talk",
+      "cell": "Oblivion.esm:02C170",
+      "tes_position": [
+        273.3564147949219,
+        -510.9143371582031,
+        -105.91046905517578
+      ],
+      "tes_rotation": [
+        0.0,
+        0.0,
+        0.10000704973936081
+      ],
+      "source_plugin": "Oblivion.esm",
+      "source_record_id": 4295091122,
+      "source_record_offset": 20216967,
+      "proxy": "Candidate interaction capsule/box only; no actor mesh or scheduling."
+    }
+  ]
+}

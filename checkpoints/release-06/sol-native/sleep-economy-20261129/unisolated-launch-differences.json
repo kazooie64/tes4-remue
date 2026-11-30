@@ -1,0 +1,37 @@
+[
+  {
+    "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\GameUserSettings.ini",
+    "before": "d026f3a9de7426d43ac9921ff4238c66920a46bdb830d74eb4760a554462f592",
+    "after": "66bf5b8fe9fc2211d87611172d7d4bcfc5baaaa68c1b108450b61a8fcf3acbdc"
+  },
+  {
+    "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-02F103A948B23254057CAC9D5A87166E\\CrashReportClient.ini",
+    "before": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+    "after": null
+  },
+  {
+    "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-1D0E9E0C4E0BF24A20FAE9B1D23B299D\\CrashReportClient.ini",
+    "before": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+    "after": null
+  },
+  {
+    "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-2342DE264DD510ACA9C13C9A39800C6C\\CrashReportClient.ini",
+    "before": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+    "after": null
+  },
+  {
+    "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-6FB2AFD14441D3F874916F9B87F9DBE4\\CrashReportClient.ini",
+    "before": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+    "after": null
+  },
+  {
+    "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-94DC973D420F13216F24E3A58168DFE2\\CrashReportClient.ini",
+    "before": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+    "after": null
+  },
+  {
+    "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-FA6D09CA4E93CBF26FC1ADACCCD97311\\CrashReportClient.ini",
+    "before": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+    "after": null
+  }
+]

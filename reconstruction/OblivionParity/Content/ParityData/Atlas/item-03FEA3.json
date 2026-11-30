@@ -1,0 +1,48 @@
+{
+  "cell": "Oblivion.esm:00C1F3",
+  "label": "item-03FEA3",
+  "ref": "Oblivion.esm:03FEA3",
+  "base": "Oblivion.esm:07588E",
+  "name": "Orange",
+  "source_plugin": "AltarESPMain.esp",
+  "source_record_offset": 10559303,
+  "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+  "nif_path": "meshes/clutter/orange01.nif",
+  "nif_sha256": "3b5b6ed996798dd4d3c7549e3f014d4aacd309676f7e11bdd690016a5d40d55a",
+  "glb_sha256": "c9e2909713d38e7362dd41d2e1fbbe5ec0194f7a02070b23d7c926c9c73a03e9",
+  "placement": {
+    "tes_position": [
+      141.2021026611328,
+      -184.3291015625,
+      489.91375732421875
+    ],
+    "tes_rotation": [
+      0.0,
+      0.7853980660438538,
+      0.0
+    ],
+    "scale": 1.0
+  },
+  "source_cell_origin_cm": [
+    -3.8586016845703126,
+    -642.1097598266601,
+    617.7218306732177
+  ],
+  "vertices": 236,
+  "triangles": 240,
+  "bounds_min": [
+    203.94976806640625,
+    899.984619140625,
+    80.53001403808594
+  ],
+  "bounds_max": [
+    215.8677215576172,
+    911.9954833984375,
+    92.57196044921875
+  ],
+  "binary_sha256": "538d480d83bc0986225e72f9f599622b8a645de129517ddeac26f7d91385e40b",
+  "limitations": [
+    "Legacy source NIF render geometry; not the retail remaster cooked mesh or collision.",
+    "Props-only source mesh; player interaction uses the exact placed reference."
+  ]
+}

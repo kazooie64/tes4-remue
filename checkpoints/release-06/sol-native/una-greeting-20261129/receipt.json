@@ -1,0 +1,94 @@
+{
+  "utc": "2026-11-29T11:14:20.770300+00:00",
+  "actor_ref": "0001586E",
+  "cell": "SENSMuseumofOddities",
+  "observed": [
+    {
+      "phase": "before",
+      "stage": 0,
+      "done5": false,
+      "done10": false
+    },
+    {
+      "phase": "greeting_only",
+      "stage": 10,
+      "done5": false,
+      "done10": true
+    },
+    {
+      "phase": "cold_greeting_reload",
+      "stage": 10,
+      "done5": false,
+      "done10": true
+    },
+    {
+      "phase": "greeting_plus_tour",
+      "stage": 10,
+      "done5": true,
+      "done10": true
+    }
+  ],
+  "physical_E_initiation_proven": false,
+  "quest_setters_used": false,
+  "handoff": "Stock closed, desktop released; 77 original files match. See handback.json.",
+  "review_sha256": "cc2faca36608d435275f02ea392a590082a2e199f99ff7b12f41ad5e6b5050c1",
+  "saves": [
+    {
+      "Algorithm": "SHA256",
+      "Hash": "9DD3BA047CC4F4034DA792876AA1BF2CEAE241F2403654480D6EF2073611C2B9",
+      "Path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\una-greeting-20261129\\saves\\SolUnaGreetingOnly29 53, Playing Time 12.38.43 - Ragnarock - LOC_FN_SENSMuseumofOddities, Level 1.sav"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "9DFD55087A4D374F7CE9C87C6285219B8F4808FDC75B4629352A643C4696FCBF",
+      "Path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\una-greeting-20261129\\saves\\SolUnaGreetingReload29 54, Playing Time 12.39.42 - Ragnarock - LOC_FN_SENSMuseumofOddities, Level 1.sav"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "6F5F6B2E009D6DBD4FC61D054E82ABEB11B63527473DC46E800385977D6EE1B0",
+      "Path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\una-greeting-20261129\\saves\\SolUnaMuseumBefore29 51, Playing Time 12.35.36 - Ragnarock - LOC_FN_SENSMuseumofOddities, Level 1.sav"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "BFD35F1F97A65784D864E36B53084C385666B71EF263A1A8EC967E0FFD7DE3E2",
+      "Path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\una-greeting-20261129\\saves\\SolUnaStageZero29.sav"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "1DA85B6CBAD28A2B34F1C2A3A7E37BAD661A6EFFF48199123E6C2A87DAF27C07",
+      "Path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\una-greeting-20261129\\saves\\SolUnaTourAfter29 52, Playing Time 12.42.32 - Ragnarock - LOC_FN_SENSMuseumofOddities, Level 1.sav"
+    }
+  ],
+  "screenshots": {
+    "20261129055548_1.jpg": "62a070c985c42bf70c6fb35af2df56cad159289988160edfc0954bf4ab7868d5",
+    "20261129055622_1.jpg": "b46d5cf42b2f991f2d357c67066456f77c5a58adab554974516dc0edc1a29d23",
+    "20261129055652_1.jpg": "75410b01cf978eaf9f8889045bc5d2d6cb56817fc8f962aa71241da51558e72b",
+    "20261129060233_1.jpg": "1ca67bfa02fc47c3753539e20e468bd7f44af3921ce0adf6a3f9458fb5642eb0",
+    "20261129060242_1.jpg": "ce83f2810d4d0633ade61cdb18d87cc767c99c0857119a05eee47dfd7ba82f5c",
+    "20261129060247_1.jpg": "47c4427166b8a5044672770634fa0f51e6720fd862a3940e20ea6524925e2e80",
+    "20261129060302_1.jpg": "af60362a6188a6d0e15cedea168e7011f4d6dc36566f46bbb4afcf32c4779c9c",
+    "20261129060308_1.jpg": "0252c83efe7f0948a44d2aebfc993d98a382f8d9f90d8966f631dc46bf9962b2",
+    "20261129060313_1.jpg": "4126dc84230b75da91a3db81dd2eca4348fa5c5569f47e7ea6073bbbf0821bd1",
+    "20261129060318_1.jpg": "52e9caa594edc56c49c8be2b6f984687d43aec5b4f9c0cba0a461962bc9ac3a9",
+    "20261129060329_1.jpg": "d677049e7beb9f7d8e1c5b892d8130b6c0e1be74262b221d211763013ecf67d4",
+    "20261129060348_1.jpg": "7a0b8edb4095acd69c0f4231c6d6c77af21ea625b16bd7e5fae36879fa1cad02",
+    "20261129060420_1.jpg": "ef72afb940065938446a712026918663a1f4aad2a08d5f2ae88ef76bd13970d8",
+    "20261129060712_1.jpg": "79e5973ea6e489936ba59bf890285eee05cf2eb8480a5b6ad817d3d8a7496ebf",
+    "20261129060730_1.jpg": "b54c87acd9d4101444aa3c5b7cb75fcf6d17dcbfa55b485a6196817366f052a5",
+    "20261129060753_1.jpg": "ed613e596b8c8489c01dbe934aae5433b864a1c889335c39be44cd074588937e",
+    "20261129060807_1.jpg": "c6e25d6af873c7e72cbb50e8a340245e5de58e42444567731e1954a7121665d7",
+    "20261129060844_1.jpg": "365c8510e0d6ef25755ba398fec79a30d9729e7d520f34c2a172726608811bdf",
+    "20261129060923_1.jpg": "679ad9c3f1cdfcd966baa8a91cda7ec16cc2ba15b6e976ecdba765c76a136158",
+    "20261129060937_1.jpg": "d62cfa88ca7158397965ba68974e905bd02a7d3b5c037ccb69abed0551fa3c8d",
+    "20261129060941_1.jpg": "90749281053464be226eda87c27c16a92a5eed1a367d723774abd6bbbeea4ca7",
+    "20261129060951_1.jpg": "34271eac910defc3e3721373ed7db42bfdb44a1baa0ba344ed7a67a8010bca75",
+    "20261129060955_1.jpg": "1c629b4d541df7666cadfb80fe42a215fd8e3c2394304ffb0ec7a2bb04219e18",
+    "20261129061014_1.jpg": "319ade33f48215a5440ce2a4f0e826dd0efc4a5e7b2c49145e785f62a6675ee3",
+    "20261129061023_1.jpg": "ad9340a082ae82ef3f32dbcf4c78ad65194b253fa746e57ce485d799bc04d1e9",
+    "20261129061146_1.jpg": "1e162d0b203e76f8601e5a707fb8b87204791b79d150f30110df4f5512eb8d02",
+    "20261129061155_1.jpg": "6b624068ef47adf81d2a14eaf74c651ef5238191d880e2e320af86c7fc4f466a",
+    "20261129061233_1.jpg": "3f96fb6ca87be0b41796bb66e742ca76ee89bccf77c3372826bff5dc87c2394c",
+    "20261129061243_1.jpg": "2f8fc55400572b9ec4b26d11d169f13a25e6be84212931f4d2a7c16deccf1b53",
+    "20261129061256_1.jpg": "154ebeb8bc073b19a333a2228a516f041b88dc1650bbff83977af78ba6a872d9"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "executable_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "phases": {
+    "savewriterseed": {
+      "pid": 38752,
+      "report_sha256": "ce29bb299a6f04e4ebcc0be0a612a63db2575a419942e7f7a2fc1383cc917b60"
+    },
+    "savewriterdenied": {
+      "pid": 77384,
+      "report_sha256": "43365c3d441a3a91a061b555e6373bd3046bca9d1d5c1496b37c183e3d3795ce"
+    },
+    "savewriterinterrupted": {
+      "pid": 65540,
+      "killed_at_verified_temporary_write": true,
+      "marker_sha256": "882f531c84c2a2131fe67a6f663833e99f0f0e7c58f6957dfa38c9ae7bfc7771"
+    },
+    "savewriterrecover": {
+      "pid": 37352,
+      "report_sha256": "85cbdaf40caf72c440279d4d5e6c518ad730b70cbbfb505261ea6f61d839aaa4"
+    },
+    "savewriterconcurrenta": {
+      "pid": 45092,
+      "report_sha256": "06f7f377c3630e4a905861e9d5c1cbd2cf6a798fae301366931c1ce92adbaf9b"
+    },
+    "savewriterconcurrentb": {
+      "pid": 91112,
+      "report_sha256": "3b983a12e7f6bf718391d97eedb4e5183082dbb99b78a31db964eb02b0fd99d6"
+    },
+    "savewriterverifyconcurrent": {
+      "pid": 67276,
+      "report_sha256": "00f8db695130d597259e2f5983f239c7e382677e031cc19852aaa7c1d61c68a1"
+    },
+    "savewritercorrupt": {
+      "pid": 39404,
+      "report_sha256": "656ec632ef7723287fdbfb1cec1a4ec047d465e325a89caa5d9e11d5dca23c56"
+    }
+  },
+  "seeded_slot_sha256": [
+    "047222243e833e6f5050bc65627de578972c3af68c94dbed8f4a8ff5b2e9a0e5",
+    "6ba02d97caad3eda8480d9ba0c21143e9fa46094e68861d4f7e7d61a29062a68"
+  ],
+  "final_slot_sha256": [
+    "e56a95c345064fc5765e7b3c056fcf6d2194f994ccb33fe34c05cf7927da2ae0",
+    "6ba02d97caad3eda8480d9ba0c21143e9fa46094e68861d4f7e7d61a29062a68"
+  ],
+  "winning_concurrent_writer": "B"
+}

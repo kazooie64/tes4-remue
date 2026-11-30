@@ -1,0 +1,143 @@
+{
+  "method": "independent packed bounds/hash/index checks and direct winning plugin record reads; not gameplay verification",
+  "cells": [
+    {
+      "cell": "Oblivion.esm:035DB0",
+      "all_eligible_placed_refs": 41,
+      "stat_refs": 7,
+      "imported_legacy_placed_refs": 20,
+      "triangles": 17346,
+      "textured_triangles": 104,
+      "bounds_min": [
+        -631.8486938476562,
+        -1230.4425048828125,
+        -108.18468475341797
+      ],
+      "bounds_max": [
+        585.3060913085938,
+        52.568214416503906,
+        879.705322265625
+      ],
+      "binary_sha256": "30ec285075bf251c4dd7308e293ad00a9c05c07999bb76460edfbd1cfd21ccc8"
+    },
+    {
+      "cell": "Oblivion.esm:0308D3",
+      "all_eligible_placed_refs": 91,
+      "stat_refs": 20,
+      "imported_legacy_placed_refs": 40,
+      "triangles": 28297,
+      "textured_triangles": 95,
+      "bounds_min": [
+        -750.9393920898438,
+        -1668.7613525390625,
+        -490.0072326660156
+      ],
+      "bounds_max": [
+        522.4188842773438,
+        62.679603576660156,
+        909.1976928710938
+      ],
+      "binary_sha256": "508a0f776708d9f55d0d306947324643f826d8e03bb65539bb20d7fe248d5b72"
+    },
+    {
+      "cell": "Oblivion.esm:003AAF",
+      "all_eligible_placed_refs": 151,
+      "stat_refs": 68,
+      "imported_legacy_placed_refs": 102,
+      "triangles": 87024,
+      "textured_triangles": 0,
+      "bounds_min": [
+        -444.3809814453125,
+        -1996.1749267578125,
+        -362.0870361328125
+      ],
+      "bounds_max": [
+        1085.12255859375,
+        152.5872802734375,
+        325.99456787109375
+      ],
+      "binary_sha256": "f2b00f56fa3fd6897b4cf90ab4955c4da97e6ad419208c6b88a6bc52356f0667"
+    },
+    {
+      "cell": "Oblivion.esm:0302ED",
+      "all_eligible_placed_refs": 229,
+      "stat_refs": 66,
+      "imported_legacy_placed_refs": 95,
+      "triangles": 105553,
+      "textured_triangles": 0,
+      "bounds_min": [
+        -699.2062377929688,
+        -1681.7391357421875,
+        -86.71581268310547
+      ],
+      "bounds_max": [
+        1507.8377685546875,
+        228.84645080566406,
+        658.7778930664062
+      ],
+      "binary_sha256": "3a9c6926da52f7e22bb825629e9af5755a1785afc14d943c30828ce4c6491873"
+    },
+    {
+      "cell": "Oblivion.esm:0008C1",
+      "all_eligible_placed_refs": 230,
+      "stat_refs": 67,
+      "imported_legacy_placed_refs": 67,
+      "triangles": 57508,
+      "textured_triangles": 0,
+      "bounds_min": [
+        -574.1032104492188,
+        -1436.814208984375,
+        3.9802911281585693
+      ],
+      "bounds_max": [
+        1262.7884521484375,
+        21.475811004638672,
+        474.77166748046875
+      ],
+      "binary_sha256": "f6f0c7dff699d20c692627ef600d84d3813538f6272aa937a2095ccd2b1ad0a7"
+    },
+    {
+      "cell": "Oblivion.esm:093CE0",
+      "all_eligible_placed_refs": 159,
+      "stat_refs": 41,
+      "imported_legacy_placed_refs": 60,
+      "triangles": 62474,
+      "textured_triangles": 0,
+      "bounds_min": [
+        -829.4898681640625,
+        -1884.1048583984375,
+        -1286.6571044921875
+      ],
+      "bounds_max": [
+        542.0307006835938,
+        166.74142456054688,
+        758.706298828125
+      ],
+      "binary_sha256": "29ffb22e966915c690d2744623dde8316c1a4f4ae2925de6424da54243500c54"
+    },
+    {
+      "cell": "Oblivion.esm:0308BE",
+      "all_eligible_placed_refs": 178,
+      "stat_refs": 81,
+      "imported_legacy_placed_refs": 115,
+      "triangles": 79202,
+      "textured_triangles": 0,
+      "bounds_min": [
+        -2133.50244140625,
+        -988.8883666992188,
+        -97.38335418701172
+      ],
+      "bounds_max": [
+        84.77861785888672,
+        186.4684295654297,
+        450.4029846191406
+      ],
+      "binary_sha256": "2b8fa89c8f099e13b19b8134be8b37435bc8a9ab3d72daf01b7d88157dcf0aff"
+    }
+  ],
+  "source_items": 11,
+  "plugin_sha256": {
+    "AltarESPMain.esp": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+    "Oblivion.esm": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70"
+  }
+}

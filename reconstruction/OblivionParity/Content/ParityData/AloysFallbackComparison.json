@@ -1,0 +1,85 @@
+{
+  "build": 19115871,
+  "actor": "031868",
+  "archive_sha256": "e980601eb0ea0d177d7ac041a40b80759562177cfd2459b9bf22bfc379e9ffd4",
+  "conditions": [
+    {
+      "form": "Oblivion.esm:0BF1D0",
+      "conditions": [
+        {
+          "function": "GetRandomPercent",
+          "op": "<=",
+          "threshold": 20.0,
+          "parameter": null
+        }
+      ]
+    },
+    {
+      "form": "Oblivion.esm:0BF1D1",
+      "conditions": [
+        {
+          "function": "GetRandomPercent",
+          "op": "<=",
+          "threshold": 50.0,
+          "parameter": null
+        }
+      ]
+    },
+    {
+      "form": "Oblivion.esm:01DC54",
+      "conditions": []
+    }
+  ],
+  "cases": [
+    {
+      "fin_stage": 2,
+      "time": "21:59",
+      "evaluator_draws": [
+        97,
+        47
+      ],
+      "selected": "Oblivion.esm:0BF1D1",
+      "retail_frames": {
+        "20261129005403_1.jpg": "0796007e8c493beb5a558ac5a857460c0b004130514f8d08e047b4e88095c724"
+      }
+    },
+    {
+      "fin_stage": 2,
+      "time": "22:00",
+      "evaluator_draws": [
+        89,
+        17
+      ],
+      "selected": "Oblivion.esm:0BF1D1",
+      "retail_frames": {
+        "20261129005403_1.jpg": "0796007e8c493beb5a558ac5a857460c0b004130514f8d08e047b4e88095c724",
+        "20261129005426_1.jpg": "731f85b2ad965d10a507a8000fd837ae68c2b4fec8d1973143a67ea147c7c03d"
+      }
+    },
+    {
+      "fin_stage": 3,
+      "time": "06:00",
+      "evaluator_draws": [
+        5
+      ],
+      "selected": "Oblivion.esm:0BF1D0",
+      "retail_frames": {
+        "20261129005523_1.jpg": "20205d892dcb4e3aabbf536d9d3d1f5afef2f01e62f0b9eca54c7683f72f3bb0",
+        "20261129005541_1.jpg": "763aca631df0d11edeafda2c89d339ba430ed83b8b285d3da15c3f436f0f37b9"
+      }
+    },
+    {
+      "fin_stage": 3,
+      "time": "21:59",
+      "evaluator_draws": [
+        86,
+        54
+      ],
+      "selected": "Oblivion.esm:01DC54",
+      "retail_frames": {
+        "20261129005550_1.jpg": "9ee671de6872b369adb20da09a9e1eebf1c913a6431a39114503243d52f3a30e"
+      }
+    }
+  ],
+  "scope": "Selection among the final three fallback packages after earlier predicates fail. These are values emitted by the retail evaluator under EVP. The test consumes the recorded sequence; the stock random number generator and scheduler are not reproduced here."
+}

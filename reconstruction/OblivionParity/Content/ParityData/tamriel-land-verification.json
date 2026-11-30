@@ -1,0 +1,941 @@
+{
+  "method": "Direct winning-record VHGT raw payload hash and independent 2-prefix-sum sampled vertices; all available adjacent exported edge pairs compared",
+  "tile_count": 14686,
+  "sampled_vertices": [
+    {
+      "cell": [
+        17,
+        25
+      ],
+      "vertex": [
+        0,
+        0
+      ],
+      "height_tes": 7032.0,
+      "form": "Oblivion.esm:007705"
+    },
+    {
+      "cell": [
+        17,
+        25
+      ],
+      "vertex": [
+        17,
+        6
+      ],
+      "height_tes": 7952.0,
+      "form": "Oblivion.esm:007705"
+    },
+    {
+      "cell": [
+        17,
+        25
+      ],
+      "vertex": [
+        32,
+        0
+      ],
+      "height_tes": 8544.0,
+      "form": "Oblivion.esm:007705"
+    },
+    {
+      "cell": [
+        17,
+        25
+      ],
+      "vertex": [
+        0,
+        32
+      ],
+      "height_tes": 10432.0,
+      "form": "Oblivion.esm:007705"
+    },
+    {
+      "cell": [
+        17,
+        25
+      ],
+      "vertex": [
+        32,
+        32
+      ],
+      "height_tes": 10056.0,
+      "form": "Oblivion.esm:007705"
+    },
+    {
+      "cell": [
+        17,
+        25
+      ],
+      "vertex": [
+        13,
+        19
+      ],
+      "height_tes": 8400.0,
+      "form": "Oblivion.esm:007705"
+    },
+    {
+      "cell": [
+        16,
+        25
+      ],
+      "vertex": [
+        0,
+        0
+      ],
+      "height_tes": 6192.0,
+      "form": "Oblivion.esm:007706"
+    },
+    {
+      "cell": [
+        16,
+        25
+      ],
+      "vertex": [
+        17,
+        6
+      ],
+      "height_tes": 7688.0,
+      "form": "Oblivion.esm:007706"
+    },
+    {
+      "cell": [
+        16,
+        25
+      ],
+      "vertex": [
+        32,
+        0
+      ],
+      "height_tes": 7032.0,
+      "form": "Oblivion.esm:007706"
+    },
+    {
+      "cell": [
+        16,
+        25
+      ],
+      "vertex": [
+        0,
+        32
+      ],
+      "height_tes": 8344.0,
+      "form": "Oblivion.esm:007706"
+    },
+    {
+      "cell": [
+        16,
+        25
+      ],
+      "vertex": [
+        32,
+        32
+      ],
+      "height_tes": 10432.0,
+      "form": "Oblivion.esm:007706"
+    },
+    {
+      "cell": [
+        16,
+        25
+      ],
+      "vertex": [
+        13,
+        19
+      ],
+      "height_tes": 8336.0,
+      "form": "Oblivion.esm:007706"
+    },
+    {
+      "cell": [
+        18,
+        25
+      ],
+      "vertex": [
+        0,
+        0
+      ],
+      "height_tes": 8544.0,
+      "form": "Oblivion.esm:007704"
+    },
+    {
+      "cell": [
+        18,
+        25
+      ],
+      "vertex": [
+        17,
+        6
+      ],
+      "height_tes": 9584.0,
+      "form": "Oblivion.esm:007704"
+    },
+    {
+      "cell": [
+        18,
+        25
+      ],
+      "vertex": [
+        32,
+        0
+      ],
+      "height_tes": 10720.0,
+      "form": "Oblivion.esm:007704"
+    },
+    {
+      "cell": [
+        18,
+        25
+      ],
+      "vertex": [
+        0,
+        32
+      ],
+      "height_tes": 10056.0,
+      "form": "Oblivion.esm:007704"
+    },
+    {
+      "cell": [
+        18,
+        25
+      ],
+      "vertex": [
+        32,
+        32
+      ],
+      "height_tes": 11976.0,
+      "form": "Oblivion.esm:007704"
+    },
+    {
+      "cell": [
+        18,
+        25
+      ],
+      "vertex": [
+        13,
+        19
+      ],
+      "height_tes": 10216.0,
+      "form": "Oblivion.esm:007704"
+    },
+    {
+      "cell": [
+        17,
+        24
+      ],
+      "vertex": [
+        0,
+        0
+      ],
+      "height_tes": 6864.0,
+      "form": "Oblivion.esm:0076E6"
+    },
+    {
+      "cell": [
+        17,
+        24
+      ],
+      "vertex": [
+        17,
+        6
+      ],
+      "height_tes": 7304.0,
+      "form": "Oblivion.esm:0076E6"
+    },
+    {
+      "cell": [
+        17,
+        24
+      ],
+      "vertex": [
+        32,
+        0
+      ],
+      "height_tes": 7936.0,
+      "form": "Oblivion.esm:0076E6"
+    },
+    {
+      "cell": [
+        17,
+        24
+      ],
+      "vertex": [
+        0,
+        32
+      ],
+      "height_tes": 7032.0,
+      "form": "Oblivion.esm:0076E6"
+    },
+    {
+      "cell": [
+        17,
+        24
+      ],
+      "vertex": [
+        32,
+        32
+      ],
+      "height_tes": 8544.0,
+      "form": "Oblivion.esm:0076E6"
+    },
+    {
+      "cell": [
+        17,
+        24
+      ],
+      "vertex": [
+        13,
+        19
+      ],
+      "height_tes": 7560.0,
+      "form": "Oblivion.esm:0076E6"
+    },
+    {
+      "cell": [
+        17,
+        26
+      ],
+      "vertex": [
+        0,
+        0
+      ],
+      "height_tes": 10432.0,
+      "form": "Oblivion.esm:007724"
+    },
+    {
+      "cell": [
+        17,
+        26
+      ],
+      "vertex": [
+        17,
+        6
+      ],
+      "height_tes": 11904.0,
+      "form": "Oblivion.esm:007724"
+    },
+    {
+      "cell": [
+        17,
+        26
+      ],
+      "vertex": [
+        32,
+        0
+      ],
+      "height_tes": 10056.0,
+      "form": "Oblivion.esm:007724"
+    },
+    {
+      "cell": [
+        17,
+        26
+      ],
+      "vertex": [
+        0,
+        32
+      ],
+      "height_tes": 12864.0,
+      "form": "Oblivion.esm:007724"
+    },
+    {
+      "cell": [
+        17,
+        26
+      ],
+      "vertex": [
+        32,
+        32
+      ],
+      "height_tes": 14864.0,
+      "form": "Oblivion.esm:007724"
+    },
+    {
+      "cell": [
+        17,
+        26
+      ],
+      "vertex": [
+        13,
+        19
+      ],
+      "height_tes": 12816.0,
+      "form": "Oblivion.esm:007724"
+    },
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "vertex": [
+        0,
+        0
+      ],
+      "height_tes": 3976.0,
+      "form": "Oblivion.esm:0088D2"
+    },
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "vertex": [
+        17,
+        6
+      ],
+      "height_tes": 4256.0,
+      "form": "Oblivion.esm:0088D2"
+    },
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "vertex": [
+        32,
+        0
+      ],
+      "height_tes": 4392.0,
+      "form": "Oblivion.esm:0088D2"
+    },
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "vertex": [
+        0,
+        32
+      ],
+      "height_tes": 2936.0,
+      "form": "Oblivion.esm:0088D2"
+    },
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "vertex": [
+        32,
+        32
+      ],
+      "height_tes": 2720.0,
+      "form": "Oblivion.esm:0088D2"
+    },
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "vertex": [
+        13,
+        19
+      ],
+      "height_tes": 3024.0,
+      "form": "Oblivion.esm:0088D2"
+    },
+    {
+      "cell": [
+        -10,
+        10
+      ],
+      "vertex": [
+        0,
+        0
+      ],
+      "height_tes": 8048.0,
+      "form": "Oblivion.esm:008CFE"
+    },
+    {
+      "cell": [
+        -10,
+        10
+      ],
+      "vertex": [
+        17,
+        6
+      ],
+      "height_tes": 7480.0,
+      "form": "Oblivion.esm:008CFE"
+    },
+    {
+      "cell": [
+        -10,
+        10
+      ],
+      "vertex": [
+        32,
+        0
+      ],
+      "height_tes": 6848.0,
+      "form": "Oblivion.esm:008CFE"
+    },
+    {
+      "cell": [
+        -10,
+        10
+      ],
+      "vertex": [
+        0,
+        32
+      ],
+      "height_tes": 8024.0,
+      "form": "Oblivion.esm:008CFE"
+    },
+    {
+      "cell": [
+        -10,
+        10
+      ],
+      "vertex": [
+        32,
+        32
+      ],
+      "height_tes": 7584.0,
+      "form": "Oblivion.esm:008CFE"
+    },
+    {
+      "cell": [
+        -10,
+        10
+      ],
+      "vertex": [
+        13,
+        19
+      ],
+      "height_tes": 7784.0,
+      "form": "Oblivion.esm:008CFE"
+    },
+    {
+      "cell": [
+        30,
+        -10
+      ],
+      "vertex": [
+        0,
+        0
+      ],
+      "height_tes": 1480.0,
+      "form": "Oblivion.esm:006E63"
+    },
+    {
+      "cell": [
+        30,
+        -10
+      ],
+      "vertex": [
+        17,
+        6
+      ],
+      "height_tes": 2032.0,
+      "form": "Oblivion.esm:006E63"
+    },
+    {
+      "cell": [
+        30,
+        -10
+      ],
+      "vertex": [
+        32,
+        0
+      ],
+      "height_tes": 1848.0,
+      "form": "Oblivion.esm:006E63"
+    },
+    {
+      "cell": [
+        30,
+        -10
+      ],
+      "vertex": [
+        0,
+        32
+      ],
+      "height_tes": 3608.0,
+      "form": "Oblivion.esm:006E63"
+    },
+    {
+      "cell": [
+        30,
+        -10
+      ],
+      "vertex": [
+        32,
+        32
+      ],
+      "height_tes": 3400.0,
+      "form": "Oblivion.esm:006E63"
+    },
+    {
+      "cell": [
+        30,
+        -10
+      ],
+      "vertex": [
+        13,
+        19
+      ],
+      "height_tes": 2784.0,
+      "form": "Oblivion.esm:006E63"
+    }
+  ],
+  "seam_counts": {
+    "east_vertex_pairs": 480381,
+    "north_vertex_pairs": 480216,
+    "mismatch_pairs": 35,
+    "max_difference_tes": 56.0
+  },
+  "first_mismatches": [
+    {
+      "cell": [
+        -39,
+        12
+      ],
+      "direction": "east",
+      "vertex": 16,
+      "a": -8.0,
+      "b": -24.0
+    },
+    {
+      "cell": [
+        -17,
+        14
+      ],
+      "direction": "east",
+      "vertex": 1,
+      "a": 10592.0,
+      "b": 10584.0
+    },
+    {
+      "cell": [
+        10,
+        10
+      ],
+      "direction": "north",
+      "vertex": 24,
+      "a": -64.0,
+      "b": -80.0
+    },
+    {
+      "cell": [
+        10,
+        10
+      ],
+      "direction": "north",
+      "vertex": 25,
+      "a": -120.0,
+      "b": -128.0
+    },
+    {
+      "cell": [
+        10,
+        10
+      ],
+      "direction": "north",
+      "vertex": 26,
+      "a": -160.0,
+      "b": -168.0
+    },
+    {
+      "cell": [
+        10,
+        10
+      ],
+      "direction": "north",
+      "vertex": 27,
+      "a": -176.0,
+      "b": -184.0
+    },
+    {
+      "cell": [
+        10,
+        11
+      ],
+      "direction": "east",
+      "vertex": 1,
+      "a": -184.0,
+      "b": -192.0
+    },
+    {
+      "cell": [
+        10,
+        11
+      ],
+      "direction": "east",
+      "vertex": 2,
+      "a": -184.0,
+      "b": -192.0
+    },
+    {
+      "cell": [
+        10,
+        11
+      ],
+      "direction": "east",
+      "vertex": 7,
+      "a": -176.0,
+      "b": -168.0
+    },
+    {
+      "cell": [
+        10,
+        11
+      ],
+      "direction": "east",
+      "vertex": 9,
+      "a": -128.0,
+      "b": -120.0
+    },
+    {
+      "cell": [
+        10,
+        11
+      ],
+      "direction": "east",
+      "vertex": 10,
+      "a": -80.0,
+      "b": -72.0
+    },
+    {
+      "cell": [
+        18,
+        -10
+      ],
+      "direction": "east",
+      "vertex": 5,
+      "a": -584.0,
+      "b": -592.0
+    },
+    {
+      "cell": [
+        18,
+        -10
+      ],
+      "direction": "east",
+      "vertex": 6,
+      "a": -584.0,
+      "b": -592.0
+    },
+    {
+      "cell": [
+        18,
+        -10
+      ],
+      "direction": "east",
+      "vertex": 7,
+      "a": -584.0,
+      "b": -592.0
+    },
+    {
+      "cell": [
+        18,
+        -9
+      ],
+      "direction": "east",
+      "vertex": 23,
+      "a": -680.0,
+      "b": -688.0
+    },
+    {
+      "cell": [
+        23,
+        -37
+      ],
+      "direction": "east",
+      "vertex": 24,
+      "a": -248.0,
+      "b": -256.0
+    },
+    {
+      "cell": [
+        23,
+        -37
+      ],
+      "direction": "east",
+      "vertex": 25,
+      "a": -272.0,
+      "b": -280.0
+    },
+    {
+      "cell": [
+        23,
+        -37
+      ],
+      "direction": "east",
+      "vertex": 26,
+      "a": -288.0,
+      "b": -296.0
+    },
+    {
+      "cell": [
+        23,
+        -37
+      ],
+      "direction": "east",
+      "vertex": 27,
+      "a": -304.0,
+      "b": -312.0
+    },
+    {
+      "cell": [
+        31,
+        11
+      ],
+      "direction": "north",
+      "vertex": 28,
+      "a": 7384.0,
+      "b": 7376.0
+    },
+    {
+      "cell": [
+        63,
+        -65
+      ],
+      "direction": "east",
+      "vertex": 13,
+      "a": -4128.0,
+      "b": -4096.0
+    },
+    {
+      "cell": [
+        66,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 22,
+      "a": 11936.0,
+      "b": 11928.0
+    },
+    {
+      "cell": [
+        66,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 23,
+      "a": 11976.0,
+      "b": 11984.0
+    },
+    {
+      "cell": [
+        66,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 25,
+      "a": 12080.0,
+      "b": 12088.0
+    },
+    {
+      "cell": [
+        66,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 26,
+      "a": 12128.0,
+      "b": 12144.0
+    },
+    {
+      "cell": [
+        66,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 27,
+      "a": 12176.0,
+      "b": 12192.0
+    },
+    {
+      "cell": [
+        68,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 25,
+      "a": 12568.0,
+      "b": 12616.0
+    },
+    {
+      "cell": [
+        68,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 26,
+      "a": 12520.0,
+      "b": 12568.0
+    },
+    {
+      "cell": [
+        68,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 27,
+      "a": 12472.0,
+      "b": 12520.0
+    },
+    {
+      "cell": [
+        68,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 28,
+      "a": 12424.0,
+      "b": 12472.0
+    },
+    {
+      "cell": [
+        68,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 29,
+      "a": 12376.0,
+      "b": 12424.0
+    },
+    {
+      "cell": [
+        68,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 30,
+      "a": 12328.0,
+      "b": 12376.0
+    },
+    {
+      "cell": [
+        68,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 31,
+      "a": 12280.0,
+      "b": 12328.0
+    },
+    {
+      "cell": [
+        68,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 32,
+      "a": 12224.0,
+      "b": 12280.0
+    },
+    {
+      "cell": [
+        69,
+        -1
+      ],
+      "direction": "north",
+      "vertex": 0,
+      "a": 12224.0,
+      "b": 12280.0
+    }
+  ],
+  "limit": "Compares source LAND to itself, not remaster runtime terrain, collision, texture or nav parity."
+}

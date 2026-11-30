@@ -1,0 +1,61 @@
+{
+  "build": 19115871,
+  "entries": [
+    {
+      "cell": "Oblivion.esm:0008C1",
+      "file": "warehouse-misc.bin"
+    },
+    {
+      "cell": "Oblivion.esm:003AAF",
+      "file": "bruma-guild-basement.bin"
+    },
+    {
+      "cell": "Oblivion.esm:005F4C",
+      "file": "waterfront-exterior-005F4C-legacy.bin"
+    },
+    {
+      "cell": "Oblivion.esm:00C1F3",
+      "file": "bloated-float.bin"
+    },
+    {
+      "cell": "Oblivion.esm:0302ED",
+      "file": "bruma-guild.bin"
+    },
+    {
+      "cell": "Oblivion.esm:0308BE",
+      "file": "anvil-lighthouse-basement.bin"
+    },
+    {
+      "cell": "Oblivion.esm:0308D3",
+      "file": "anvil-ulfgar.bin"
+    },
+    {
+      "cell": "Oblivion.esm:035DB0",
+      "file": "anvil-lighthouse.bin"
+    },
+    {
+      "cell": "Oblivion.esm:0477C9",
+      "file": "waterfront-abandoned-shack-legacy.bin"
+    },
+    {
+      "cell": "Oblivion.esm:093CE0",
+      "file": "border-watch-inn.bin"
+    },
+    {
+      "cell": "Oblivion.esm:01BD20",
+      "file": "market-exterior-geographic.bin"
+    },
+    {
+      "cell": "Oblivion.esm:02C170",
+      "file": "a-fighting-chance-source-room.bin"
+    },
+    {
+      "cell": "Oblivion.esm:029571",
+      "file": "warehousebooks.bin"
+    },
+    {
+      "cell": "Oblivion.esm:012317",
+      "file": "museum-oddities-source.bin"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "cell": "Oblivion.esm:003AAF",
+  "label": "item-0A20A8",
+  "origin_cm": [
+    1351.235516281128,
+    1130.5756130218506,
+    -434.02548347473146
+  ],
+  "vertices": 236,
+  "triangles": 252,
+  "textured_triangles": 0,
+  "architecture_triangles": 0,
+  "prop_triangles": 252,
+  "diffuse_source": null,
+  "bounds_min": [
+    423.0833435058594,
+    -271.2006530761719,
+    -184.24290466308594
+  ],
+  "bounds_max": [
+    455.3623352050781,
+    -235.00094604492188,
+    -170.25119018554688
+  ],
+  "binary_sha256": "cce88dee8c4511b8d9f54d9e1f674a343e571489e252870191484bf9dc2a56aa",
+  "placements": [
+    {
+      "ref": "Oblivion.esm:0A20A8",
+      "base": "Oblivion.esm:023D89",
+      "signature": "INGR",
+      "editor_id": "Breadloaf",
+      "record_offset": 20915586,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/bread01.nif",
+      "nif_sha256": "6f54291562d37b71d6bb4d010b714892324596c8fd04f32aadc1e49f7c9eaedf",
+      "glb_sha256": "b4f4bafdbea8e462c9d22bcfeed712f4202b2c28a9042cb6e3bdeffd4eb81929",
+      "placement": {
+        "tes_position": [
+          1252.840087890625,
+          -614.0751342773438,
+          -432.4219665527344
+        ],
+        "tes_rotation": [
+          0.011836946941912174,
+          -0.01778826117515564,
+          -2.223121166229248
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 0,
+          "index_count": 756,
+          "vertex_start": 0,
+          "vertex_count": 236
+        }
+      ],
+      "details": {
+        "meshes": 1,
+        "vertices": 236,
+        "triangles": 252,
+        "nodes": 3,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    }
+  ],
+  "skipped": [],
+  "limits": [
+    "Original legacy NIF architecture; remastered cooked geometry is not recovered.",
+    "Triangle collision is generated from visible render geometry, not authored Havok.",
+    "Textures and shader materials are omitted.",
+    "Only unconditional selected references with source BSA and supported transforms are included; props do not have runtime collision."
+  ]
+}

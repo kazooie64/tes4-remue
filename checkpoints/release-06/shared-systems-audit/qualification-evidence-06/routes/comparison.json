@@ -1,0 +1,443 @@
+{
+  "all_six_pass": false,
+  "executable": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+  "executable_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "pak_sha256": "10d280247013296c40b64ca1ab82abacdd276cb6378136b230f77b966bef5c38",
+  "retains_verified_coverage": true,
+  "runs": [
+    {
+      "gates": [
+        {
+          "all_signed_speed_gates_pass": true,
+          "candidate_held_endpoint_cm": [
+            -41.250693095863255,
+            -621.2104187621813,
+            -301.8663
+          ],
+          "candidate_readback_cm": [
+            -43.23451111193555,
+            -553.1671792112123,
+            -301.8663
+          ],
+          "held_endpoint_error_cm": 6.190449903930634,
+          "held_seconds": 0.4013552,
+          "held_tick_delta_seconds": {
+            "count": 26,
+            "min_max": [
+              0.013573200441896915,
+              0.01781109906733036
+            ],
+            "p10_median_p90": [
+              0.014965099282562733,
+              0.015883950516581535,
+              0.016631897538900375
+            ]
+          },
+          "hold": "H1",
+          "readback_endpoint_error_cm": 0.012128719531257473,
+          "readback_endpoint_pass_at_0_1cm": true,
+          "released_tick_delta_seconds": {
+            "count": 38,
+            "min_max": [
+              0.012225301004946232,
+              0.01758490316569805
+            ],
+            "p10_median_p90": [
+              0.014940098859369755,
+              0.015638450160622597,
+              0.016306396573781967
+            ]
+          },
+          "signed_speed_residuals": [
+            {
+              "axis": "world_x",
+              "pass": true,
+              "residual_cm_s": 0.029221636446296217,
+              "tolerance_cm_s": 0.24915585994650125
+            },
+            {
+              "axis": "stock_lateral",
+              "pass": true,
+              "residual_cm_s": -0.029419663365834216,
+              "tolerance_cm_s": 0.24915585994650125
+            }
+          ],
+          "speed_at_keyup_cm_s": 407.54483032226443,
+          "speed_at_readback_cm_s": 0
+        },
+        {
+          "all_signed_speed_gates_pass": true,
+          "candidate_held_endpoint_cm": [
+            -89.59215493483963,
+            -49.754250301110915,
+            -281.4696551243875
+          ],
+          "candidate_readback_cm": [
+            -89.59215493483963,
+            -49.754250301110915,
+            -281.4696551243875
+          ],
+          "held_endpoint_error_cm": 0.08537428994107649,
+          "held_seconds": 2.00113675,
+          "held_tick_delta_seconds": {
+            "count": 131,
+            "min_max": [
+              0.01214850414544344,
+              0.019721699878573418
+            ],
+            "p10_median_p90": [
+              0.014252101071178913,
+              0.015321400947868824,
+              0.016287902370095253
+            ]
+          },
+          "hold": "H2",
+          "readback_endpoint_error_cm": 0.08537428994107649,
+          "readback_endpoint_pass_at_0_1cm": true,
+          "released_tick_delta_seconds": {
+            "count": 40,
+            "min_max": [
+              0.013553799130022526,
+              0.016208302229642868
+            ],
+            "p10_median_p90": [
+              0.014160201884806156,
+              0.014976751990616322,
+              0.015876900404691696
+            ]
+          },
+          "signed_speed_residuals": [
+            {
+              "axis": "world_x",
+              "pass": true,
+              "residual_cm_s": -0.017957975339760138,
+              "tolerance_cm_s": 0.04997159739333156
+            },
+            {
+              "axis": "stock_lateral",
+              "pass": true,
+              "residual_cm_s": 0.017247151983301116,
+              "tolerance_cm_s": 0.04997159739333156
+            }
+          ],
+          "speed_at_keyup_cm_s": 8.111186509593349,
+          "speed_at_readback_cm_s": 0
+        },
+        {
+          "all_signed_speed_gates_pass": true,
+          "candidate_held_endpoint_cm": [
+            -97.8614944953558,
+            -49.7542633956063,
+            -281.4696667068216
+          ],
+          "candidate_readback_cm": [
+            -97.8614944953558,
+            -49.7542633956063,
+            -281.4696667068216
+          ],
+          "held_endpoint_error_cm": 0.08221301500873889,
+          "held_seconds": 1.2010591,
+          "held_tick_delta_seconds": {
+            "count": 79,
+            "min_max": [
+              0.013664902187883854,
+              0.016714999452233315
+            ],
+            "p10_median_p90": [
+              0.01425859797745943,
+              0.01507480163127184,
+              0.01609649881720543
+            ]
+          },
+          "hold": "H3",
+          "readback_endpoint_error_cm": 0.08221301500873889,
+          "readback_endpoint_pass_at_0_1cm": true,
+          "released_tick_delta_seconds": {
+            "count": 41,
+            "min_max": [
+              0.013501604087650776,
+              0.01630539819598198
+            ],
+            "p10_median_p90": [
+              0.014004101045429707,
+              0.014930598437786102,
+              0.015715401619672775
+            ]
+          },
+          "signed_speed_residuals": [
+            {
+              "axis": "world_x",
+              "pass": true,
+              "residual_cm_s": 0.013682719620975496,
+              "tolerance_cm_s": 0.08325984957776017
+            },
+            {
+              "axis": "stock_lateral",
+              "pass": true,
+              "residual_cm_s": -0.013676566611999154,
+              "tolerance_cm_s": 0.08325984957776017
+            }
+          ],
+          "speed_at_keyup_cm_s": 7.645147029228448,
+          "speed_at_readback_cm_s": 0
+        }
+      ],
+      "passed_holds": [
+        true,
+        true,
+        true
+      ],
+      "per_tick_sha256": "7a4bfd6db7980c9358a86213ce6b8080eca0e888d395b1e49bfb28bc037bfcd5",
+      "process": {
+        "command": [
+          "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+          "-nullrhi",
+          "-nosound",
+          "-unattended",
+          "-NoSplash",
+          "-NoSteam",
+          "-UserDir=C:\\Dev\\gp-qual-routes06\\primary\\UserDir",
+          "-AbsLog=C:\\Dev\\gp-qual-routes06\\primary\\candidate.log",
+          "-ParityScenario=route-timeline",
+          "-ParityTimeline=C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\adrian-second-angle\\primary-route-regression\\next_clock_update.json",
+          "-ParityReport=C:\\Dev\\gp-qual-routes06\\primary\\candidate-report.json"
+        ],
+        "compressed_report": "C:\\Dev\\gp-qual-routes06\\primary\\candidate-report.json.gz",
+        "compressed_sha256": "98a0d0c0698c8125e0bd3803def058a305cfa2ed9eb367d7759cd5698b09997d",
+        "exit_code": 0,
+        "pid": 88696,
+        "report_observations": [
+          {
+            "pid": 88696,
+            "process_alive": true,
+            "size_bytes": 0,
+            "utc": "2026-11-29T12:05:58.436573+00:00"
+          }
+        ],
+        "report_seen_while_alive": true,
+        "report_sha256": "e24c3291d50cb07d1846a238070969fc3a4d53cea5dfb9215e471d6e3c30db9c"
+      },
+      "route": "primary",
+      "stock_sha256": "21632fad15a1e135d05d89cf8796c02f02a1eebe1a2a90be33753eee03c1145a",
+      "support_tags_ok": true,
+      "timeline_sha256": "d31d03df00f86bdac0ee909b808c1fcb3bc0c5e8810af0ba075635ad049b6d94"
+    },
+    {
+      "gates": [
+        {
+          "all_signed_speed_gates_pass": true,
+          "candidate_held_endpoint_cm": [
+            -8.404843113993294,
+            -628.5324723816371,
+            -301.8663
+          ],
+          "candidate_readback_cm": [
+            7.290449276552164,
+            -562.2916532252736,
+            -301.8663
+          ],
+          "held_endpoint_error_cm": 0.0018205204566938988,
+          "held_seconds": 0.40131965,
+          "held_tick_delta_seconds": {
+            "count": 25,
+            "min_max": [
+              0.014603802002966404,
+              0.018329301849007607
+            ],
+            "p10_median_p90": [
+              0.01505220029503107,
+              0.016098299995064735,
+              0.017003502696752548
+            ]
+          },
+          "hold": "H1",
+          "readback_endpoint_error_cm": 0.002835249328272247,
+          "readback_endpoint_pass_at_0_1cm": true,
+          "released_tick_delta_seconds": {
+            "count": 38,
+            "min_max": [
+              0.01467990130186081,
+              0.01700899936258793
+            ],
+            "p10_median_p90": [
+              0.015016601420938969,
+              0.01584944874048233,
+              0.016659200191497803
+            ]
+          },
+          "signed_speed_residuals": [
+            {
+              "axis": "world_x",
+              "pass": true,
+              "residual_cm_s": 0.0018215284084858647,
+              "tolerance_cm_s": 0.24917793085885528
+            },
+            {
+              "axis": "stock_lateral",
+              "pass": true,
+              "residual_cm_s": -0.0003953312180173695,
+              "tolerance_cm_s": 0.24917793085885528
+            }
+          ],
+          "speed_at_keyup_cm_s": 407.5448303222685,
+          "speed_at_readback_cm_s": 0
+        },
+        {
+          "all_signed_speed_gates_pass": false,
+          "candidate_held_endpoint_cm": [
+            196.05948920442424,
+            75.28565341811985,
+            -302.1161537223529
+          ],
+          "candidate_readback_cm": [
+            213.15094103926276,
+            141.30496302596077,
+            -302.1161537223529
+          ],
+          "held_endpoint_error_cm": 103.71471151485892,
+          "held_seconds": 2.00117255,
+          "held_tick_delta_seconds": {
+            "count": 132,
+            "min_max": [
+              0.013940700329840183,
+              0.01683090440928936
+            ],
+            "p10_median_p90": [
+              0.014494099654257298,
+              0.015201901085674763,
+              0.016088198870420456
+            ]
+          },
+          "hold": "H2",
+          "readback_endpoint_error_cm": 170.33705357460644,
+          "readback_endpoint_pass_at_0_1cm": false,
+          "released_tick_delta_seconds": {
+            "count": 40,
+            "min_max": [
+              0.013887201435863972,
+              0.01640459895133972
+            ],
+            "p10_median_p90": [
+              0.014199198223650455,
+              0.014875999186187983,
+              0.015741899609565735
+            ]
+          },
+          "signed_speed_residuals": [
+            {
+              "axis": "world_x",
+              "pass": false,
+              "residual_cm_s": 34.58888577603507,
+              "tolerance_cm_s": 0.04997070342584901
+            },
+            {
+              "axis": "stock_lateral",
+              "pass": false,
+              "residual_cm_s": -15.732592831929546,
+              "tolerance_cm_s": 0.04997070342584901
+            }
+          ],
+          "speed_at_keyup_cm_s": 407.5448303222655,
+          "speed_at_readback_cm_s": 0
+        },
+        {
+          "all_signed_speed_gates_pass": false,
+          "candidate_held_endpoint_cm": [
+            314.71487075045104,
+            454.95195956353695,
+            -302.85000020152575
+          ],
+          "candidate_readback_cm": [
+            316.72466280492,
+            454.95195956353695,
+            -302.85000020152575
+          ],
+          "held_endpoint_error_cm": 498.72179077099497,
+          "held_seconds": 1.2009422,
+          "held_tick_delta_seconds": {
+            "count": 81,
+            "min_max": [
+              0.013730899430811405,
+              0.016618799418210983
+            ],
+            "p10_median_p90": [
+              0.014205597341060638,
+              0.014833197928965092,
+              0.015457801520824432
+            ]
+          },
+          "hold": "H3",
+          "readback_endpoint_error_cm": 499.40614652129443,
+          "readback_endpoint_pass_at_0_1cm": false,
+          "released_tick_delta_seconds": {
+            "count": 41,
+            "min_max": [
+              0.013824299909174442,
+              0.01577169820666313
+            ],
+            "p10_median_p90": [
+              0.014066801406443119,
+              0.014452598989009857,
+              0.015432403422892094
+            ]
+          },
+          "signed_speed_residuals": [
+            {
+              "axis": "world_x",
+              "pass": false,
+              "residual_cm_s": 84.7022546855355,
+              "tolerance_cm_s": 0.08326795411136356
+            },
+            {
+              "axis": "stock_lateral",
+              "pass": false,
+              "residual_cm_s": -22.208472040902613,
+              "tolerance_cm_s": 0.08326795411136356
+            }
+          ],
+          "speed_at_keyup_cm_s": 79.68025521903168,
+          "speed_at_readback_cm_s": 0
+        }
+      ],
+      "passed_holds": [
+        true,
+        false,
+        false
+      ],
+      "per_tick_sha256": "c659329a24a97e65c50e5edcb6904504450cf34b04a430ed836f76046030d821",
+      "process": {
+        "command": [
+          "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+          "-nullrhi",
+          "-nosound",
+          "-unattended",
+          "-NoSplash",
+          "-NoSteam",
+          "-UserDir=C:\\Dev\\gp-qual-routes06\\second-angle\\UserDir",
+          "-AbsLog=C:\\Dev\\gp-qual-routes06\\second-angle\\candidate.log",
+          "-ParityScenario=route-timeline",
+          "-ParityTimeline=C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\adrian-second-angle\\stock-pair-01\\next_clock_update.json",
+          "-ParityReport=C:\\Dev\\gp-qual-routes06\\second-angle\\candidate-report.json"
+        ],
+        "compressed_report": "C:\\Dev\\gp-qual-routes06\\second-angle\\candidate-report.json.gz",
+        "compressed_sha256": "a6706e3dbc2a41142d29e91b520152c25044c0d44c56df35c435fc992306705e",
+        "exit_code": 0,
+        "pid": 81316,
+        "report_observations": [
+          {
+            "pid": 81316,
+            "process_alive": true,
+            "size_bytes": 1493473,
+            "utc": "2026-11-29T12:06:00.199643+00:00"
+          }
+        ],
+        "report_seen_while_alive": true,
+        "report_sha256": "e73bb4c213201f9d8d9c8e160f83ce3f596d4cc78b8719033a5128729e2af1e0"
+      },
+      "route": "second-angle",
+      "stock_sha256": "071026511c837bdbc1c1494d6c8787bf3bf0062c4b678597fea360c6a7607206",
+      "support_tags_ok": true,
+      "timeline_sha256": "053dd7527861f8643d26a25e4feea28e396f14718b758ab9519a57a4c99f1f59"
+    }
+  ]
+}

@@ -1,0 +1,3111 @@
+{
+  "cell": "Oblivion.esm:00C1F3",
+  "label": "bloated-float",
+  "origin_cm": [
+    -3.8586016845703126,
+    -642.1097598266601,
+    617.7218306732177
+  ],
+  "vertices": 56207,
+  "triangles": 38259,
+  "textured_triangles": 0,
+  "architecture_triangles": 7499,
+  "prop_triangles": 30760,
+  "diffuse_source": null,
+  "bounds_min": [
+    -1093.5135498046875,
+    -49.968658447265625,
+    -416.31622314453125
+  ],
+  "bounds_max": [
+    755.3041381835938,
+    1208.50244140625,
+    868.02978515625
+  ],
+  "binary_sha256": "82ecb96b763cc52cc3654a7f87092ff15b2b76aa17bed3cf5f3e4b23fb95c170",
+  "placements": [
+    {
+      "ref": "Oblivion.esm:014BA1",
+      "base": "Oblivion.esm:03FE87",
+      "signature": "STAT",
+      "editor_id": "FreePillar01",
+      "record_offset": 16589518,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/freepillar01.nif",
+      "nif_sha256": "29d3ef2bf5495a507ccf0819af68c5e67d40d685bdfdafbd82da99d6b67315dc",
+      "glb_sha256": "faabfad72abebdd52c57f71374c7158dbbbd5ab8ec40283c3d1915c0685c148d",
+      "placement": {
+        "tes_position": [
+          -478.1685485839844,
+          44.881126403808594,
+          285.5785217285156
+        ],
+        "tes_rotation": [
+          3.1415927410125732,
+          1.5701982975006104,
+          3.1415927410125732
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 0,
+          "index_count": 48,
+          "vertex_start": 0,
+          "vertex_count": 18
+        }
+      ],
+      "details": {
+        "meshes": 1,
+        "vertices": 18,
+        "triangles": 16,
+        "nodes": 3,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352B0",
+      "base": "Oblivion.esm:033BA6",
+      "signature": "STAT",
+      "editor_id": "SIWall01",
+      "record_offset": 16589398,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/siwall01.nif",
+      "nif_sha256": "3bdd80eb24d693866304b24b73a4a7925d98961f0552ea2071634821488f2ff3",
+      "glb_sha256": "1554f6de1a9d1de2ecc50090cb4f76d3e7f3c649591b5ab5086a07eac194bbdc",
+      "placement": {
+        "tes_position": [
+          -355.6534423828125,
+          -218.886962890625,
+          326.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -3.141592502593994
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 48,
+          "index_count": 120,
+          "vertex_start": 18,
+          "vertex_count": 80
+        },
+        {
+          "section": 1,
+          "index_start": 168,
+          "index_count": 30,
+          "vertex_start": 98,
+          "vertex_count": 12
+        },
+        {
+          "section": 1,
+          "index_start": 198,
+          "index_count": 1230,
+          "vertex_start": 110,
+          "vertex_count": 552
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 644,
+        "triangles": 460,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352B9",
+      "base": "Oblivion.esm:033BA6",
+      "signature": "STAT",
+      "editor_id": "SIWall01",
+      "record_offset": 16589338,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/siwall01.nif",
+      "nif_sha256": "3bdd80eb24d693866304b24b73a4a7925d98961f0552ea2071634821488f2ff3",
+      "glb_sha256": "1554f6de1a9d1de2ecc50090cb4f76d3e7f3c649591b5ab5086a07eac194bbdc",
+      "placement": {
+        "tes_position": [
+          -611.6534423828125,
+          -218.886962890625,
+          326.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -3.141592502593994
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 1428,
+          "index_count": 120,
+          "vertex_start": 662,
+          "vertex_count": 80
+        },
+        {
+          "section": 1,
+          "index_start": 1548,
+          "index_count": 30,
+          "vertex_start": 742,
+          "vertex_count": 12
+        },
+        {
+          "section": 1,
+          "index_start": 1578,
+          "index_count": 1230,
+          "vertex_start": 754,
+          "vertex_count": 552
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 644,
+        "triangles": 460,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352BC",
+      "base": "Oblivion.esm:033BA5",
+      "signature": "STAT",
+      "editor_id": "SIFloor01",
+      "record_offset": 16589278,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/sifloor01.nif",
+      "nif_sha256": "40422afde5f5c48d6b30c15f47eb310af5db01449d1bb0c932bcb06497322696",
+      "glb_sha256": "12938ff5a5ea23a951a721880522c7c1d45a0f1b0f9e068303381f5b415a122d",
+      "placement": {
+        "tes_position": [
+          -611.6534423828125,
+          -90.886962890625,
+          326.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          3.1415927410125732
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 2808,
+          "index_count": 42,
+          "vertex_start": 1306,
+          "vertex_count": 20
+        },
+        {
+          "section": 1,
+          "index_start": 2850,
+          "index_count": 42,
+          "vertex_start": 1326,
+          "vertex_count": 20
+        },
+        {
+          "section": 1,
+          "index_start": 2892,
+          "index_count": 42,
+          "vertex_start": 1346,
+          "vertex_count": 20
+        },
+        {
+          "section": 1,
+          "index_start": 2934,
+          "index_count": 42,
+          "vertex_start": 1366,
+          "vertex_count": 20
+        },
+        {
+          "section": 1,
+          "index_start": 2976,
+          "index_count": 6,
+          "vertex_start": 1386,
+          "vertex_count": 4
+        },
+        {
+          "section": 1,
+          "index_start": 2982,
+          "index_count": 192,
+          "vertex_start": 1390,
+          "vertex_count": 128
+        },
+        {
+          "section": 1,
+          "index_start": 3174,
+          "index_count": 96,
+          "vertex_start": 1518,
+          "vertex_count": 64
+        },
+        {
+          "section": 1,
+          "index_start": 3270,
+          "index_count": 36,
+          "vertex_start": 1582,
+          "vertex_count": 24
+        }
+      ],
+      "details": {
+        "meshes": 8,
+        "vertices": 300,
+        "triangles": 166,
+        "nodes": 10,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352D8",
+      "base": "Oblivion.esm:033BBD",
+      "signature": "STAT",
+      "editor_id": "SIDoorway01",
+      "record_offset": 16589218,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/sidoorway01.nif",
+      "nif_sha256": "e365c3d428eb86b9b799b2a14fa5d757b9510ad53da53768862640728a551a2f",
+      "glb_sha256": "7e80f2355b9534d036a32026317d4e8e77ed82060acd75225844730d0bcc403e",
+      "placement": {
+        "tes_position": [
+          -499.6534423828125,
+          37.113033294677734,
+          342.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          1.5707963705062866
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 3306,
+          "index_count": 60,
+          "vertex_start": 1606,
+          "vertex_count": 24
+        },
+        {
+          "section": 1,
+          "index_start": 3366,
+          "index_count": 12,
+          "vertex_start": 1630,
+          "vertex_count": 8
+        },
+        {
+          "section": 1,
+          "index_start": 3378,
+          "index_count": 96,
+          "vertex_start": 1638,
+          "vertex_count": 60
+        },
+        {
+          "section": 1,
+          "index_start": 3474,
+          "index_count": 96,
+          "vertex_start": 1698,
+          "vertex_count": 64
+        }
+      ],
+      "details": {
+        "meshes": 4,
+        "vertices": 156,
+        "triangles": 88,
+        "nodes": 6,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352D9",
+      "base": "Oblivion.esm:033BBA",
+      "signature": "STAT",
+      "editor_id": "SISideWall01",
+      "record_offset": 16589158,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/sisidewall01.nif",
+      "nif_sha256": "c11d0f5b9d66958e376e5df36823eceb257a4dadd38b2404d745ada3ed523d93",
+      "glb_sha256": "bfb8ccc11b9e4e87c659d82e2482040305e2459ee7e5bf231771eb18870d12fd",
+      "placement": {
+        "tes_position": [
+          -675.6534423828125,
+          -202.886962890625,
+          342.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -3.1415903568267822
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 3570,
+          "index_count": 120,
+          "vertex_start": 1762,
+          "vertex_count": 30
+        },
+        {
+          "section": 1,
+          "index_start": 3690,
+          "index_count": 30,
+          "vertex_start": 1792,
+          "vertex_count": 16
+        }
+      ],
+      "details": {
+        "meshes": 2,
+        "vertices": 46,
+        "triangles": 50,
+        "nodes": 4,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352DA",
+      "base": "Oblivion.esm:033BC3",
+      "signature": "STAT",
+      "editor_id": "SICeiling01",
+      "record_offset": 16589098,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/siceiling01.nif",
+      "nif_sha256": "7f9010957c46d76f1f75ef04abc84be4c0e1499b835b89ca36919bd79ab5dda8",
+      "glb_sha256": "a17aaf97b0172d977121a580f2c0f1085f4b15c7e2fa74b468c5155ada4b525a",
+      "placement": {
+        "tes_position": [
+          -627.6534423828125,
+          -106.886962890625,
+          486.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -3.1415913105010986
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 3720,
+          "index_count": 6,
+          "vertex_start": 1808,
+          "vertex_count": 4
+        },
+        {
+          "section": 1,
+          "index_start": 3726,
+          "index_count": 150,
+          "vertex_start": 1812,
+          "vertex_count": 100
+        }
+      ],
+      "details": {
+        "meshes": 2,
+        "vertices": 104,
+        "triangles": 52,
+        "nodes": 4,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352DC",
+      "base": "Oblivion.esm:034841",
+      "signature": "STAT",
+      "editor_id": "SIInteriorWall01",
+      "record_offset": 16589038,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/siinteriorwall01.nif",
+      "nif_sha256": "6aae47eaf63b385431233175c73474f1c26712c76cef4961d5704e99a9611be2",
+      "glb_sha256": "2ac3d3ed51a8ee73f2d41232a94e2fc2b7b0f5ccfc60c890f9cdba2edc4ece09",
+      "placement": {
+        "tes_position": [
+          -675.6534423828125,
+          -90.886962890625,
+          342.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          6.85453471760411e-07
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 3876,
+          "index_count": 72,
+          "vertex_start": 1912,
+          "vertex_count": 44
+        },
+        {
+          "section": 1,
+          "index_start": 3948,
+          "index_count": 24,
+          "vertex_start": 1956,
+          "vertex_count": 22
+        },
+        {
+          "section": 1,
+          "index_start": 3972,
+          "index_count": 24,
+          "vertex_start": 1978,
+          "vertex_count": 16
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 82,
+        "triangles": 40,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352DD",
+      "base": "Oblivion.esm:033BBA",
+      "signature": "STAT",
+      "editor_id": "SISideWall01",
+      "record_offset": 16588978,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/sisidewall01.nif",
+      "nif_sha256": "c11d0f5b9d66958e376e5df36823eceb257a4dadd38b2404d745ada3ed523d93",
+      "glb_sha256": "bfb8ccc11b9e4e87c659d82e2482040305e2459ee7e5bf231771eb18870d12fd",
+      "placement": {
+        "tes_position": [
+          -691.6534423828125,
+          21.113033294677734,
+          342.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -1.570794701576233
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 3996,
+          "index_count": 120,
+          "vertex_start": 1994,
+          "vertex_count": 30
+        },
+        {
+          "section": 1,
+          "index_start": 4116,
+          "index_count": 30,
+          "vertex_start": 2024,
+          "vertex_count": 16
+        }
+      ],
+      "details": {
+        "meshes": 2,
+        "vertices": 46,
+        "triangles": 50,
+        "nodes": 4,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352E0",
+      "base": "Oblivion.esm:034841",
+      "signature": "STAT",
+      "editor_id": "SIInteriorWall01",
+      "record_offset": 16588918,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/siinteriorwall01.nif",
+      "nif_sha256": "6aae47eaf63b385431233175c73474f1c26712c76cef4961d5704e99a9611be2",
+      "glb_sha256": "2ac3d3ed51a8ee73f2d41232a94e2fc2b7b0f5ccfc60c890f9cdba2edc4ece09",
+      "placement": {
+        "tes_position": [
+          -675.6534423828125,
+          37.113033294677734,
+          342.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          1.5707963705062866
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 4146,
+          "index_count": 72,
+          "vertex_start": 2040,
+          "vertex_count": 44
+        },
+        {
+          "section": 1,
+          "index_start": 4218,
+          "index_count": 24,
+          "vertex_start": 2084,
+          "vertex_count": 22
+        },
+        {
+          "section": 1,
+          "index_start": 4242,
+          "index_count": 24,
+          "vertex_start": 2106,
+          "vertex_count": 16
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 82,
+        "triangles": 40,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352E1",
+      "base": "Oblivion.esm:033BA5",
+      "signature": "STAT",
+      "editor_id": "SIFloor01",
+      "record_offset": 16588858,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/interiorset/sifloor01.nif",
+      "nif_sha256": "40422afde5f5c48d6b30c15f47eb310af5db01449d1bb0c932bcb06497322696",
+      "glb_sha256": "12938ff5a5ea23a951a721880522c7c1d45a0f1b0f9e068303381f5b415a122d",
+      "placement": {
+        "tes_position": [
+          -355.6534423828125,
+          -90.886962890625,
+          326.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          3.1415927410125732
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 4266,
+          "index_count": 42,
+          "vertex_start": 2122,
+          "vertex_count": 20
+        },
+        {
+          "section": 1,
+          "index_start": 4308,
+          "index_count": 42,
+          "vertex_start": 2142,
+          "vertex_count": 20
+        },
+        {
+          "section": 1,
+          "index_start": 4350,
+          "index_count": 42,
+          "vertex_start": 2162,
+          "vertex_count": 20
+        },
+        {
+          "section": 1,
+          "index_start": 4392,
+          "index_count": 42,
+          "vertex_start": 2182,
+          "vertex_count": 20
+        },
+        {
+          "section": 1,
+          "index_start": 4434,
+          "index_count": 6,
+          "vertex_start": 2202,
+          "vertex_count": 4
+        },
+        {
+          "section": 1,
+          "index_start": 4440,
+          "index_count": 192,
+          "vertex_start": 2206,
+          "vertex_count": 128
+        },
+        {
+          "section": 1,
+          "index_start": 4632,
+          "index_count": 96,
+          "vertex_start": 2334,
+          "vertex_count": 64
+        },
+        {
+          "section": 1,
+          "index_start": 4728,
+          "index_count": 36,
+          "vertex_start": 2398,
+          "vertex_count": 24
+        }
+      ],
+      "details": {
+        "meshes": 8,
+        "vertices": 300,
+        "triangles": 166,
+        "nodes": 10,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352E7",
+      "base": "Oblivion.esm:024D97",
+      "signature": "STAT",
+      "editor_id": "MiddlePewterPlateCandles01",
+      "record_offset": 16588618,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/lights/middlepewterplatecandles01.nif",
+      "nif_sha256": "2db4a7a5399bb624e7da14c2ae9dc9e13c0eecd14d4ac2a16f9b38529fb87b4f",
+      "glb_sha256": "e45819279fff6f196f633ea9417d12bb1d484b241f0fa40c1ae0732ed3449666",
+      "placement": {
+        "tes_position": [
+          273.55596923828125,
+          65.46107482910156,
+          510.9217529296875
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.7853981852531433
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 0,
+          "index_count": 564,
+          "vertex_start": 2422,
+          "vertex_count": 183
+        },
+        {
+          "section": 2,
+          "index_start": 564,
+          "index_count": 2112,
+          "vertex_start": 2605,
+          "vertex_count": 544
+        },
+        {
+          "section": 2,
+          "index_start": 2676,
+          "index_count": 660,
+          "vertex_start": 3149,
+          "vertex_count": 159
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 886,
+        "triangles": 1112,
+        "nodes": 9,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352E8",
+      "base": "Oblivion.esm:024B73",
+      "signature": "STAT",
+      "editor_id": "Chandelier04Fake",
+      "record_offset": 16588558,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/lights/chandelier04fake.nif",
+      "nif_sha256": "2a15850724c19bef7014306ea46be48861f0b40fb0013cf15297498e9cd9c0e8",
+      "glb_sha256": "032c4d64cb12873f62405adaf3ed0bd873597a138b3776b4449da8b78f560bcf",
+      "placement": {
+        "tes_position": [
+          145.60572814941406,
+          77.5764389038086,
+          689.702880859375
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          3.0100350159045774e-06
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 3336,
+          "index_count": 2634,
+          "vertex_start": 3308,
+          "vertex_count": 1077
+        },
+        {
+          "section": 2,
+          "index_start": 5970,
+          "index_count": 48,
+          "vertex_start": 4385,
+          "vertex_count": 24
+        },
+        {
+          "section": 2,
+          "index_start": 6018,
+          "index_count": 528,
+          "vertex_start": 4409,
+          "vertex_count": 138
+        },
+        {
+          "section": 2,
+          "index_start": 6546,
+          "index_count": 336,
+          "vertex_start": 4547,
+          "vertex_count": 132
+        },
+        {
+          "section": 2,
+          "index_start": 6882,
+          "index_count": 132,
+          "vertex_start": 4679,
+          "vertex_count": 54
+        },
+        {
+          "section": 2,
+          "index_start": 7014,
+          "index_count": 4224,
+          "vertex_start": 4733,
+          "vertex_count": 1082
+        },
+        {
+          "section": 2,
+          "index_start": 11238,
+          "index_count": 1320,
+          "vertex_start": 5815,
+          "vertex_count": 333
+        },
+        {
+          "section": 2,
+          "index_start": 12558,
+          "index_count": 4032,
+          "vertex_start": 6148,
+          "vertex_count": 1848
+        }
+      ],
+      "details": {
+        "meshes": 8,
+        "vertices": 4688,
+        "triangles": 4418,
+        "nodes": 10,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352E9",
+      "base": "Oblivion.esm:024B73",
+      "signature": "STAT",
+      "editor_id": "Chandelier04Fake",
+      "record_offset": 16588498,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/lights/chandelier04fake.nif",
+      "nif_sha256": "2a15850724c19bef7014306ea46be48861f0b40fb0013cf15297498e9cd9c0e8",
+      "glb_sha256": "032c4d64cb12873f62405adaf3ed0bd873597a138b3776b4449da8b78f560bcf",
+      "placement": {
+        "tes_position": [
+          -138.8831787109375,
+          79.05513000488281,
+          689.702880859375
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -3.1415910720825195
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 16590,
+          "index_count": 2634,
+          "vertex_start": 7996,
+          "vertex_count": 1077
+        },
+        {
+          "section": 2,
+          "index_start": 19224,
+          "index_count": 48,
+          "vertex_start": 9073,
+          "vertex_count": 24
+        },
+        {
+          "section": 2,
+          "index_start": 19272,
+          "index_count": 528,
+          "vertex_start": 9097,
+          "vertex_count": 138
+        },
+        {
+          "section": 2,
+          "index_start": 19800,
+          "index_count": 336,
+          "vertex_start": 9235,
+          "vertex_count": 132
+        },
+        {
+          "section": 2,
+          "index_start": 20136,
+          "index_count": 132,
+          "vertex_start": 9367,
+          "vertex_count": 54
+        },
+        {
+          "section": 2,
+          "index_start": 20268,
+          "index_count": 4224,
+          "vertex_start": 9421,
+          "vertex_count": 1082
+        },
+        {
+          "section": 2,
+          "index_start": 24492,
+          "index_count": 1320,
+          "vertex_start": 10503,
+          "vertex_count": 333
+        },
+        {
+          "section": 2,
+          "index_start": 25812,
+          "index_count": 4032,
+          "vertex_start": 10836,
+          "vertex_count": 1848
+        }
+      ],
+      "details": {
+        "meshes": 8,
+        "vertices": 4688,
+        "triangles": 4418,
+        "nodes": 10,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352EA",
+      "base": "Oblivion.esm:001E0E",
+      "signature": "STAT",
+      "editor_id": "LowerTapestry04",
+      "record_offset": 16588428,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/lowerclass/lowertapestry04.nif",
+      "nif_sha256": "67e15d00b5e0c21809acdacabbd27598272b657df0b4b213ca320d2df0225972",
+      "glb_sha256": "1d532eaa181341188195576184455110bf8c0765be5586a458220fbdd54471a5",
+      "placement": {
+        "tes_position": [
+          254.71266174316406,
+          -244.3433837890625,
+          567.32373046875
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          1.5707963705062866
+        ],
+        "scale": 0.7599999904632568
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 29844,
+          "index_count": 888,
+          "vertex_start": 12684,
+          "vertex_count": 242
+        },
+        {
+          "section": 2,
+          "index_start": 30732,
+          "index_count": 144,
+          "vertex_start": 12926,
+          "vertex_count": 40
+        }
+      ],
+      "details": {
+        "meshes": 2,
+        "vertices": 282,
+        "triangles": 344,
+        "nodes": 4,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352EB",
+      "base": "Oblivion.esm:00208A",
+      "signature": "STAT",
+      "editor_id": "LowerTapestry11",
+      "record_offset": 16588358,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/lowerclass/lowertapestry11.nif",
+      "nif_sha256": "615c6ad0077407564cfae6720eb3b92399230a13b596b273126504c494bad605",
+      "glb_sha256": "41f8230aa888ec2e6f5637ffe41467f3e2307fbb83c74528acec5c03af8d07ea",
+      "placement": {
+        "tes_position": [
+          -3.8419342041015625,
+          418.4792785644531,
+          696.4576416015625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": 0.7400000095367432
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 30876,
+          "index_count": 912,
+          "vertex_start": 12966,
+          "vertex_count": 245
+        },
+        {
+          "section": 2,
+          "index_start": 31788,
+          "index_count": 120,
+          "vertex_start": 13211,
+          "vertex_count": 30
+        }
+      ],
+      "details": {
+        "meshes": 2,
+        "vertices": 275,
+        "triangles": 344,
+        "nodes": 4,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352EC",
+      "base": "Oblivion.esm:019125",
+      "signature": "STAT",
+      "editor_id": "LowerClassRug01",
+      "record_offset": 16588288,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/lowerclass/lowerclassrug01.nif",
+      "nif_sha256": "aa9f635f66b0dfad1a0fff0a451b3ad632cfa4439d7e8a01ce87e1303decdee2",
+      "glb_sha256": "87bdf0e52ec599b6d3bba00f3b3c42966a79a4bf317fd063f232212a98fafad4",
+      "placement": {
+        "tes_position": [
+          222.90525817871094,
+          -43.85732650756836,
+          429.96142578125
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          1.5707963705062866
+        ],
+        "scale": 1.25
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 31908,
+          "index_count": 276,
+          "vertex_start": 13241,
+          "vertex_count": 104
+        }
+      ],
+      "details": {
+        "meshes": 1,
+        "vertices": 104,
+        "triangles": 92,
+        "nodes": 3,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 0
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352ED",
+      "base": "Oblivion.esm:019206",
+      "signature": "STAT",
+      "editor_id": "LowerBarrelKeg01",
+      "record_offset": 16588218,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/middleclass/middlebarrelkeg02.nif",
+      "nif_sha256": "6b261f1c65ce6ef6ef49ae3089e866695ef460cd78708ae13246276e72edad05",
+      "glb_sha256": "89fb40d756b4ec97c40bcf15cabee03d73c3ab3f51558f8f7ed096c58700506c",
+      "placement": {
+        "tes_position": [
+          380.835693359375,
+          216.69114685058594,
+          490.246337890625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.30000096559524536
+        ],
+        "scale": 0.8899999856948853
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 32184,
+          "index_count": 84,
+          "vertex_start": 13345,
+          "vertex_count": 36
+        },
+        {
+          "section": 2,
+          "index_start": 32268,
+          "index_count": 2841,
+          "vertex_start": 13381,
+          "vertex_count": 837
+        },
+        {
+          "section": 2,
+          "index_start": 35109,
+          "index_count": 504,
+          "vertex_start": 14218,
+          "vertex_count": 152
+        },
+        {
+          "section": 2,
+          "index_start": 35613,
+          "index_count": 216,
+          "vertex_start": 14370,
+          "vertex_count": 136
+        },
+        {
+          "section": 2,
+          "index_start": 35829,
+          "index_count": 144,
+          "vertex_start": 14506,
+          "vertex_count": 96
+        },
+        {
+          "section": 2,
+          "index_start": 35973,
+          "index_count": 459,
+          "vertex_start": 14602,
+          "vertex_count": 166
+        },
+        {
+          "section": 2,
+          "index_start": 36432,
+          "index_count": 30,
+          "vertex_start": 14768,
+          "vertex_count": 12
+        }
+      ],
+      "details": {
+        "meshes": 7,
+        "vertices": 1435,
+        "triangles": 1426,
+        "nodes": 9,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352EF",
+      "base": "Oblivion.esm:01C758",
+      "signature": "STAT",
+      "editor_id": "MiddleClassRugCircle02",
+      "record_offset": 16588098,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/middleclass/middleclassrugcircle02.nif",
+      "nif_sha256": "72903e6bcd834c738c5fe8c0fffee9aeeba105ecf52701e050cf2e6886cb8213",
+      "glb_sha256": "42ed1ecad5dd6b85b3d40451e909c5986d6e0ecf447131a2901132105d26d9b8",
+      "placement": {
+        "tes_position": [
+          -16.164440155029297,
+          -161.9830780029297,
+          431.7542419433594
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 36462,
+          "index_count": 144,
+          "vertex_start": 14780,
+          "vertex_count": 50
+        },
+        {
+          "section": 2,
+          "index_start": 36606,
+          "index_count": 210,
+          "vertex_start": 14830,
+          "vertex_count": 48
+        }
+      ],
+      "details": {
+        "meshes": 2,
+        "vertices": 98,
+        "triangles": 118,
+        "nodes": 4,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 0
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352F0",
+      "base": "Oblivion.esm:02444A",
+      "signature": "CONT",
+      "editor_id": "CupboardFoodLower",
+      "record_offset": 10560803,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/clutter/lowerclass/lowerclasscupboard01.nif",
+      "nif_sha256": "c45887841ff81ef8f023767941933420f7c71510189e1ce56f8ac7d0b5820a46",
+      "glb_sha256": "2d2e91abf7155b0c604ccf087ba21a3dc10df1e8f0b9ce5de801d06ea41fd9f7",
+      "placement": {
+        "tes_position": [
+          377.8179626464844,
+          -144.853515625,
+          480.63116455078125
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          3.000000238418579
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 36816,
+          "index_count": 345,
+          "vertex_start": 14878,
+          "vertex_count": 165
+        },
+        {
+          "section": 2,
+          "index_start": 37161,
+          "index_count": 1440,
+          "vertex_start": 15043,
+          "vertex_count": 625
+        },
+        {
+          "section": 2,
+          "index_start": 38601,
+          "index_count": 1296,
+          "vertex_start": 15668,
+          "vertex_count": 1210
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 2000,
+        "triangles": 1027,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 11
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352F1",
+      "base": "Oblivion.esm:02494D",
+      "signature": "CONT",
+      "editor_id": "CoveredBowlClutterLower01",
+      "record_offset": 10561019,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/clutter/lowerclass/lowercoveredpot01.nif",
+      "nif_sha256": "23918d79e756bd7e17fcfe783e939184bf6d88bdcb14aa05346578144dcf71a5",
+      "glb_sha256": "527693764ff35ec71704f6f20a501b7241bfb0d135ff67713ab613f0f653e29c",
+      "placement": {
+        "tes_position": [
+          92.68921661376953,
+          -227.13037109375,
+          497.55029296875
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 39897,
+          "index_count": 2400,
+          "vertex_start": 16878,
+          "vertex_count": 607
+        }
+      ],
+      "details": {
+        "meshes": 1,
+        "vertices": 607,
+        "triangles": 800,
+        "nodes": 3,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0352FA",
+      "base": "Oblivion.esm:01C621",
+      "signature": "CONT",
+      "editor_id": "LecternClutter01",
+      "record_offset": 10554929,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/middleclass/middlelectern02.nif",
+      "nif_sha256": "bac0074af93cdde1f386c809e4ccc4f343e9124c0f7e60901066573726c9b2d9",
+      "glb_sha256": "c764cbfe905e97e6d726842a4869289b39225928c6cf9be949932f588cb8e673",
+      "placement": {
+        "tes_position": [
+          296.46539306640625,
+          -120.4287109375,
+          500.92919921875
+        ],
+        "tes_rotation": [
+          0.029929833486676216,
+          -2.610738514263744e-09,
+          -1.9999980926513672
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 42297,
+          "index_count": 444,
+          "vertex_start": 17485,
+          "vertex_count": 136
+        },
+        {
+          "section": 2,
+          "index_start": 42741,
+          "index_count": 414,
+          "vertex_start": 17621,
+          "vertex_count": 180
+        },
+        {
+          "section": 2,
+          "index_start": 43155,
+          "index_count": 1056,
+          "vertex_start": 17801,
+          "vertex_count": 365
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 681,
+        "triangles": 638,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:035301",
+      "base": "Oblivion.esm:033B8C",
+      "signature": "STAT",
+      "editor_id": "BloatedFloatInterior01",
+      "record_offset": 16587078,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/ships/bloatedfloatinterior01.nif",
+      "nif_sha256": "85465d3a2c9e932bfaa05c5dbca3219c7385361b3c8394b0904dad3337680080",
+      "glb_sha256": "0cfc3980ef8ca6f1fd8c0dc5ae1d8835684d7e71d7a7e07479e4e2213c2da8d6",
+      "placement": {
+        "tes_position": [
+          -35.6534538269043,
+          53.113033294677734,
+          422.59332275390625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 1,
+          "index_start": 4764,
+          "index_count": 54,
+          "vertex_start": 18166,
+          "vertex_count": 46
+        },
+        {
+          "section": 1,
+          "index_start": 4818,
+          "index_count": 294,
+          "vertex_start": 18212,
+          "vertex_count": 254
+        },
+        {
+          "section": 1,
+          "index_start": 5112,
+          "index_count": 2046,
+          "vertex_start": 18466,
+          "vertex_count": 1074
+        },
+        {
+          "section": 1,
+          "index_start": 7158,
+          "index_count": 1470,
+          "vertex_start": 19540,
+          "vertex_count": 1158
+        },
+        {
+          "section": 1,
+          "index_start": 8628,
+          "index_count": 270,
+          "vertex_start": 20698,
+          "vertex_count": 174
+        },
+        {
+          "section": 1,
+          "index_start": 8898,
+          "index_count": 408,
+          "vertex_start": 20872,
+          "vertex_count": 200
+        },
+        {
+          "section": 1,
+          "index_start": 9306,
+          "index_count": 168,
+          "vertex_start": 21072,
+          "vertex_count": 80
+        },
+        {
+          "section": 1,
+          "index_start": 9474,
+          "index_count": 225,
+          "vertex_start": 21152,
+          "vertex_count": 105
+        },
+        {
+          "section": 1,
+          "index_start": 9699,
+          "index_count": 24,
+          "vertex_start": 21257,
+          "vertex_count": 24
+        },
+        {
+          "section": 1,
+          "index_start": 9723,
+          "index_count": 1248,
+          "vertex_start": 21281,
+          "vertex_count": 440
+        },
+        {
+          "section": 1,
+          "index_start": 10971,
+          "index_count": 84,
+          "vertex_start": 21721,
+          "vertex_count": 68
+        },
+        {
+          "section": 1,
+          "index_start": 11055,
+          "index_count": 24,
+          "vertex_start": 21789,
+          "vertex_count": 16
+        },
+        {
+          "section": 1,
+          "index_start": 11079,
+          "index_count": 6,
+          "vertex_start": 21805,
+          "vertex_count": 4
+        },
+        {
+          "section": 1,
+          "index_start": 11085,
+          "index_count": 96,
+          "vertex_start": 21809,
+          "vertex_count": 46
+        },
+        {
+          "section": 1,
+          "index_start": 11181,
+          "index_count": 660,
+          "vertex_start": 21855,
+          "vertex_count": 335
+        },
+        {
+          "section": 1,
+          "index_start": 11841,
+          "index_count": 216,
+          "vertex_start": 22190,
+          "vertex_count": 78
+        },
+        {
+          "section": 1,
+          "index_start": 12057,
+          "index_count": 324,
+          "vertex_start": 22268,
+          "vertex_count": 75
+        },
+        {
+          "section": 1,
+          "index_start": 12381,
+          "index_count": 126,
+          "vertex_start": 22343,
+          "vertex_count": 96
+        },
+        {
+          "section": 1,
+          "index_start": 12507,
+          "index_count": 2220,
+          "vertex_start": 22439,
+          "vertex_count": 1334
+        },
+        {
+          "section": 1,
+          "index_start": 14727,
+          "index_count": 24,
+          "vertex_start": 23773,
+          "vertex_count": 24
+        },
+        {
+          "section": 1,
+          "index_start": 14751,
+          "index_count": 120,
+          "vertex_start": 23797,
+          "vertex_count": 44
+        },
+        {
+          "section": 1,
+          "index_start": 14871,
+          "index_count": 240,
+          "vertex_start": 23841,
+          "vertex_count": 160
+        },
+        {
+          "section": 1,
+          "index_start": 15111,
+          "index_count": 120,
+          "vertex_start": 24001,
+          "vertex_count": 44
+        },
+        {
+          "section": 1,
+          "index_start": 15231,
+          "index_count": 117,
+          "vertex_start": 24045,
+          "vertex_count": 65
+        },
+        {
+          "section": 1,
+          "index_start": 15348,
+          "index_count": 78,
+          "vertex_start": 24110,
+          "vertex_count": 30
+        },
+        {
+          "section": 1,
+          "index_start": 15426,
+          "index_count": 627,
+          "vertex_start": 24140,
+          "vertex_count": 212
+        },
+        {
+          "section": 1,
+          "index_start": 16053,
+          "index_count": 936,
+          "vertex_start": 24352,
+          "vertex_count": 643
+        },
+        {
+          "section": 1,
+          "index_start": 16989,
+          "index_count": 432,
+          "vertex_start": 24995,
+          "vertex_count": 336
+        },
+        {
+          "section": 1,
+          "index_start": 17421,
+          "index_count": 936,
+          "vertex_start": 25331,
+          "vertex_count": 312
+        },
+        {
+          "section": 1,
+          "index_start": 18357,
+          "index_count": 864,
+          "vertex_start": 25643,
+          "vertex_count": 768
+        },
+        {
+          "section": 1,
+          "index_start": 19221,
+          "index_count": 432,
+          "vertex_start": 26411,
+          "vertex_count": 288
+        },
+        {
+          "section": 1,
+          "index_start": 19653,
+          "index_count": 12,
+          "vertex_start": 26699,
+          "vertex_count": 8
+        },
+        {
+          "section": 1,
+          "index_start": 19665,
+          "index_count": 576,
+          "vertex_start": 26707,
+          "vertex_count": 256
+        },
+        {
+          "section": 1,
+          "index_start": 20241,
+          "index_count": 2256,
+          "vertex_start": 26963,
+          "vertex_count": 1366
+        }
+      ],
+      "details": {
+        "meshes": 34,
+        "vertices": 10163,
+        "triangles": 5911,
+        "nodes": 36,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:035302",
+      "base": "Oblivion.esm:000803",
+      "signature": "STAT",
+      "editor_id": "LowerBar02",
+      "record_offset": 16587018,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/furniture/lowerclass/lowerbar02.nif",
+      "nif_sha256": "9ab8d4608d3b2fd11e7466e3ab957b09d6f0ba98d35f00a56893b5c69a9999bd",
+      "glb_sha256": "3c684773541dd14870414528dc215f7617f6d6d5e8c572c6ed5750b0cc0d4c80",
+      "placement": {
+        "tes_position": [
+          288.80889892578125,
+          -42.21724319458008,
+          463.4438781738281
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -1.5707956552505493
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 44211,
+          "index_count": 591,
+          "vertex_start": 28329,
+          "vertex_count": 314
+        },
+        {
+          "section": 2,
+          "index_start": 44802,
+          "index_count": 993,
+          "vertex_start": 28643,
+          "vertex_count": 289
+        },
+        {
+          "section": 2,
+          "index_start": 45795,
+          "index_count": 174,
+          "vertex_start": 28932,
+          "vertex_count": 120
+        },
+        {
+          "section": 2,
+          "index_start": 45969,
+          "index_count": 30,
+          "vertex_start": 29052,
+          "vertex_count": 22
+        },
+        {
+          "section": 2,
+          "index_start": 45999,
+          "index_count": 108,
+          "vertex_start": 29074,
+          "vertex_count": 42
+        },
+        {
+          "section": 2,
+          "index_start": 46107,
+          "index_count": 18,
+          "vertex_start": 29116,
+          "vertex_count": 12
+        },
+        {
+          "section": 2,
+          "index_start": 46125,
+          "index_count": 144,
+          "vertex_start": 29128,
+          "vertex_count": 144
+        }
+      ],
+      "details": {
+        "meshes": 7,
+        "vertices": 943,
+        "triangles": 686,
+        "nodes": 9,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:035303",
+      "base": "Oblivion.esm:0191A3",
+      "signature": "STAT",
+      "editor_id": "LowerClasstable02",
+      "record_offset": 16586958,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/lowerclass/lowerclasstable02.nif",
+      "nif_sha256": "e390c684a39457fa135326bda93c250f6ecdaf8db97237ab2461d1c4de9fac25",
+      "glb_sha256": "c4ec8b98549c9f65ec735f5964969d797fc4e43f494a592e76824c353204f0db",
+      "placement": {
+        "tes_position": [
+          -113.17469787597656,
+          -186.14620971679688,
+          462.4465026855469
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -2.299985885620117
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 46269,
+          "index_count": 1752,
+          "vertex_start": 29272,
+          "vertex_count": 1040
+        },
+        {
+          "section": 2,
+          "index_start": 48021,
+          "index_count": 366,
+          "vertex_start": 30312,
+          "vertex_count": 238
+        },
+        {
+          "section": 2,
+          "index_start": 48387,
+          "index_count": 864,
+          "vertex_start": 30550,
+          "vertex_count": 768
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 2046,
+        "triangles": 994,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:035306",
+      "base": "Oblivion.esm:01FD77",
+      "signature": "FURN",
+      "editor_id": "LCBench01Fall",
+      "record_offset": 10555757,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclassbench01.nif",
+      "nif_sha256": "a7ed2e7bd6d226191637f4385fc6ea549de229c4ac44f6a284e9e8543e3abddd",
+      "glb_sha256": "5aef6fff38ec4137b2df2de5c643fe57fc949e43c7ed2411afeeaf1c3ec1d69a",
+      "placement": {
+        "tes_position": [
+          404.1568298339844,
+          -44.49560546875,
+          597.9708251953125
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -1.4999974966049194
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 49251,
+          "index_count": 864,
+          "vertex_start": 31318,
+          "vertex_count": 421
+        },
+        {
+          "section": 2,
+          "index_start": 50115,
+          "index_count": 216,
+          "vertex_start": 31739,
+          "vertex_count": 176
+        },
+        {
+          "section": 2,
+          "index_start": 50331,
+          "index_count": 768,
+          "vertex_start": 31915,
+          "vertex_count": 295
+        },
+        {
+          "section": 2,
+          "index_start": 51099,
+          "index_count": 99,
+          "vertex_start": 32210,
+          "vertex_count": 49
+        }
+      ],
+      "details": {
+        "meshes": 4,
+        "vertices": 941,
+        "triangles": 649,
+        "nodes": 6,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 17
+      }
+    },
+    {
+      "ref": "Oblivion.esm:035307",
+      "base": "Oblivion.esm:02F18A",
+      "signature": "FURN",
+      "editor_id": "LCChair01F",
+      "record_offset": 10555973,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclasschair01.nif",
+      "nif_sha256": "d39f82189eb5447ea11d8dc93deb6619b3c142cf65d6ff267eacd21e03716749",
+      "glb_sha256": "7bb0d790e8ca4fdb00124deae6c0875aac8fd3d92508d8759d4af158e88acf4a",
+      "placement": {
+        "tes_position": [
+          -190.163330078125,
+          276.00146484375,
+          462.8748474121094
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          2.685399055480957
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 51198,
+          "index_count": 216,
+          "vertex_start": 32259,
+          "vertex_count": 158
+        },
+        {
+          "section": 2,
+          "index_start": 51414,
+          "index_count": 768,
+          "vertex_start": 32417,
+          "vertex_count": 247
+        },
+        {
+          "section": 2,
+          "index_start": 52182,
+          "index_count": 1689,
+          "vertex_start": 32664,
+          "vertex_count": 1114
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 1519,
+        "triangles": 891,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 18
+      }
+    },
+    {
+      "ref": "Oblivion.esm:035308",
+      "base": "Oblivion.esm:0191A3",
+      "signature": "STAT",
+      "editor_id": "LowerClasstable02",
+      "record_offset": 16586778,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/lowerclass/lowerclasstable02.nif",
+      "nif_sha256": "e390c684a39457fa135326bda93c250f6ecdaf8db97237ab2461d1c4de9fac25",
+      "glb_sha256": "c4ec8b98549c9f65ec735f5964969d797fc4e43f494a592e76824c353204f0db",
+      "placement": {
+        "tes_position": [
+          102.26760864257812,
+          -201.99411010742188,
+          458.72021484375
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.4000000059604645
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 53871,
+          "index_count": 1752,
+          "vertex_start": 33778,
+          "vertex_count": 1040
+        },
+        {
+          "section": 2,
+          "index_start": 55623,
+          "index_count": 366,
+          "vertex_start": 34818,
+          "vertex_count": 238
+        },
+        {
+          "section": 2,
+          "index_start": 55989,
+          "index_count": 864,
+          "vertex_start": 35056,
+          "vertex_count": 768
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 2046,
+        "triangles": 994,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:03530F",
+      "base": "Oblivion.esm:019124",
+      "signature": "STAT",
+      "editor_id": "LowerClassShelves01",
+      "record_offset": 16586718,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/lowerclass/lowerclassshelves01.nif",
+      "nif_sha256": "971cf564cace1fcd4a8058802dd12cb5dd299d788e625fd62c4f91010474a4f8",
+      "glb_sha256": "db48f4d80ddc602f1fb1967c1af1de07ca703522ec5432a594cf1f2e843bb0b2",
+      "placement": {
+        "tes_position": [
+          -355.1065368652344,
+          222.80084228515625,
+          491.9672546386719
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          1.600000023841858
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 56853,
+          "index_count": 516,
+          "vertex_start": 35824,
+          "vertex_count": 448
+        },
+        {
+          "section": 2,
+          "index_start": 57369,
+          "index_count": 132,
+          "vertex_start": 36272,
+          "vertex_count": 60
+        },
+        {
+          "section": 2,
+          "index_start": 57501,
+          "index_count": 1401,
+          "vertex_start": 36332,
+          "vertex_count": 1185
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 1693,
+        "triangles": 683,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    },
+    {
+      "ref": "Oblivion.esm:035310",
+      "base": "Oblivion.esm:019126",
+      "signature": "STAT",
+      "editor_id": "LowerClassRug02",
+      "record_offset": 16586658,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/lowerclass/lowerclassrug02.nif",
+      "nif_sha256": "6a26374385d06e63126672e2cb10437e8284312132ec29374dfe244fb71dd020",
+      "glb_sha256": "2fbbc95e9ac19e4ee9e387581392d5399ba0477f24fbc529e70c53da82fd6cbe",
+      "placement": {
+        "tes_position": [
+          -8.59881591796875,
+          345.2559814453125,
+          431.56170654296875
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 58902,
+          "index_count": 276,
+          "vertex_start": 37517,
+          "vertex_count": 88
+        }
+      ],
+      "details": {
+        "meshes": 1,
+        "vertices": 88,
+        "triangles": 92,
+        "nodes": 3,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 0
+      }
+    },
+    {
+      "ref": "Oblivion.esm:035317",
+      "base": "Oblivion.esm:022B7E",
+      "signature": "DOOR",
+      "editor_id": "BoatDoor01",
+      "record_offset": 10551908,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/architecture/ships/boatdoor01.nif",
+      "nif_sha256": "62a5b5a44c6c2f6afbaea0c9ce5c65748fe0b3e8ee745951c24ccb1846fe216e",
+      "glb_sha256": "22a1d90d4c1dfcce9292087d8273bf73a01a371a1d05e27a34ad08169c239874",
+      "placement": {
+        "tes_position": [
+          -2.70068359375,
+          449.420654296875,
+          509.34161376953125
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -3.141592264175415
+        ],
+        "scale": 1.0199999809265137
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 59178,
+          "index_count": 9,
+          "vertex_start": 37605,
+          "vertex_count": 9
+        },
+        {
+          "section": 2,
+          "index_start": 59187,
+          "index_count": 258,
+          "vertex_start": 37614,
+          "vertex_count": 146
+        },
+        {
+          "section": 2,
+          "index_start": 59445,
+          "index_count": 519,
+          "vertex_start": 37760,
+          "vertex_count": 192
+        },
+        {
+          "section": 2,
+          "index_start": 59964,
+          "index_count": 597,
+          "vertex_start": 37952,
+          "vertex_count": 377
+        },
+        {
+          "section": 2,
+          "index_start": 60561,
+          "index_count": 126,
+          "vertex_start": 38329,
+          "vertex_count": 108
+        },
+        {
+          "section": 2,
+          "index_start": 60687,
+          "index_count": 75,
+          "vertex_start": 38437,
+          "vertex_count": 59
+        },
+        {
+          "section": 2,
+          "index_start": 60762,
+          "index_count": 6,
+          "vertex_start": 38496,
+          "vertex_count": 4
+        },
+        {
+          "section": 2,
+          "index_start": 60768,
+          "index_count": 60,
+          "vertex_start": 38500,
+          "vertex_count": 54
+        }
+      ],
+      "details": {
+        "meshes": 8,
+        "vertices": 949,
+        "triangles": 550,
+        "nodes": 10,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:03531A",
+      "base": "Oblivion.esm:022B7E",
+      "signature": "DOOR",
+      "editor_id": "BoatDoor01",
+      "record_offset": 10552198,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/architecture/ships/boatdoor01.nif",
+      "nif_sha256": "62a5b5a44c6c2f6afbaea0c9ce5c65748fe0b3e8ee745951c24ccb1846fe216e",
+      "glb_sha256": "22a1d90d4c1dfcce9292087d8273bf73a01a371a1d05e27a34ad08169c239874",
+      "placement": {
+        "tes_position": [
+          -501.2289733886719,
+          37.840309143066406,
+          370.52349853515625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          3.1415927410125732
+        ],
+        "scale": 0.8799999952316284
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 60828,
+          "index_count": 9,
+          "vertex_start": 38554,
+          "vertex_count": 9
+        },
+        {
+          "section": 2,
+          "index_start": 60837,
+          "index_count": 258,
+          "vertex_start": 38563,
+          "vertex_count": 146
+        },
+        {
+          "section": 2,
+          "index_start": 61095,
+          "index_count": 519,
+          "vertex_start": 38709,
+          "vertex_count": 192
+        },
+        {
+          "section": 2,
+          "index_start": 61614,
+          "index_count": 597,
+          "vertex_start": 38901,
+          "vertex_count": 377
+        },
+        {
+          "section": 2,
+          "index_start": 62211,
+          "index_count": 126,
+          "vertex_start": 39278,
+          "vertex_count": 108
+        },
+        {
+          "section": 2,
+          "index_start": 62337,
+          "index_count": 75,
+          "vertex_start": 39386,
+          "vertex_count": 59
+        },
+        {
+          "section": 2,
+          "index_start": 62412,
+          "index_count": 6,
+          "vertex_start": 39445,
+          "vertex_count": 4
+        },
+        {
+          "section": 2,
+          "index_start": 62418,
+          "index_count": 60,
+          "vertex_start": 39449,
+          "vertex_count": 54
+        }
+      ],
+      "details": {
+        "meshes": 8,
+        "vertices": 949,
+        "triangles": 550,
+        "nodes": 10,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:03531B",
+      "base": "Oblivion.esm:03499D",
+      "signature": "LIGH",
+      "editor_id": "ShipLamp220",
+      "record_offset": 10556309,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/architecture/ships/interiorset/shiplamp01.nif",
+      "nif_sha256": "1b87538456cc07de5f6aebce5a3fa4f019cd4752e11f54dec12631a3b3ad48d5",
+      "glb_sha256": "a9f11b01d4286152b3cbc33308d73d25f0df54f59b4525e21b36357e01806ef3",
+      "placement": {
+        "tes_position": [
+          -496.9091491699219,
+          -109.22959899902344,
+          445.90167236328125
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 62478,
+          "index_count": 132,
+          "vertex_start": 39503,
+          "vertex_count": 122
+        },
+        {
+          "section": 2,
+          "index_start": 62610,
+          "index_count": 36,
+          "vertex_start": 39625,
+          "vertex_count": 36
+        },
+        {
+          "section": 2,
+          "index_start": 62646,
+          "index_count": 1812,
+          "vertex_start": 39661,
+          "vertex_count": 916
+        },
+        {
+          "section": 2,
+          "index_start": 64458,
+          "index_count": 6,
+          "vertex_start": 40577,
+          "vertex_count": 4
+        },
+        {
+          "section": 2,
+          "index_start": 64464,
+          "index_count": 6,
+          "vertex_start": 40581,
+          "vertex_count": 4
+        },
+        {
+          "section": 2,
+          "index_start": 64470,
+          "index_count": 6,
+          "vertex_start": 40585,
+          "vertex_count": 4
+        },
+        {
+          "section": 2,
+          "index_start": 64476,
+          "index_count": 540,
+          "vertex_start": 40589,
+          "vertex_count": 230
+        }
+      ],
+      "details": {
+        "meshes": 7,
+        "vertices": 1316,
+        "triangles": 846,
+        "nodes": 12,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 0
+      }
+    },
+    {
+      "ref": "Oblivion.esm:03655C",
+      "base": "Oblivion.esm:02F18F",
+      "signature": "FURN",
+      "editor_id": "LCChair01R",
+      "record_offset": 10556525,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclasschair01.nif",
+      "nif_sha256": "d39f82189eb5447ea11d8dc93deb6619b3c142cf65d6ff267eacd21e03716749",
+      "glb_sha256": "7bb0d790e8ca4fdb00124deae6c0875aac8fd3d92508d8759d4af158e88acf4a",
+      "placement": {
+        "tes_position": [
+          -56.118408203125,
+          -253.39599609375,
+          464.0336608886719
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -0.6999955773353577
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 65016,
+          "index_count": 216,
+          "vertex_start": 40819,
+          "vertex_count": 158
+        },
+        {
+          "section": 2,
+          "index_start": 65232,
+          "index_count": 768,
+          "vertex_start": 40977,
+          "vertex_count": 247
+        },
+        {
+          "section": 2,
+          "index_start": 66000,
+          "index_count": 1689,
+          "vertex_start": 41224,
+          "vertex_count": 1114
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 1519,
+        "triangles": 891,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 18
+      }
+    },
+    {
+      "ref": "Oblivion.esm:03655D",
+      "base": "Oblivion.esm:02F18E",
+      "signature": "FURN",
+      "editor_id": "LCChair01L",
+      "record_offset": 10556741,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclasschair01.nif",
+      "nif_sha256": "d39f82189eb5447ea11d8dc93deb6619b3c142cf65d6ff267eacd21e03716749",
+      "glb_sha256": "7bb0d790e8ca4fdb00124deae6c0875aac8fd3d92508d8759d4af158e88acf4a",
+      "placement": {
+        "tes_position": [
+          -155.21240234375,
+          -111.738525390625,
+          462.6819152832031
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          2.6000022888183594
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 67689,
+          "index_count": 216,
+          "vertex_start": 42338,
+          "vertex_count": 158
+        },
+        {
+          "section": 2,
+          "index_start": 67905,
+          "index_count": 768,
+          "vertex_start": 42496,
+          "vertex_count": 247
+        },
+        {
+          "section": 2,
+          "index_start": 68673,
+          "index_count": 1689,
+          "vertex_start": 42743,
+          "vertex_count": 1114
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 1519,
+        "triangles": 891,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 18
+      }
+    },
+    {
+      "ref": "Oblivion.esm:03655E",
+      "base": "Oblivion.esm:02F18E",
+      "signature": "FURN",
+      "editor_id": "LCChair01L",
+      "record_offset": 10556957,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclasschair01.nif",
+      "nif_sha256": "d39f82189eb5447ea11d8dc93deb6619b3c142cf65d6ff267eacd21e03716749",
+      "glb_sha256": "7bb0d790e8ca4fdb00124deae6c0875aac8fd3d92508d8759d4af158e88acf4a",
+      "placement": {
+        "tes_position": [
+          -78.8623046875,
+          26.4326171875,
+          462.9031677246094
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          1.0000027418136597
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 70362,
+          "index_count": 216,
+          "vertex_start": 43857,
+          "vertex_count": 158
+        },
+        {
+          "section": 2,
+          "index_start": 70578,
+          "index_count": 768,
+          "vertex_start": 44015,
+          "vertex_count": 247
+        },
+        {
+          "section": 2,
+          "index_start": 71346,
+          "index_count": 1689,
+          "vertex_start": 44262,
+          "vertex_count": 1114
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 1519,
+        "triangles": 891,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 18
+      }
+    },
+    {
+      "ref": "Oblivion.esm:03655F",
+      "base": "Oblivion.esm:02F18E",
+      "signature": "FURN",
+      "editor_id": "LCChair01L",
+      "record_offset": 10557173,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclasschair01.nif",
+      "nif_sha256": "d39f82189eb5447ea11d8dc93deb6619b3c142cf65d6ff267eacd21e03716749",
+      "glb_sha256": "7bb0d790e8ca4fdb00124deae6c0875aac8fd3d92508d8759d4af158e88acf4a",
+      "placement": {
+        "tes_position": [
+          28.138980865478516,
+          -166.0,
+          464.3589172363281
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          2.0000014305114746
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 73035,
+          "index_count": 216,
+          "vertex_start": 45376,
+          "vertex_count": 158
+        },
+        {
+          "section": 2,
+          "index_start": 73251,
+          "index_count": 768,
+          "vertex_start": 45534,
+          "vertex_count": 247
+        },
+        {
+          "section": 2,
+          "index_start": 74019,
+          "index_count": 1689,
+          "vertex_start": 45781,
+          "vertex_count": 1114
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 1519,
+        "triangles": 891,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 18
+      }
+    },
+    {
+      "ref": "Oblivion.esm:036560",
+      "base": "Oblivion.esm:02F18E",
+      "signature": "FURN",
+      "editor_id": "LCChair01L",
+      "record_offset": 10557389,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclasschair01.nif",
+      "nif_sha256": "d39f82189eb5447ea11d8dc93deb6619b3c142cf65d6ff267eacd21e03716749",
+      "glb_sha256": "7bb0d790e8ca4fdb00124deae6c0875aac8fd3d92508d8759d4af158e88acf4a",
+      "placement": {
+        "tes_position": [
+          0.34002116322517395,
+          -20.055419921875,
+          462.9505920410156
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -0.09999702870845795
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 75708,
+          "index_count": 216,
+          "vertex_start": 46895,
+          "vertex_count": 158
+        },
+        {
+          "section": 2,
+          "index_start": 75924,
+          "index_count": 768,
+          "vertex_start": 47053,
+          "vertex_count": 247
+        },
+        {
+          "section": 2,
+          "index_start": 76692,
+          "index_count": 1689,
+          "vertex_start": 47300,
+          "vertex_count": 1114
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 1519,
+        "triangles": 891,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 18
+      }
+    },
+    {
+      "ref": "Oblivion.esm:036561",
+      "base": "Oblivion.esm:02F18F",
+      "signature": "FURN",
+      "editor_id": "LCChair01R",
+      "record_offset": 10557605,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclasschair01.nif",
+      "nif_sha256": "d39f82189eb5447ea11d8dc93deb6619b3c142cf65d6ff267eacd21e03716749",
+      "glb_sha256": "7bb0d790e8ca4fdb00124deae6c0875aac8fd3d92508d8759d4af158e88acf4a",
+      "placement": {
+        "tes_position": [
+          194.87161254882812,
+          -180.8779296875,
+          463.03094482421875
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -1.9999955892562866
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 78381,
+          "index_count": 216,
+          "vertex_start": 48414,
+          "vertex_count": 158
+        },
+        {
+          "section": 2,
+          "index_start": 78597,
+          "index_count": 768,
+          "vertex_start": 48572,
+          "vertex_count": 247
+        },
+        {
+          "section": 2,
+          "index_start": 79365,
+          "index_count": 1689,
+          "vertex_start": 48819,
+          "vertex_count": 1114
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 1519,
+        "triangles": 891,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 18
+      }
+    },
+    {
+      "ref": "Oblivion.esm:036562",
+      "base": "Oblivion.esm:02F18F",
+      "signature": "FURN",
+      "editor_id": "LCChair01R",
+      "record_offset": 10557821,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclasschair01.nif",
+      "nif_sha256": "d39f82189eb5447ea11d8dc93deb6619b3c142cf65d6ff267eacd21e03716749",
+      "glb_sha256": "7bb0d790e8ca4fdb00124deae6c0875aac8fd3d92508d8759d4af158e88acf4a",
+      "placement": {
+        "tes_position": [
+          116.16402435302734,
+          54.62744140625,
+          462.8481140136719
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -1.3999948501586914
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 81054,
+          "index_count": 216,
+          "vertex_start": 49933,
+          "vertex_count": 158
+        },
+        {
+          "section": 2,
+          "index_start": 81270,
+          "index_count": 768,
+          "vertex_start": 50091,
+          "vertex_count": 247
+        },
+        {
+          "section": 2,
+          "index_start": 82038,
+          "index_count": 1689,
+          "vertex_start": 50338,
+          "vertex_count": 1114
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 1519,
+        "triangles": 891,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 18
+      }
+    },
+    {
+      "ref": "Oblivion.esm:036563",
+      "base": "Oblivion.esm:02C46D",
+      "signature": "FURN",
+      "editor_id": "LCStool01B",
+      "record_offset": 10558037,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclassstool01.nif",
+      "nif_sha256": "7efa973dbca7c54e8f7a61cfb8c8724e656163ac5ab37ab8d16a1c218bf1ae6d",
+      "glb_sha256": "64ec38e4e1154221e00b48193e062e469e66790905578a1481bd18d1247c3876",
+      "placement": {
+        "tes_position": [
+          68.76063537597656,
+          -3.17431640625,
+          445.4881591796875
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -0.5999983549118042
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 83727,
+          "index_count": 576,
+          "vertex_start": 51452,
+          "vertex_count": 165
+        },
+        {
+          "section": 2,
+          "index_start": 84303,
+          "index_count": 144,
+          "vertex_start": 51617,
+          "vertex_count": 104
+        },
+        {
+          "section": 2,
+          "index_start": 84447,
+          "index_count": 768,
+          "vertex_start": 51721,
+          "vertex_count": 293
+        },
+        {
+          "section": 2,
+          "index_start": 85215,
+          "index_count": 816,
+          "vertex_start": 52014,
+          "vertex_count": 672
+        }
+      ],
+      "details": {
+        "meshes": 4,
+        "vertices": 1234,
+        "triangles": 768,
+        "nodes": 6,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 13
+      }
+    },
+    {
+      "ref": "Oblivion.esm:03756D",
+      "base": "Oblivion.esm:022B7E",
+      "signature": "DOOR",
+      "editor_id": "BoatDoor01",
+      "record_offset": 10552458,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/architecture/ships/boatdoor01.nif",
+      "nif_sha256": "62a5b5a44c6c2f6afbaea0c9ce5c65748fe0b3e8ee745951c24ccb1846fe216e",
+      "glb_sha256": "22a1d90d4c1dfcce9292087d8273bf73a01a371a1d05e27a34ad08169c239874",
+      "placement": {
+        "tes_position": [
+          -406.7490234375,
+          91.728271484375,
+          591.5042114257812
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          1.5707969665527344
+        ],
+        "scale": 0.9200000166893005
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 86031,
+          "index_count": 9,
+          "vertex_start": 52686,
+          "vertex_count": 9
+        },
+        {
+          "section": 2,
+          "index_start": 86040,
+          "index_count": 258,
+          "vertex_start": 52695,
+          "vertex_count": 146
+        },
+        {
+          "section": 2,
+          "index_start": 86298,
+          "index_count": 519,
+          "vertex_start": 52841,
+          "vertex_count": 192
+        },
+        {
+          "section": 2,
+          "index_start": 86817,
+          "index_count": 597,
+          "vertex_start": 53033,
+          "vertex_count": 377
+        },
+        {
+          "section": 2,
+          "index_start": 87414,
+          "index_count": 126,
+          "vertex_start": 53410,
+          "vertex_count": 108
+        },
+        {
+          "section": 2,
+          "index_start": 87540,
+          "index_count": 75,
+          "vertex_start": 53518,
+          "vertex_count": 59
+        },
+        {
+          "section": 2,
+          "index_start": 87615,
+          "index_count": 6,
+          "vertex_start": 53577,
+          "vertex_count": 4
+        },
+        {
+          "section": 2,
+          "index_start": 87621,
+          "index_count": 60,
+          "vertex_start": 53581,
+          "vertex_count": 54
+        }
+      ],
+      "details": {
+        "meshes": 8,
+        "vertices": 949,
+        "triangles": 550,
+        "nodes": 10,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:03756E",
+      "base": "Oblivion.esm:022B7E",
+      "signature": "DOOR",
+      "editor_id": "BoatDoor01",
+      "record_offset": 10552753,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/architecture/ships/boatdoor01.nif",
+      "nif_sha256": "62a5b5a44c6c2f6afbaea0c9ce5c65748fe0b3e8ee745951c24ccb1846fe216e",
+      "glb_sha256": "22a1d90d4c1dfcce9292087d8273bf73a01a371a1d05e27a34ad08169c239874",
+      "placement": {
+        "tes_position": [
+          442.2015686035156,
+          85.248291015625,
+          655.7008056640625
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -1.5707963705062866
+        ],
+        "scale": 0.9300000071525574
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 87681,
+          "index_count": 9,
+          "vertex_start": 53635,
+          "vertex_count": 9
+        },
+        {
+          "section": 2,
+          "index_start": 87690,
+          "index_count": 258,
+          "vertex_start": 53644,
+          "vertex_count": 146
+        },
+        {
+          "section": 2,
+          "index_start": 87948,
+          "index_count": 519,
+          "vertex_start": 53790,
+          "vertex_count": 192
+        },
+        {
+          "section": 2,
+          "index_start": 88467,
+          "index_count": 597,
+          "vertex_start": 53982,
+          "vertex_count": 377
+        },
+        {
+          "section": 2,
+          "index_start": 89064,
+          "index_count": 126,
+          "vertex_start": 54359,
+          "vertex_count": 108
+        },
+        {
+          "section": 2,
+          "index_start": 89190,
+          "index_count": 75,
+          "vertex_start": 54467,
+          "vertex_count": 59
+        },
+        {
+          "section": 2,
+          "index_start": 89265,
+          "index_count": 6,
+          "vertex_start": 54526,
+          "vertex_count": 4
+        },
+        {
+          "section": 2,
+          "index_start": 89271,
+          "index_count": 60,
+          "vertex_start": 54530,
+          "vertex_count": 54
+        }
+      ],
+      "details": {
+        "meshes": 8,
+        "vertices": 949,
+        "triangles": 550,
+        "nodes": 10,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    },
+    {
+      "ref": "Oblivion.esm:03FEC3",
+      "base": "Oblivion.esm:019125",
+      "signature": "STAT",
+      "editor_id": "LowerClassRug01",
+      "record_offset": 16582658,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/lowerclass/lowerclassrug01.nif",
+      "nif_sha256": "aa9f635f66b0dfad1a0fff0a451b3ad632cfa4439d7e8a01ce87e1303decdee2",
+      "glb_sha256": "87bdf0e52ec599b6d3bba00f3b3c42966a79a4bf317fd063f232212a98fafad4",
+      "placement": {
+        "tes_position": [
+          372.60009765625,
+          -49.66264724731445,
+          583.1395263671875
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          1.570797085762024
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 89331,
+          "index_count": 276,
+          "vertex_start": 54584,
+          "vertex_count": 104
+        }
+      ],
+      "details": {
+        "meshes": 1,
+        "vertices": 104,
+        "triangles": 92,
+        "nodes": 3,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 0
+      }
+    },
+    {
+      "ref": "Oblivion.esm:0C4595",
+      "base": "Oblivion.esm:02F18F",
+      "signature": "FURN",
+      "editor_id": "LCChair01R",
+      "record_offset": 10554479,
+      "plugin": "AltarESPMain.esp",
+      "nif_path": "meshes/furniture/lowerclass/lowerclasschair01.nif",
+      "nif_sha256": "d39f82189eb5447ea11d8dc93deb6619b3c142cf65d6ff267eacd21e03716749",
+      "glb_sha256": "7bb0d790e8ca4fdb00124deae6c0875aac8fd3d92508d8759d4af158e88acf4a",
+      "placement": {
+        "tes_position": [
+          399.6501159667969,
+          -68.36376953125,
+          462.7821350097656
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          -1.5999951362609863
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 89607,
+          "index_count": 216,
+          "vertex_start": 54688,
+          "vertex_count": 158
+        },
+        {
+          "section": 2,
+          "index_start": 89823,
+          "index_count": 768,
+          "vertex_start": 54846,
+          "vertex_count": 247
+        },
+        {
+          "section": 2,
+          "index_start": 90591,
+          "index_count": 1689,
+          "vertex_start": 55093,
+          "vertex_count": 1114
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 1519,
+        "triangles": 891,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 18
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "ref": "Oblivion.esm:035311",
+      "reason": "door outside filtered atlas"
+    },
+    {
+      "ref": "Oblivion.esm:0375A3",
+      "reason": "door outside filtered atlas"
+    },
+    {
+      "ref": "Oblivion.esm:0375A4",
+      "reason": "door outside filtered atlas"
+    },
+    {
+      "ref": "Oblivion.esm:07BADF",
+      "reason": "door outside filtered atlas"
+    },
+    {
+      "ref": "Oblivion.esm:0980E3",
+      "reason": "door outside filtered atlas"
+    }
+  ],
+  "limits": [
+    "Original legacy NIF architecture; remastered cooked geometry is not recovered.",
+    "Triangle collision is generated from visible render geometry, not authored Havok.",
+    "Textures and shader materials are omitted.",
+    "Only unconditional selected references with source BSA and supported transforms are included; props do not have runtime collision."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "executable_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "stock_sha256": "de49654dbc296f6fcf6ff147e26e5ded841aed3d72f961acdd1212ceeec2310a",
+  "phases": {
+    "actor-seed": {
+      "pid": 56500,
+      "report_sha256": "cba97ce76483078f47896a6ad4703220339af5dee1bf79b88e9f9ad5aad0e34b"
+    },
+    "actor-branch": {
+      "pid": 31904,
+      "report_sha256": "6bc0b393a10f9ee706782f2403d7b8a36632270da90610f191f95b5a0ed99a1e"
+    },
+    "actor-title-a": {
+      "pid": 39332,
+      "report_sha256": "b7ec1b93e865fbd87058d65cc470fca6efc6f1bf8a7d7616e1c20fdaad86d8b6"
+    },
+    "actor-restore-b": {
+      "pid": 69404,
+      "report_sha256": "d17b5f190eae9b6e2c8fc84ce995976caaf1fdf77dfef28d8f59ca26de3b7267"
+    }
+  },
+  "ref": "Oblivion.esm:00BC82",
+  "health": 86,
+  "scope": "Only the unmodified initial actor health is compared with retail here. The two later slot health values are deliberately synthetic restoration checks."
+}

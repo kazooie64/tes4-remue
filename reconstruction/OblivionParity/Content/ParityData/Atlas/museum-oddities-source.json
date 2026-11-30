@@ -1,0 +1,66 @@
+{
+  "cell": "Oblivion.esm:012317",
+  "label": "museum-oddities-source",
+  "origin_cm": [
+    1606.6171664428712,
+    -89.84033020019531,
+    416.4137549209595
+  ],
+  "vertices": 12517,
+  "triangles": 7766,
+  "textured_triangles": 0,
+  "diffuse_source": null,
+  "bounds_min": [
+    -1759.523681640625,
+    -485.0721130371094,
+    -833.2434692382812
+  ],
+  "bounds_max": [
+    19.22795295715332,
+    587.2933349609375,
+    599.3262329101562
+  ],
+  "binary_sha256": "6c64466c2d540e823b5a60653e784d3c3c4211ea54d344ec8415d97598965131",
+  "placements": [
+    {
+      "ref": "Oblivion.esm:05527D",
+      "base": "Oblivion.esm:05527C",
+      "editor_id": "DementiaHouse07Interior",
+      "record_offset": 35077973,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/architecture/city/dementia/dementiainteriors/dementiahouse07interior.nif",
+      "nif_sha256": "87b99fd0d036941207d0ca30d666087f54f96f23dd003f02fb47d08cb5a5c44d",
+      "glb_sha256": "a1152dd72859f2710a4d8001bb26756597e9df95c2b6c90bb3656c5930cc05f3",
+      "placement": {
+        "tes_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tes_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": 1.0
+      },
+      "details": {
+        "meshes": 13,
+        "vertices": 12517,
+        "triangles": 7766,
+        "nodes": 15,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 4
+      }
+    }
+  ],
+  "skipped": [],
+  "limits": [
+    "Original legacy NIF architecture; remastered cooked geometry is not recovered.",
+    "Triangle collision is generated from visible render geometry, not authored Havok.",
+    "Textures and shader materials are omitted.",
+    "Only unconditional static architecture with source BSA and unscaled placement is included."
+  ]
+}

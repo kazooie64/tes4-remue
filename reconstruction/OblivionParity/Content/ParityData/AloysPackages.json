@@ -1,0 +1,860 @@
+{
+  "claim": "load-order winner records and package input extraction; runtime outcomes not implied",
+  "condition_flag_operator_map": {
+    "0": "==",
+    "128": "<",
+    "160": "<=",
+    "32": "!=",
+    "64": ">",
+    "96": ">="
+  },
+  "override_audit": {
+    "Oblivion.esm:01CB88": [
+      {
+        "editor_id": "aaaSleep0x6",
+        "form": "Oblivion.esm:01CB88",
+        "package_behavior_flags_raw": 0,
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 0,
+        "record_id": 4296133010,
+        "record_offset": 277280398,
+        "schedule_raw": {
+          "duration_hours": 6,
+          "kind": 4,
+          "kind_name": "Sleep",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": 0,
+          "weekday": -1
+        },
+        "signature": "PACK",
+        "stored_size": 64
+      },
+      {
+        "editor_id": "aaaSleep0x6",
+        "form": "Oblivion.esm:01CB88",
+        "package_behavior_flags_raw": 1,
+        "plugin": "DLCBattlehornCastle.esp",
+        "plugin_listed_order": 1,
+        "plugin_sha256": "f8bd2baa13f17f8994c0e737146097bc320f28c0d9821a00516bcec53fc6e28d",
+        "record_flags": 0,
+        "record_id": 8589937606,
+        "record_offset": 668343,
+        "schedule_raw": {
+          "duration_hours": 6,
+          "kind": 4,
+          "kind_name": "Sleep",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": 0,
+          "weekday": -1
+        },
+        "signature": "PACK",
+        "stored_size": 64
+      }
+    ],
+    "Oblivion.esm:01DC54": [
+      {
+        "editor_id": "aaaDefaultExploreEditorLoc768",
+        "form": "Oblivion.esm:01DC54",
+        "package_behavior_flags_raw": 0,
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 0,
+        "record_id": 4296132996,
+        "record_offset": 277278895,
+        "schedule_raw": {
+          "duration_hours": 0,
+          "kind": 5,
+          "kind_name": "Wander",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": -1,
+          "weekday": -1
+        },
+        "signature": "PACK",
+        "stored_size": 82
+      },
+      {
+        "editor_id": "aaaDefaultExploreEditorLoc768",
+        "form": "Oblivion.esm:01DC54",
+        "package_behavior_flags_raw": 1,
+        "plugin": "DLCBattlehornCastle.esp",
+        "plugin_listed_order": 1,
+        "plugin_sha256": "f8bd2baa13f17f8994c0e737146097bc320f28c0d9821a00516bcec53fc6e28d",
+        "record_flags": 0,
+        "record_id": 8589937602,
+        "record_offset": 667993,
+        "schedule_raw": {
+          "duration_hours": 0,
+          "kind": 5,
+          "kind_name": "Wander",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": -1,
+          "weekday": -1
+        },
+        "signature": "PACK",
+        "stored_size": 82
+      }
+    ],
+    "Oblivion.esm:023F4C": [
+      {
+        "editor_id": "MS46CropsfordCampSleep",
+        "form": "Oblivion.esm:023F4C",
+        "package_behavior_flags_raw": 0,
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 0,
+        "record_id": 4296129993,
+        "record_offset": 276904326,
+        "schedule_raw": {
+          "duration_hours": 8,
+          "kind": 4,
+          "kind_name": "Sleep",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": 22,
+          "weekday": -1
+        },
+        "signature": "PACK",
+        "stored_size": 105
+      }
+    ],
+    "Oblivion.esm:02F81C": [
+      {
+        "editor_id": "MS46CropsfordDefault",
+        "form": "Oblivion.esm:02F81C",
+        "package_behavior_flags_raw": 0,
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 0,
+        "record_id": 4296132663,
+        "record_offset": 277237882,
+        "schedule_raw": {
+          "duration_hours": 0,
+          "kind": 5,
+          "kind_name": "Wander",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": -1,
+          "weekday": -1
+        },
+        "signature": "PACK",
+        "stored_size": 103
+      }
+    ],
+    "Oblivion.esm:031544": [
+      {
+        "cell": "Oblivion.esm:023777",
+        "editor_id": "MS46CrestbridgeCampMarker",
+        "form": "Oblivion.esm:031544",
+        "placement_tes": [
+          107415.3125,
+          12119.3701171875,
+          506.86602783203125,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 1024,
+        "record_id": 4295324397,
+        "record_offset": 37583925,
+        "signature": "REFR",
+        "stored_size": 72
+      },
+      {
+        "cell": "Oblivion.esm:023777",
+        "editor_id": "MS46CrestbridgeCampMarker",
+        "form": "Oblivion.esm:031544",
+        "placement_tes": [
+          107415.3125,
+          12119.3701171875,
+          506.86602783203125,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plugin": "AltarESPMain.esp",
+        "plugin_listed_order": 11,
+        "plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+        "record_flags": 1024,
+        "record_id": 51539729258,
+        "record_offset": 27866035,
+        "signature": "REFR",
+        "stored_size": 228
+      }
+    ],
+    "Oblivion.esm:031867": [
+      {
+        "editor_id": "AloysBincal",
+        "form": "Oblivion.esm:031867",
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 262144,
+        "record_id": 4294992590,
+        "record_offset": 11516345,
+        "signature": "NPC_",
+        "stored_size": 845
+      },
+      {
+        "editor_id": "AloysBincal",
+        "form": "Oblivion.esm:031867",
+        "plugin": "AltarESPMain.esp",
+        "plugin_listed_order": 11,
+        "plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+        "record_flags": 262144,
+        "record_id": 51539618811,
+        "record_offset": 4937542,
+        "signature": "NPC_",
+        "stored_size": 859
+      }
+    ],
+    "Oblivion.esm:031868": [
+      {
+        "cell": "Oblivion.esm:023777",
+        "editor_id": "AloysBincalRef",
+        "form": "Oblivion.esm:031868",
+        "placement_tes": [
+          107586.7421875,
+          11957.4736328125,
+          496.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 1024,
+        "record_id": 4295324396,
+        "record_offset": 37583844,
+        "signature": "ACHR",
+        "stored_size": 61
+      }
+    ],
+    "Oblivion.esm:033F00": [
+      {
+        "editor_id": "MS46WaitForPlayerToLeave",
+        "form": "Oblivion.esm:033F00",
+        "package_behavior_flags_raw": 5120,
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 0,
+        "record_id": 4296132660,
+        "record_offset": 277237483,
+        "schedule_raw": {
+          "duration_hours": 0,
+          "kind": 5,
+          "kind_name": "Wander",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": -1,
+          "weekday": -1
+        },
+        "signature": "PACK",
+        "stored_size": 197
+      }
+    ],
+    "Oblivion.esm:033F01": [
+      {
+        "editor_id": "MS46CropsfordCountdown",
+        "form": "Oblivion.esm:033F01",
+        "package_behavior_flags_raw": 1026,
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 0,
+        "record_id": 4296132659,
+        "record_offset": 277237328,
+        "schedule_raw": {
+          "duration_hours": 3,
+          "kind": 5,
+          "kind_name": "Wander",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": 6,
+          "weekday": 1
+        },
+        "signature": "PACK",
+        "stored_size": 135
+      }
+    ],
+    "Oblivion.esm:033F03": [
+      {
+        "editor_id": "MS46CropsfordBincalSleep",
+        "form": "Oblivion.esm:033F03",
+        "package_behavior_flags_raw": 0,
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 0,
+        "record_id": 4296132657,
+        "record_offset": 277237053,
+        "schedule_raw": {
+          "duration_hours": 8,
+          "kind": 4,
+          "kind_name": "Sleep",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": 22,
+          "weekday": -1
+        },
+        "signature": "PACK",
+        "stored_size": 103
+      }
+    ],
+    "Oblivion.esm:0BF1D0": [
+      {
+        "editor_id": "MS46CrestbridgeCampSit1",
+        "form": "Oblivion.esm:0BF1D0",
+        "package_behavior_flags_raw": 4,
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 0,
+        "record_id": 4296128718,
+        "record_offset": 276747178,
+        "schedule_raw": {
+          "duration_hours": 1,
+          "kind": 0,
+          "kind_name": "Find",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": -1,
+          "weekday": -1
+        },
+        "signature": "PACK",
+        "stored_size": 106
+      }
+    ],
+    "Oblivion.esm:0BF1D1": [
+      {
+        "editor_id": "MS46CrestbridgeCampEat",
+        "form": "Oblivion.esm:0BF1D1",
+        "package_behavior_flags_raw": 4,
+        "plugin": "Oblivion.esm",
+        "plugin_listed_order": 0,
+        "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+        "record_flags": 0,
+        "record_id": 4296128717,
+        "record_offset": 276747071,
+        "schedule_raw": {
+          "duration_hours": 1,
+          "kind": 3,
+          "kind_name": "Eat",
+          "month": -1,
+          "monthday": 0,
+          "start_hour": -1,
+          "weekday": -1
+        },
+        "signature": "PACK",
+        "stored_size": 87
+      }
+    ]
+  },
+  "packages": [
+    {
+      "conditions": [
+        {
+          "function": "GetStage",
+          "function_id": 58,
+          "op": "==",
+          "ordinal": 4,
+          "param1": 202076,
+          "param1_form": "Oblivion.esm:03155C",
+          "param2": 0,
+          "threshold": 0.0,
+          "threshold_bits": "00000000",
+          "type_flags": 0
+        },
+        {
+          "function": "GetStage",
+          "function_id": 58,
+          "op": ">=",
+          "ordinal": 5,
+          "param1": 31534,
+          "param1_form": "Oblivion.esm:007B2E",
+          "param2": 0,
+          "threshold": 50.0,
+          "threshold_bits": "42480000",
+          "type_flags": 96
+        },
+        {
+          "function": "GetInSameCell",
+          "function_id": 32,
+          "op": "==",
+          "ordinal": 6,
+          "param1": 202052,
+          "param1_form": "Oblivion.esm:031544",
+          "param2": 0,
+          "threshold": 1.0,
+          "threshold_bits": "3F800000",
+          "type_flags": 0
+        },
+        {
+          "function": "GetDistance",
+          "function_id": 1,
+          "op": "<",
+          "ordinal": 7,
+          "param1": 20,
+          "param1_form": "Oblivion.esm:000014",
+          "param2": 0,
+          "threshold": 10000.0,
+          "threshold_bits": "461C4000",
+          "type_flags": 128
+        }
+      ],
+      "editor_id": "MS46WaitForPlayerToLeave",
+      "form": "Oblivion.esm:033F00",
+      "link_ordinal": 14,
+      "location": null,
+      "order": 0,
+      "package_behavior_flags_raw": 5120,
+      "plugin": "Oblivion.esm",
+      "plugin_listed_order": 0,
+      "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "record_flags": 0,
+      "record_id": 4296132660,
+      "record_offset": 277237483,
+      "schedule": {
+        "duration_hours": 0,
+        "kind": 5,
+        "kind_name": "Wander",
+        "month": -1,
+        "monthday": 0,
+        "start_hour": -1,
+        "weekday": -1
+      },
+      "signature": "PACK",
+      "stored_size": 197
+    },
+    {
+      "conditions": [
+        {
+          "function": "GetStage",
+          "function_id": 58,
+          "op": ">",
+          "ordinal": 4,
+          "param1": 202076,
+          "param1_form": "Oblivion.esm:03155C",
+          "param2": 0,
+          "threshold": 2.0,
+          "threshold_bits": "40000000",
+          "type_flags": 64
+        }
+      ],
+      "editor_id": "MS46CropsfordBincalSleep",
+      "form": "Oblivion.esm:033F03",
+      "link_ordinal": 15,
+      "location": "Oblivion.esm:03134C",
+      "order": 1,
+      "package_behavior_flags_raw": 0,
+      "plugin": "Oblivion.esm",
+      "plugin_listed_order": 0,
+      "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "record_flags": 0,
+      "record_id": 4296132657,
+      "record_offset": 277237053,
+      "schedule": {
+        "duration_hours": 8,
+        "kind": 4,
+        "kind_name": "Sleep",
+        "month": -1,
+        "monthday": 0,
+        "start_hour": 22,
+        "weekday": -1
+      },
+      "signature": "PACK",
+      "stored_size": 103
+    },
+    {
+      "conditions": [
+        {
+          "function": "GetStage",
+          "function_id": 58,
+          "op": "==",
+          "ordinal": 4,
+          "param1": 31534,
+          "param1_form": "Oblivion.esm:007B2E",
+          "param2": 0,
+          "threshold": 100.0,
+          "threshold_bits": "42C80000",
+          "type_flags": 0
+        }
+      ],
+      "editor_id": "MS46CropsfordCampSleep",
+      "form": "Oblivion.esm:023F4C",
+      "link_ordinal": 16,
+      "location": "Oblivion.esm:033EE9",
+      "order": 2,
+      "package_behavior_flags_raw": 0,
+      "plugin": "Oblivion.esm",
+      "plugin_listed_order": 0,
+      "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "record_flags": 0,
+      "record_id": 4296129993,
+      "record_offset": 276904326,
+      "schedule": {
+        "duration_hours": 8,
+        "kind": 4,
+        "kind_name": "Sleep",
+        "month": -1,
+        "monthday": 0,
+        "start_hour": 22,
+        "weekday": -1
+      },
+      "signature": "PACK",
+      "stored_size": 105
+    },
+    {
+      "conditions": [
+        {
+          "function": "GetStage",
+          "function_id": 58,
+          "op": ">",
+          "ordinal": 4,
+          "param1": 202076,
+          "param1_form": "Oblivion.esm:03155C",
+          "param2": 0,
+          "threshold": 1.0,
+          "threshold_bits": "3F800000",
+          "type_flags": 64
+        },
+        {
+          "function": "GetStage",
+          "function_id": 58,
+          "op": "<",
+          "ordinal": 5,
+          "param1": 202076,
+          "param1_form": "Oblivion.esm:03155C",
+          "param2": 0,
+          "threshold": 5.0,
+          "threshold_bits": "40A00000",
+          "type_flags": 128
+        }
+      ],
+      "editor_id": "MS46CropsfordCountdown",
+      "form": "Oblivion.esm:033F01",
+      "link_ordinal": 17,
+      "location": "Oblivion.esm:02F86C",
+      "order": 3,
+      "package_behavior_flags_raw": 1026,
+      "plugin": "Oblivion.esm",
+      "plugin_listed_order": 0,
+      "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "record_flags": 0,
+      "record_id": 4296132659,
+      "record_offset": 277237328,
+      "schedule": {
+        "duration_hours": 3,
+        "kind": 5,
+        "kind_name": "Wander",
+        "month": -1,
+        "monthday": 0,
+        "start_hour": 6,
+        "weekday": 1
+      },
+      "signature": "PACK",
+      "stored_size": 135
+    },
+    {
+      "conditions": [
+        {
+          "function": "GetStage",
+          "function_id": 58,
+          "op": "==",
+          "ordinal": 4,
+          "param1": 31534,
+          "param1_form": "Oblivion.esm:007B2E",
+          "param2": 0,
+          "threshold": 100.0,
+          "threshold_bits": "42C80000",
+          "type_flags": 0
+        }
+      ],
+      "editor_id": "MS46CropsfordDefault",
+      "form": "Oblivion.esm:02F81C",
+      "link_ordinal": 18,
+      "location": "Oblivion.esm:02F86C",
+      "order": 4,
+      "package_behavior_flags_raw": 0,
+      "plugin": "Oblivion.esm",
+      "plugin_listed_order": 0,
+      "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "record_flags": 0,
+      "record_id": 4296132663,
+      "record_offset": 277237882,
+      "schedule": {
+        "duration_hours": 0,
+        "kind": 5,
+        "kind_name": "Wander",
+        "month": -1,
+        "monthday": 0,
+        "start_hour": -1,
+        "weekday": -1
+      },
+      "signature": "PACK",
+      "stored_size": 103
+    },
+    {
+      "conditions": [],
+      "editor_id": "aaaSleep0x6",
+      "form": "Oblivion.esm:01CB88",
+      "link_ordinal": 19,
+      "location": null,
+      "order": 5,
+      "package_behavior_flags_raw": 1,
+      "plugin": "DLCBattlehornCastle.esp",
+      "plugin_listed_order": 1,
+      "plugin_sha256": "f8bd2baa13f17f8994c0e737146097bc320f28c0d9821a00516bcec53fc6e28d",
+      "record_flags": 0,
+      "record_id": 8589937606,
+      "record_offset": 668343,
+      "schedule": {
+        "duration_hours": 6,
+        "kind": 4,
+        "kind_name": "Sleep",
+        "month": -1,
+        "monthday": 0,
+        "start_hour": 0,
+        "weekday": -1
+      },
+      "signature": "PACK",
+      "stored_size": 64
+    },
+    {
+      "conditions": [
+        {
+          "function": "GetRandomPercent",
+          "function_id": 77,
+          "op": "<=",
+          "ordinal": 4,
+          "param1": 0,
+          "param1_form": null,
+          "param2": 0,
+          "threshold": 20.0,
+          "threshold_bits": "41A00000",
+          "type_flags": 160
+        }
+      ],
+      "editor_id": "MS46CrestbridgeCampSit1",
+      "form": "Oblivion.esm:0BF1D0",
+      "link_ordinal": 20,
+      "location": null,
+      "order": 6,
+      "package_behavior_flags_raw": 4,
+      "plugin": "Oblivion.esm",
+      "plugin_listed_order": 0,
+      "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "record_flags": 0,
+      "record_id": 4296128718,
+      "record_offset": 276747178,
+      "schedule": {
+        "duration_hours": 1,
+        "kind": 0,
+        "kind_name": "Find",
+        "month": -1,
+        "monthday": 0,
+        "start_hour": -1,
+        "weekday": -1
+      },
+      "signature": "PACK",
+      "stored_size": 106
+    },
+    {
+      "conditions": [
+        {
+          "function": "GetRandomPercent",
+          "function_id": 77,
+          "op": "<=",
+          "ordinal": 3,
+          "param1": 0,
+          "param1_form": null,
+          "param2": 0,
+          "threshold": 50.0,
+          "threshold_bits": "42480000",
+          "type_flags": 160
+        }
+      ],
+      "editor_id": "MS46CrestbridgeCampEat",
+      "form": "Oblivion.esm:0BF1D1",
+      "link_ordinal": 21,
+      "location": null,
+      "order": 7,
+      "package_behavior_flags_raw": 4,
+      "plugin": "Oblivion.esm",
+      "plugin_listed_order": 0,
+      "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "record_flags": 0,
+      "record_id": 4296128717,
+      "record_offset": 276747071,
+      "schedule": {
+        "duration_hours": 1,
+        "kind": 3,
+        "kind_name": "Eat",
+        "month": -1,
+        "monthday": 0,
+        "start_hour": -1,
+        "weekday": -1
+      },
+      "signature": "PACK",
+      "stored_size": 87
+    },
+    {
+      "conditions": [],
+      "editor_id": "aaaDefaultExploreEditorLoc768",
+      "form": "Oblivion.esm:01DC54",
+      "link_ordinal": 22,
+      "location": null,
+      "order": 8,
+      "package_behavior_flags_raw": 1,
+      "plugin": "DLCBattlehornCastle.esp",
+      "plugin_listed_order": 1,
+      "plugin_sha256": "f8bd2baa13f17f8994c0e737146097bc320f28c0d9821a00516bcec53fc6e28d",
+      "record_flags": 0,
+      "record_id": 8589937602,
+      "record_offset": 667993,
+      "schedule": {
+        "duration_hours": 0,
+        "kind": 5,
+        "kind_name": "Wander",
+        "month": -1,
+        "monthday": 0,
+        "start_hour": -1,
+        "weekday": -1
+      },
+      "signature": "PACK",
+      "stored_size": 82
+    }
+  ],
+  "schema": 2,
+  "source": {
+    "npc_base": {
+      "editor_id": "AloysBincal",
+      "form": "Oblivion.esm:031867",
+      "full_name": "LOC_FN_AloysBincal",
+      "plugin": "AltarESPMain.esp",
+      "plugin_listed_order": 11,
+      "plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "record_flags": 262144,
+      "record_id": 51539618811,
+      "record_offset": 4937542
+    },
+    "placed_actor": {
+      "base": "Oblivion.esm:031867",
+      "cell": "Oblivion.esm:023777",
+      "editor_id": "AloysBincalRef",
+      "plugin": "Oblivion.esm",
+      "plugin_listed_order": 0,
+      "plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "record_flags": 1024,
+      "record_id": 4295324396,
+      "record_offset": 37583844,
+      "ref": "Oblivion.esm:031868",
+      "transform_tes": [
+        107586.7421875,
+        11957.4736328125,
+        496.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "storage_parent_cell": "Oblivion.esm:023777",
+      "geographic_cell": "Oblivion.esm:00607A",
+      "geographic_grid": [
+        26,
+        2
+      ]
+    },
+    "quest_stage_conditions": [
+      "Oblivion.esm:03155C",
+      "Oblivion.esm:007B2E"
+    ],
+    "records_database": "C:\\Dev\\reverse-games\\oblivion-research\\19115871\\legacy\\records.sqlite",
+    "same_cell_reference": {
+      "cell": "Oblivion.esm:023777",
+      "editor_id": "MS46CrestbridgeCampMarker",
+      "plugin": "AltarESPMain.esp",
+      "plugin_listed_order": 11,
+      "plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "record_flags": 1024,
+      "record_id": 51539729258,
+      "record_offset": 27866035,
+      "ref": "Oblivion.esm:031544",
+      "transform_tes": [
+        107415.3125,
+        12119.3701171875,
+        506.86602783203125,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "storage_parent_cell": "Oblivion.esm:023777",
+      "geographic_cell": "Oblivion.esm:00607A",
+      "geographic_grid": [
+        26,
+        2
+      ]
+    },
+    "source_plugin_file_status": {
+      "AltarESPMain.esp": {
+        "path": "C:\\Dev\\reverse-games\\oblivion-research\\19115871\\snapshot\\OblivionRemastered\\Content\\Dev\\ObvData\\Data\\AltarESPMain.esp",
+        "present_in_snapshot": true,
+        "sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca"
+      },
+      "DLCBattlehornCastle.esp": {
+        "path": "C:\\Dev\\reverse-games\\oblivion-research\\19115871\\snapshot\\OblivionRemastered\\Content\\Dev\\ObvData\\Data\\DLCBattlehornCastle.esp",
+        "present_in_snapshot": false,
+        "sha256": "f8bd2baa13f17f8994c0e737146097bc320f28c0d9821a00516bcec53fc6e28d"
+      },
+      "Oblivion.esm": {
+        "path": "C:\\Dev\\reverse-games\\oblivion-research\\19115871\\snapshot\\OblivionRemastered\\Content\\Dev\\ObvData\\Data\\Oblivion.esm",
+        "present_in_snapshot": true,
+        "sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70"
+      }
+    },
+    "source_plugin_sha256": {
+      "AltarESPMain.esp": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "DLCBattlehornCastle.esp": "f8bd2baa13f17f8994c0e737146097bc320f28c0d9821a00516bcec53fc6e28d",
+      "Oblivion.esm": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70"
+    },
+    "winner_order_contract": "highest plugins.listed_order for the same canonical form key; ties rejected",
+    "worldspace": "Oblivion.esm:00003C",
+    "geographic_cell": "Oblivion.esm:00607A",
+    "geographic_grid": [
+      26,
+      2
+    ],
+    "terrain_entry": {
+      "grid": [
+        17,
+        25
+      ],
+      "cell": "Oblivion.esm:005DA8",
+      "position_tes": [
+        71856.96875,
+        103224.2578125,
+        7953.2490234375
+      ]
+    }
+  },
+  "steam_build": "19115871",
+  "candidate_geography": {
+    "classification": "source_coordinates_on_streamed_Tamriel_terrain",
+    "storage_parent_semantics": "The existing cell field is preserved as storage-parent provenance, not runtime geography.",
+    "route_grid_cells": 24,
+    "route_missing_grid_cells": 0,
+    "route_missing_3x3_stream_tiles": 0
+  }
+}

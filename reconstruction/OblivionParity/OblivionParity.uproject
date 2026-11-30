@@ -1,0 +1,16 @@
+{
+  "FileVersion": 3,
+  "Modules": [
+    {
+      "Name": "OblivionParity",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "ProceduralMeshComponent",
+      "Enabled": true
+    }
+  ]
+}

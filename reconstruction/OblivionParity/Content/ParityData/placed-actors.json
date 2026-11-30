@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "build": 19115871,
+  "authority": {
+    "record_selection": "winning records from the retained Oblivion.esm load order",
+    "records_sqlite": "C:\\Dev\\reverse-games\\oblivion-research\\19115871\\legacy\\records.sqlite",
+    "records_sqlite_sha256": "3b7598ab3696fe68888a4204506e731d78b3f776e017174198f5feeecd516794",
+    "plugins": {
+      "Oblivion.esm": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "AltarESPMain.esp": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca"
+    }
+  },
+  "actors": [
+    {
+      "ref": "Oblivion.esm:00BC82",
+      "base": "Oblivion.esm:00A27B",
+      "cell": "Oblivion.esm:0308D3",
+      "signature": "ACHR",
+      "editor_id": "UlfgarFogEyeRef",
+      "display_name": "Ulfgar Fog-Eye",
+      "position_tes": [
+        138.7082977294922,
+        264.49810791015625,
+        22.0654296875
+      ],
+      "rotation_tes": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_plugin": "Oblivion.esm",
+      "source_record_offset": 31475883,
+      "source_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "interaction_basis": "ordinary NPC Talk prompt on the exact sourced placed reference; dialogue topics are not reconstructed"
+    },
+    {
+      "ref": "Oblivion.esm:01586E",
+      "base": "Oblivion.esm:01559E",
+      "cell": "Oblivion.esm:012317",
+      "signature": "ACHR",
+      "editor_id": "SEUnaArminaRef",
+      "display_name": "Una Armina",
+      "position_tes": [
+        611.0828857421875,
+        61.79082489013672,
+        -248.09645080566406
+      ],
+      "rotation_tes": [
+        0.0,
+        0.0,
+        2.600003957748413
+      ],
+      "source_plugin": "Oblivion.esm",
+      "source_record_offset": 35072095,
+      "source_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "interaction_basis": "winning GREETING INFO 0412C7 in CELL 012317; setstage SE38 10",
+      "greeting_info": "Oblivion.esm:0412C7",
+      "greeting_info_plugin": "AltarESPMain.esp",
+      "greeting_info_record_offset": 47419688,
+      "greeting_info_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "stage_action": "setstage SE38 10"
+    }
+  ],
+  "limits": [
+    "The actor target uses a candidate interaction proxy; it does not claim retail skeletal appearance, schedule, combat, or AI.",
+    "Una greeting stage 10 is modeled; the separate Tour topic stage 5 is intentionally not activated here."
+  ]
+}

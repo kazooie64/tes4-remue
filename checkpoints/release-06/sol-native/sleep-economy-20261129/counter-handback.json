@@ -1,0 +1,541 @@
+{
+  "utc": "2026-11-29T12:02:21.118443+00:00",
+  "pid23456_exited": true,
+  "originals": [
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\OblivionRemastered_PCD3D_SM6.upipelinecache",
+      "sha256": "2695dc5ef2ffdb791b063321b864177b4b28a85af3f303778d481a32a12d1bfe",
+      "prior": "2695dc5ef2ffdb791b063321b864177b4b28a85af3f303778d481a32a12d1bfe",
+      "after": "2695dc5ef2ffdb791b063321b864177b4b28a85af3f303778d481a32a12d1bfe"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Logs\\cef3-backup-2026.08.01-22.28.52.log",
+      "sha256": "fc1a85d10447a40bb69d2372b4febb76479395e3c3b3d7bf0cc5b84535ca5b8a",
+      "prior": "fc1a85d10447a40bb69d2372b4febb76479395e3c3b3d7bf0cc5b84535ca5b8a",
+      "after": "fc1a85d10447a40bb69d2372b4febb76479395e3c3b3d7bf0cc5b84535ca5b8a"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Logs\\cef3-backup-2026.08.02-10.25.03.log",
+      "sha256": "d0c293c54d2cd21c5cae855fa179e7b6611f89d4b7ca351e1924823ebc73610a",
+      "prior": "d0c293c54d2cd21c5cae855fa179e7b6611f89d4b7ca351e1924823ebc73610a",
+      "after": "d0c293c54d2cd21c5cae855fa179e7b6611f89d4b7ca351e1924823ebc73610a"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Logs\\cef3-backup-2026.10.03-16.29.22.log",
+      "sha256": "9f03a3566b2bef822e6bbb97e2ce8033e3bdeb28768d614eebf614303cb76b3a",
+      "prior": "9f03a3566b2bef822e6bbb97e2ce8033e3bdeb28768d614eebf614303cb76b3a",
+      "after": "9f03a3566b2bef822e6bbb97e2ce8033e3bdeb28768d614eebf614303cb76b3a"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Logs\\cef3-backup-2026.11.14-00.59.33.log",
+      "sha256": "84b70df0f19c74f74693854baba4443294a1558dc50b47263d7a93981244cb2f",
+      "prior": "84b70df0f19c74f74693854baba4443294a1558dc50b47263d7a93981244cb2f",
+      "after": "84b70df0f19c74f74693854baba4443294a1558dc50b47263d7a93981244cb2f"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Logs\\cef3-backup-2026.11.22-23.45.28.log",
+      "sha256": "e9f83a03ec8c53e63484cffc008217767cab7842525412fb8da23d1162ebc233",
+      "prior": "e9f83a03ec8c53e63484cffc008217767cab7842525412fb8da23d1162ebc233",
+      "after": "e9f83a03ec8c53e63484cffc008217767cab7842525412fb8da23d1162ebc233"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Logs\\cef3-backup-2026.11.24-05.08.06.log",
+      "sha256": "f5c6c338f880069b8faa986caccd1b941ce2fda8c38d6b5dc6479f4a09e173ed",
+      "prior": "f5c6c338f880069b8faa986caccd1b941ce2fda8c38d6b5dc6479f4a09e173ed",
+      "after": "f5c6c338f880069b8faa986caccd1b941ce2fda8c38d6b5dc6479f4a09e173ed"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Logs\\cef3-backup-2026.11.25-00.57.15.log",
+      "sha256": "7dc5dc72215f58abc7e15749db9bc88986658297f6004b8eef794122cce5825a",
+      "prior": "7dc5dc72215f58abc7e15749db9bc88986658297f6004b8eef794122cce5825a",
+      "after": "7dc5dc72215f58abc7e15749db9bc88986658297f6004b8eef794122cce5825a"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Logs\\cef3-backup-2026.11.25-03.25.00.log",
+      "sha256": "0ae4681f132964e7b5dbdbe288237947991b2c0d99506790d0d065735985a415",
+      "prior": "0ae4681f132964e7b5dbdbe288237947991b2c0d99506790d0d065735985a415",
+      "after": "0ae4681f132964e7b5dbdbe288237947991b2c0d99506790d0d065735985a415"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Logs\\cef3-backup-2026.11.25-04.04.08.log",
+      "sha256": "704c6ff9c6b854b60bb9973906f754e5b31acf96a0b6d97ee09827728ca38fe0",
+      "prior": "704c6ff9c6b854b60bb9973906f754e5b31acf96a0b6d97ee09827728ca38fe0",
+      "after": "704c6ff9c6b854b60bb9973906f754e5b31acf96a0b6d97ee09827728ca38fe0"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Logs\\cef3.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prior": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\SaveGames\\autosave 1 - Marcus Arelias (9FDA6D92-4EDF-3D98-C222-93BC67B0FB9E).sav",
+      "sha256": "38885f935f6dcae3620c2239aba813f94d0fe2a3ffa9a118e052789a0bee1cd2",
+      "prior": "38885f935f6dcae3620c2239aba813f94d0fe2a3ffa9a118e052789a0bee1cd2",
+      "after": "38885f935f6dcae3620c2239aba813f94d0fe2a3ffa9a118e052789a0bee1cd2"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\SaveGames\\autosave 2 - Marcus Arelias (9FDA6D92-4EDF-3D98-C222-93BC67B0FB9E).sav",
+      "sha256": "cb2124281d526ea78ac990f62ae883f93a314b2b468b541c71b10d19bfe3bff3",
+      "prior": "cb2124281d526ea78ac990f62ae883f93a314b2b468b541c71b10d19bfe3bff3",
+      "after": "cb2124281d526ea78ac990f62ae883f93a314b2b468b541c71b10d19bfe3bff3"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\SaveGames\\autosave 4 - Marcus Arelias (9FDA6D92-4EDF-3D98-C222-93BC67B0FB9E).sav",
+      "sha256": "009110c8624f010b1196e727c6ce56c5913077d5114357de3d02b25f48aa4c84",
+      "prior": "009110c8624f010b1196e727c6ce56c5913077d5114357de3d02b25f48aa4c84",
+      "after": "009110c8624f010b1196e727c6ce56c5913077d5114357de3d02b25f48aa4c84"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\SaveGames\\quicksave.sav",
+      "sha256": "4ba4a07d77cf64b10f7b47fbc4198f4614b1135e794b7b71bc5e61f58b766ccf",
+      "prior": "4ba4a07d77cf64b10f7b47fbc4198f4614b1135e794b7b71bc5e61f58b766ccf",
+      "after": "4ba4a07d77cf64b10f7b47fbc4198f4614b1135e794b7b71bc5e61f58b766ccf"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\SaveGames\\Save 1, Playing Time 12.24.33 - Ragnarock - LOC_FN_GreatForestSubRegion02, Level 1.sav",
+      "sha256": "c0a3cb01a3a72f14c437ffb7df923bf4c4b4d3e7607e55a23d4b3a222bca54b0",
+      "prior": "c0a3cb01a3a72f14c437ffb7df923bf4c4b4d3e7607e55a23d4b3a222bca54b0",
+      "after": "c0a3cb01a3a72f14c437ffb7df923bf4c4b4d3e7607e55a23d4b3a222bca54b0"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\SaveGames\\saves_meta.sav",
+      "sha256": "3a8f15620d50de79e4cab9346fde1c781ef5f6d49070c704f9a529a4ac48d4d2",
+      "prior": "3a8f15620d50de79e4cab9346fde1c781ef5f6d49070c704f9a529a4ac48d4d2",
+      "after": "3a8f15620d50de79e4cab9346fde1c781ef5f6d49070c704f9a529a4ac48d4d2"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\SaveGames\\Save_Settings.sav",
+      "sha256": "16dc774489517f8ac77c8ebb3956aa6cfa447843b9adb7c94bccb1ae701aed98",
+      "prior": "16dc774489517f8ac77c8ebb3956aa6cfa447843b9adb7c94bccb1ae701aed98",
+      "after": "16dc774489517f8ac77c8ebb3956aa6cfa447843b9adb7c94bccb1ae701aed98"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\webcache_4430\\LocalPrefs.json",
+      "sha256": "b52fa436b9f67ecd9ea6d0e5a5048f2422dddd2bf7117e68825d90d341492972",
+      "prior": "b52fa436b9f67ecd9ea6d0e5a5048f2422dddd2bf7117e68825d90d341492972",
+      "after": "b52fa436b9f67ecd9ea6d0e5a5048f2422dddd2bf7117e68825d90d341492972"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\webcache_4430\\Visited Links",
+      "sha256": "935cf8d0a2139ef86df9dd92b9cd5aa42c1694d035cdf63c5adf1efdfaa31b90",
+      "prior": "935cf8d0a2139ef86df9dd92b9cd5aa42c1694d035cdf63c5adf1efdfaa31b90",
+      "after": "935cf8d0a2139ef86df9dd92b9cd5aa42c1694d035cdf63c5adf1efdfaa31b90"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Crashes\\UECC-Windows-FA6D09CA4E93CBF26FC1ADACCCD97311_0000\\Breadcrumbs_RHIThread_0.txt",
+      "sha256": "cd46d05edaf5ee5090d84f4c4a67214c93a47c6e8269b160a10fd05b75cb6b45",
+      "prior": "cd46d05edaf5ee5090d84f4c4a67214c93a47c6e8269b160a10fd05b75cb6b45",
+      "after": "cd46d05edaf5ee5090d84f4c4a67214c93a47c6e8269b160a10fd05b75cb6b45"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Crashes\\UECC-Windows-FA6D09CA4E93CBF26FC1ADACCCD97311_0000\\CrashContext.runtime-xml",
+      "sha256": "11b09c3619776e766622e160f85b4d7bedccf8ea33770a71357fb87e6f414110",
+      "prior": "11b09c3619776e766622e160f85b4d7bedccf8ea33770a71357fb87e6f414110",
+      "after": "11b09c3619776e766622e160f85b4d7bedccf8ea33770a71357fb87e6f414110"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Crashes\\UECC-Windows-FA6D09CA4E93CBF26FC1ADACCCD97311_0000\\CrashReportClient.ini",
+      "sha256": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Crashes\\UECC-Windows-FA6D09CA4E93CBF26FC1ADACCCD97311_0000\\UEMinidump.dmp",
+      "sha256": "d72e417e9790aaabcdae916e411aa53891a7096ba83fa799579d672441de32a9",
+      "prior": "d72e417e9790aaabcdae916e411aa53891a7096ba83fa799579d672441de32a9",
+      "after": "d72e417e9790aaabcdae916e411aa53891a7096ba83fa799579d672441de32a9"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Altar.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\AltarGameUserSetting.ini",
+      "sha256": "242bae312e3bb4fac628bebee40746196ac2753e793b03854361e7b1209e9d3c",
+      "prior": "242bae312e3bb4fac628bebee40746196ac2753e793b03854361e7b1209e9d3c",
+      "after": "242bae312e3bb4fac628bebee40746196ac2753e793b03854361e7b1209e9d3c"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\AltarImageCalibration.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\AltarWindows.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Bridge.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\CommonUI.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Compat.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\ConcertSyncCore.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\ConsoleVariables.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\ControlRig.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\DatasmithContent.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\DatasmithImporter.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\DeformerGraph.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\DeviceProfiles.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\EditorScriptingUtilities.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Engine.ini",
+      "sha256": "bc207ae7e6ebdd3a58d3c4234105c66d27568decc6d945b82ca35fbaed1e66cb",
+      "prior": "bc207ae7e6ebdd3a58d3c4234105c66d27568decc6d945b82ca35fbaed1e66cb",
+      "after": "bc207ae7e6ebdd3a58d3c4234105c66d27568decc6d945b82ca35fbaed1e66cb"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\EnhancedInput.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\FullBodyIK.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Game.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\GameplayTags.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\GameUserSettings.ini",
+      "sha256": "66bf5b8fe9fc2211d87611172d7d4bcfc5baaaa68c1b108450b61a8fcf3acbdc",
+      "prior": "d026f3a9de7426d43ac9921ff4238c66920a46bdb830d74eb4760a554462f592",
+      "after": "66bf5b8fe9fc2211d87611172d7d4bcfc5baaaa68c1b108450b61a8fcf3acbdc"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\GLTFExporter.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\HairStrands.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Hardware.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\HoudiniNiagara.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\IKRig.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Input.ini",
+      "sha256": "cb7c2769f522e309d9e8b23acdf011eb7369d8a6ceedac35b42a91f2a4698dfc",
+      "prior": "cb7c2769f522e309d9e8b23acdf011eb7369d8a6ceedac35b42a91f2a4698dfc",
+      "after": "cb7c2769f522e309d9e8b23acdf011eb7369d8a6ceedac35b42a91f2a4698dfc"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\InstallBundle.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Interchange.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\LiveLink.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Metasound.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\ModelViewViewModel.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\MovieRenderPipeline.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Niagara.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\NiagaraFluids.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\OnlineSubsystemEOS.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Paper2D.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\RuntimeOptions.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Scalability.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\StructUtils.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Synthesis.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\ToolPresets.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\TraceUtilities.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\VariantManagerContent.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\VirtuosEditorAutomationTesting.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\Wwise.ini",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "prior": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "after": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-02F103A948B23254057CAC9D5A87166E\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-1D0E9E0C4E0BF24A20FAE9B1D23B299D\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-2342DE264DD510ACA9C13C9A39800C6C\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-6FB2AFD14441D3F874916F9B87F9DBE4\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-94DC973D420F13216F24E3A58168DFE2\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-FA6D09CA4E93CBF26FC1ADACCCD97311\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\OneDrive\\Documents\\My Games\\Oblivion Remastered\\Saved\\SaveGames\\steam_autocloud.vdf",
+      "sha256": "9fb2c34e84bcb3bd4d8400a479bbafd33f2ccd86efc690a31f4f3c7afbaff886",
+      "prior": "9fb2c34e84bcb3bd4d8400a479bbafd33f2ccd86efc690a31f4f3c7afbaff886",
+      "after": "9fb2c34e84bcb3bd4d8400a479bbafd33f2ccd86efc690a31f4f3c7afbaff886"
+    }
+  ],
+  "original_current_unchanged": true,
+  "historical_differences": [
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\Windows\\GameUserSettings.ini",
+      "sha256": "66bf5b8fe9fc2211d87611172d7d4bcfc5baaaa68c1b108450b61a8fcf3acbdc",
+      "prior": "d026f3a9de7426d43ac9921ff4238c66920a46bdb830d74eb4760a554462f592",
+      "after": "66bf5b8fe9fc2211d87611172d7d4bcfc5baaaa68c1b108450b61a8fcf3acbdc"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-02F103A948B23254057CAC9D5A87166E\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-1D0E9E0C4E0BF24A20FAE9B1D23B299D\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-2342DE264DD510ACA9C13C9A39800C6C\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-6FB2AFD14441D3F874916F9B87F9DBE4\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-94DC973D420F13216F24E3A58168DFE2\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved\\Config\\CrashReportClient\\UECC-Windows-FA6D09CA4E93CBF26FC1ADACCCD97311\\CrashReportClient.ini",
+      "sha256": null,
+      "prior": "975d6eab28bea170097e8643fc65c2c3a1e0c7d2ea343aaed80899663121c7f5",
+      "after": null
+    }
+  ],
+  "settings_restored": [
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved_ParitySolLiveNativeMode20261128\\SaveGames\\Save_Settings.sav",
+      "expected": "16dc774489517f8ac77c8ebb3956aa6cfa447843b9adb7c94bccb1ae701aed98",
+      "actual": "16dc774489517f8ac77c8ebb3956aa6cfa447843b9adb7c94bccb1ae701aed98"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved_ParitySolLiveNativeMode20261128\\Config\\Windows\\Input.ini",
+      "expected": "232763f377107635fba246c43102aec88dabea5f7323ea482c4f2aa375ee2aea",
+      "actual": "232763f377107635fba246c43102aec88dabea5f7323ea482c4f2aa375ee2aea"
+    },
+    {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved_ParitySolLiveNativeMode20261128\\Config\\Windows\\EnhancedInput.ini",
+      "expected": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "actual": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    }
+  ],
+  "protected": {
+    "SolAdrianTraceStart28": {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved_ParitySolLiveNativeMode20261128\\SaveGames\\SolAdrianTraceStart28 11, Playing Time 12.40.49 - Ragnarock - LOC_FN_ICElvenGardensAdrianDecaniusHouse, Level 1.sav",
+      "sha256": "ba6fc2ef7fe3299ed12ce22936311a5d7291ac5dd01fbf0dc3574d1053879bb1"
+    },
+    "Sol8SleepLevel2_29": {
+      "path": "C:\\Users\\Owner\\Documents\\My Games\\Oblivion Remastered\\Saved_ParitySolLiveNativeMode20261128\\SaveGames\\Sol8SleepLevel2_29 35, Playing Time 12.54.40 - Ragnarock - LOC_FN_ICWaterfrontAbandonedShack, Level 2.sav",
+      "sha256": "96869f684d5d2f9850a878ee4ed244b4447a4a4537d86ee2da6563bd8b2c329c"
+    }
+  },
+  "owner_settings_preserved_not_restored": true
+}

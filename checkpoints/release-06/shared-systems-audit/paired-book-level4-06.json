@@ -1,0 +1,131 @@
+{
+  "retail": {
+    "role": "level4",
+    "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\sol-native\\book-crossing-20261129\\saves\\Sol8BooksLevel4_29 47, Playing Time 13.04.02 - Ragnarock - LOC_FN_ICWaterfrontAbandonedShack, Level 4.sav",
+    "sha256": "c79c8c8f5b665370df26df5875a764d739a3e4200fc98cb451d8ef7e16fe8cbf",
+    "legacy_sha256": "b95ff4e4c96a136292b0ef870baa9d0a5fbbc947ef26f37254bc7564b38e1006",
+    "player_level": 4,
+    "location_key": "LOC_FN_ICWaterfrontAbandonedShack",
+    "attributes": {
+      "Strength": 67,
+      "Intelligence": 52,
+      "Willpower": 40,
+      "Agility": 30,
+      "Speed": 30,
+      "Endurance": 67,
+      "Personality": 50,
+      "Luck": 50
+    },
+    "skill_ranks": {
+      "armorer": 31,
+      "athletics": 18,
+      "blade": 35,
+      "block": 34,
+      "blunt": 22,
+      "hand_to_hand": 15,
+      "heavy_armor": 48,
+      "alchemy": 7,
+      "alteration": 26,
+      "conjuration": 5,
+      "destruction": 28,
+      "illusion": 5,
+      "mysticism": 5,
+      "restoration": 17,
+      "acrobatics": 20,
+      "light_armor": 14,
+      "marksman": 12,
+      "mercantile": 15,
+      "security": 10,
+      "sneak": 12,
+      "speechcraft": 36
+    },
+    "armorer_rank": 31,
+    "player_base_flags": "0x1000027c"
+  },
+  "retail_gold": 0,
+  "retail_xp": 119.520263671875,
+  "candidate": {
+    "file": "C:\\Dev\\gp-qual-level4-06\\userdir\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+    "sha256": "f6e84dab7d906f5b7254ade86f1f72bb49a57c4e85816645a312ac518378e05e",
+    "cell": "Atlas:Oblivion.esm:0477C9",
+    "pose": {
+      "Rotation": [
+        0.2855302699527482,
+        0.17833289869209032,
+        -0.7986571385358024,
+        0.4988152135316158
+      ],
+      "Translation": [
+        -147.6923900136478,
+        -411.0173792966563,
+        98.0063661461515
+      ]
+    },
+    "skills": {
+      "armorer": 31,
+      "athletics": 18,
+      "blade": 35,
+      "block": 34,
+      "blunt": 22,
+      "hand_to_hand": 15,
+      "heavy_armor": 48,
+      "alchemy": 7,
+      "alteration": 26,
+      "conjuration": 5,
+      "destruction": 28,
+      "illusion": 5,
+      "mysticism": 5,
+      "restoration": 17,
+      "acrobatics": 20,
+      "light_armor": 14,
+      "marksman": 12,
+      "mercantile": 15,
+      "security": 10,
+      "sneak": 12,
+      "speechcraft": 36
+    },
+    "attributes": {
+      "Strength": 67,
+      "Intelligence": 52,
+      "Willpower": 40,
+      "Agility": 30,
+      "Speed": 30,
+      "Endurance": 67,
+      "Personality": 50,
+      "Luck": 50
+    },
+    "level": 4,
+    "xp": 119.520263671875,
+    "pending": false,
+    "gold": 0,
+    "lessons": 0,
+    "learned": [
+      "Oblivion.esm:024401",
+      "Oblivion.esm:024402",
+      "Oblivion.esm:024403",
+      "Oblivion.esm:024404",
+      "Oblivion.esm:024405"
+    ],
+    "inventory": [],
+    "removed": [],
+    "actors": [],
+    "stage": 0,
+    "done": [],
+    "journal": []
+  },
+  "exe_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "receipt_sha256": "5935f18c18c8c34cf61d6c4eff86939508b88817fa4d7fdf42440ebaa776ae34",
+  "all_checks": {
+    "both_separate_shipping_processes_succeeded": true,
+    "real_earned_source_loaded_without_reseed": true,
+    "five_known_book_bases_present_and_versioned": true,
+    "normal_travel_menu_and_sourced_door_were_used": true,
+    "level4_earned_pool_and_pending_state_match": true,
+    "all_eight_attributes_follow_the_recorded_12_point_allocation": true,
+    "all_21_skill_ranks_unchanged": true,
+    "fresh_title_load_slot2_restores_level4_state": true,
+    "no_pending_repeat_sleep_keeps_progression_and_five_keys": true,
+    "slot1_source_bytes_preserved": true,
+    "slot2_written_once_and_unchanged_by_fresh_load": true
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "schema": 1,
+  "purpose": "packaged isolated candidate gameplay path; write then a distinct fresh process reloads through the ordinary menu, plus independent control profile for transaction rejection, cancellation, and legacy pending migration",
+  "exe": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+  "exe_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "profile": "C:\\Dev\\gp-qual-training06\\profile-case8-shared-save",
+  "timing_mode": "-usefixedtimestep -fps=60 -benchmark; the world approach uses one normal PlayerController W press/release around timer-based observation",
+  "phases": [
+    {
+      "phase": "training-world-write",
+      "args": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-NoSteam",
+        "-usefixedtimestep",
+        "-fps=60",
+        "-benchmark",
+        "-UserDir=C:\\Dev\\gp-qual-training06\\profile-case8-shared-save",
+        "-AbsLog=C:\\Dev\\gp-qual-training06\\training-world-write.log",
+        "-ParityScenario=training-world-write",
+        "-ParityReport=C:\\Dev\\gp-qual-training06\\training-world-write.json"
+      ],
+      "pid": 29116,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 1.885,
+      "crash_reports": [],
+      "log_exists": false,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "progress_path": "C:\\Dev\\gp-qual-training06\\training-world-write.json.progress.txt",
+      "progress_sha256": "53efe5d4052a2945f40de69ee705b27a9b32c77a3a6714baca526d68a3049dbe",
+      "progress_text": "utc=2026-11-29T12:05:28.066Z schema=1 phase=training-world-write event=scenario_entered cell=0002C1C1 page=0 position_ue_cm=X=-37.456 Y=-751.165 Z=-212.116\nutc=2026-11-29T12:05:28.066Z schema=1 phase=training-world-write event=before_normal_menu_atlas_travel cell=0002C1C1 page=0 position_ue_cm=X=-37.456 Y=-751.165 Z=-212.116\nutc=2026-11-29T12:05:28.101Z schema=1 phase=training-world-write event=after_normal_menu_atlas_travel cell=0002C1C1 page=6 position_ue_cm=X=-37.456 Y=-751.165 Z=-212.116\nutc=2026-11-29T12:05:28.101Z schema=1 phase=training-world-write event=before_normal_atlas_confirm cell=0002C1C1 page=6 position_ue_cm=X=-37.456 Y=-751.165 Z=-212.116\nutc=2026-11-29T12:05:28.233Z schema=1 phase=training-world-write event=after_normal_atlas_confirm cell=Atlas:Oblivion.esm:01BD20 page=0 position_ue_cm=X=143.176 Y=-146.224 Z=-12.309\nutc=2026-11-29T12:05:28.237Z schema=1 phase=training-world-write event=stage_1_callback_entered cell=Atlas:Oblivion.esm:01BD20 page=0 position_ue_cm=X=0.000 Y=0.000 Z=-12.812\nutc=2026-11-29T12:05:28.237Z schema=1 phase=training-world-write event=before_normal_public_door_use cell=Atlas:Oblivion.esm:01BD20 page=0 position_ue_cm=X=0.000 Y=0.000 Z=-12.812\nutc=2026-11-29T12:05:28.674Z schema=1 phase=training-world-write event=after_normal_public_door_use cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-168.504 Y=21.186 Z=53.957\nutc=2026-11-29T12:05:28.677Z schema=1 phase=training-world-write event=stage_2_callback_entered cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-168.502 Y=21.191 Z=56.637\nutc=2026-11-29T12:05:28.677Z schema=1 phase=training-world-write event=before_normal_w_key_down cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-168.502 Y=21.191 Z=56.637\nutc=2026-11-29T12:05:28.678Z schema=1 phase=training-world-write event=after_normal_w_key_down cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-168.502 Y=21.191 Z=56.637\nutc=2026-11-29T12:05:28.678Z schema=1 phase=training-world-write event=before_normal_character_movement cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-168.502 Y=21.191 Z=56.637\nutc=2026-11-29T12:05:28.683Z schema=1 phase=training-world-write event=before_movement_timer_clear cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-491.031 Y=548.481 Z=56.369\nutc=2026-11-29T12:05:28.684Z schema=1 phase=training-world-write event=before_normal_w_key_up cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-491.031 Y=548.481 Z=56.369\nutc=2026-11-29T12:05:28.684Z schema=1 phase=training-world-write event=after_normal_w_key_up cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-491.031 Y=548.481 Z=56.369\nutc=2026-11-29T12:05:28.684Z schema=1 phase=training-world-write event=after_movement_timer_clear cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-491.031 Y=548.481 Z=56.369\nutc=2026-11-29T12:05:28.684Z schema=1 phase=training-world-write event=normal_character_movement_stop_condition cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-491.031 Y=548.481 Z=56.369\nutc=2026-11-29T12:05:28.686Z schema=1 phase=training-world-write event=stage_3_callback_entered cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:28.686Z schema=1 phase=training-world-write event=before_normal_rohssan_talk_use cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:28.686Z schema=1 phase=training-world-write event=after_normal_rohssan_talk_use cell=Atlas:Oblivion.esm:02C170 page=10 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:28.686Z schema=1 phase=training-world-write event=before_normal_training_confirm cell=Atlas:Oblivion.esm:02C170 page=11 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:28.686Z schema=1 phase=training-world-write event=after_normal_training_confirm cell=Atlas:Oblivion.esm:02C170 page=11 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:28.686Z schema=1 phase=training-world-write event=before_ordinary_save_confirm cell=Atlas:Oblivion.esm:02C170 page=2 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:28.693Z schema=1 phase=training-world-write event=after_ordinary_save_confirm cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:28.693Z schema=1 phase=training-world-write event=finish_before_report_write cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:28.694Z schema=1 phase=training-world-write event=finish_after_stage_timer_clear cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:28.694Z schema=1 phase=training-world-write event=finish_after_movement_timer_clear cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:28.695Z schema=1 phase=training-world-write event=finish_report_written cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\n",
+      "report_sha256": "4c681d7a3cd4a9b47178d162df43e08c7a1bae38fa269a13be9d9dace44d8a56",
+      "receipt": {
+        "schema": "case8-sourced-market-training-v1",
+        "phase": "training-world-write",
+        "candidate_claim": "candidate-only sourced remaster room/landscape and exact Rohssan placement; normal menu, portal, aim/use, walk, transaction, save and fresh-process load paths",
+        "retail_source_boundary": "The 30-to-31 Armorer lesson and 303-to-3 gold change are seeded from the typed stock fixture; this runtime does not read or modify retail saves.",
+        "fixture_key_used": "baseline",
+        "stock_fixture_save": "Sol8PreLesson29",
+        "stock_fixture_save_sha256": "306b2b044076eede4b0395b630350f9b62c0bc41461f50262564a3264a27ef66",
+        "staged_stock_pose_source": "Sol8PublicDoor29 typed PlayerRef; exact cell origin is the converted saved UE position; yaw is TES saved yaw converted by the existing Atlas contract",
+        "door_use_returned_true": true,
+        "cell_after_door_use_attempt": "Atlas:Oblivion.esm:02C170",
+        "world_last_load_success_after_door_use": true,
+        "exact_trainer_target_after_door_use": true,
+        "checks": {
+          "source_offer_and_fixtures_loaded": true,
+          "baseline_attributes_match_typed_stock_save": true,
+          "normal_menu_opens_market_atlas_destination": true,
+          "normal_atlas_travel_loads_geographic_market_cell": true,
+          "market_saved_player_pose_grounded_on_source_heightmap": true,
+          "market_player_position_is_finite": true,
+          "exact_source_market_door_target_loaded": true,
+          "market_door_target_position_is_finite": true,
+          "normal_aim_selects_public_market_door": true,
+          "normal_use_enters_a_fighting_chance": true,
+          "exact_placed_rohssan_talk_target_loaded": true,
+          "trainer_target_position_is_finite": true,
+          "normal_player_controller_w_key_down_dispatched": true,
+          "normal_player_controller_w_key_up_dispatched": true,
+          "trainer_approach_positions_are_finite": true,
+          "normal_character_movement_reaches_trainer": true,
+          "trainer_approach_settled_on_source_room_collision": true,
+          "normal_aim_selects_placed_rohssan": true,
+          "normal_use_opens_talk_conversation": true,
+          "conversation_train_choice_opens_training": true,
+          "stock_fixture_30_quote300_enabled": true,
+          "normal_training_confirm_matches_observed_31_3_1": true,
+          "training_awards_source_backed_xp_and_derives_pending": true,
+          "purchase_mutates_only_observed_training_fields": true,
+          "next_rank_quote310_disabled_at_3_gold": true,
+          "ordinary_save_menu_and_slot_opened": true,
+          "ordinary_save_persists_shop_cell_and_purchase": true,
+          "saved_preview_names_shop_cell_and_level": true
+        },
+        "observations": {
+          "staged_market_player_local_ue_cm": [
+            0,
+            0,
+            0
+          ],
+          "seeded_before_world_route": {
+            "level": 1,
+            "armorer_rank": 30,
+            "gold": 303,
+            "training_schema": 1,
+            "training_level": 1,
+            "lessons_used_this_level": 0,
+            "progression_schema": 1,
+            "leveling_experience_pool": 4937.4248046875,
+            "legacy_pending_level_awards": 0,
+            "level_up_pending": true,
+            "cell": "Atlas:Oblivion.esm:01BD20",
+            "attributes": {
+              "Strength": 55,
+              "Intelligence": 40,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 55,
+              "Personality": 50,
+              "Luck": 50
+            }
+          },
+          "market_player_after_settle_ue_cm": [
+            0,
+            0,
+            -12.812105178833008
+          ],
+          "cell_after_door_use": "Atlas:Oblivion.esm:02C170",
+          "shop_entry_player_ue_cm": [
+            -168.50372634887697,
+            21.185967006683356,
+            53.95696526646613
+          ],
+          "trainer_target_ue_cm": [
+            -561.1931436538696,
+            663.1852611923217,
+            53.56701454281806
+          ],
+          "walk_direction_unit": [
+            -0.5217994079172876,
+            0.8530682140937899,
+            0
+          ],
+          "walk_actor_forward_unit": [
+            -0.521799407917287,
+            0.85306821409379,
+            0
+          ],
+          "walk_controller_forward_unit": [
+            -0.5217994079172871,
+            0.8530682140937902,
+            0
+          ],
+          "walk_controller_forward_dot_target": 1,
+          "walk_input_ignored_before_start": false,
+          "walk_controller_present": true,
+          "walk_controller_class": "/Script/Engine.PlayerController",
+          "walk_movement_component_active": true,
+          "walk_movement_component_tick_enabled": true,
+          "door_arrival_collision_diagnostic": {
+            "capsule_radius_cm": 30,
+            "capsule_half_height_cm": 90,
+            "initial_capsule_overlaps": [],
+            "forward_capsule_sweep_blocked": false,
+            "forward_sweep_distance_cm": 1000,
+            "forward_sweep_hit_normal": [
+              0,
+              0,
+              0
+            ],
+            "forward_sweep_component": "",
+            "forward_sweep_component_tags": []
+          },
+          "normal_player_controller_w_key_down_dispatched": true,
+          "walk_sample_1_ue_cm": [
+            -169.6834855150553,
+            23.122356172909228,
+            56.63695733408044
+          ],
+          "walk_sample_1_velocity_cm_s": [
+            -35.442776511334316,
+            57.94392558192049,
+            0
+          ],
+          "walk_sample_1_last_input_vector": [
+            -0.521799407917287,
+            0.85306821409379,
+            0
+          ],
+          "walk_sample_1_actor_forward": [
+            -0.521799407917287,
+            0.85306821409379,
+            0
+          ],
+          "walk_input_probe_1": {
+            "move_input_ignored": false,
+            "last_input_before": [
+              -0.521799407917287,
+              0.85306821409379,
+              0
+            ]
+          },
+          "walk_sample_60_ue_cm": [
+            -356.34877849191486,
+            328.2937030486131,
+            56.493849134917944
+          ],
+          "walk_sample_60_velocity_cm_s": [
+            -212.65665116190985,
+            347.6635405661711,
+            0
+          ],
+          "walk_sample_60_last_input_vector": [
+            -0.521799407917287,
+            0.85306821409379,
+            0
+          ],
+          "walk_sample_60_actor_forward": [
+            -0.521799407917287,
+            0.85306821409379,
+            0
+          ],
+          "walk_input_probe_60": {
+            "move_input_ignored": false,
+            "last_input_before": [
+              -0.521799407917287,
+              0.85306821409379,
+              0
+            ]
+          },
+          "normal_player_controller_w_key_up_dispatched": true,
+          "walk_simulated_seconds": 1.6000000834465027,
+          "walk_observation_samples_during_held_input": 98,
+          "walk_grounded_samples": 98,
+          "walk_start_ue_cm": [
+            -168.502059569728,
+            21.190891886111505,
+            56.63695733408044
+          ],
+          "walk_end_ue_cm": [
+            -491.0313312520332,
+            548.480623557497,
+            56.36866440690146
+          ],
+          "walk_start_to_trainer_cm": 752.5709652518206,
+          "walk_end_to_trainer_cm": 134.49045712022786,
+          "after_purchase": {
+            "level": 1,
+            "armorer_rank": 31,
+            "gold": 3,
+            "training_schema": 1,
+            "training_level": 1,
+            "lessons_used_this_level": 1,
+            "progression_schema": 1,
+            "leveling_experience_pool": 5101.74169921875,
+            "legacy_pending_level_awards": 0,
+            "level_up_pending": true,
+            "cell": "Atlas:Oblivion.esm:02C170",
+            "attributes": {
+              "Strength": 55,
+              "Intelligence": 40,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 55,
+              "Personality": 50,
+              "Luck": 50
+            }
+          },
+          "saved_location_label": "A Fighting Chance",
+          "saved_location_key": "Atlas:Oblivion.esm:02C170",
+          "after_save": {
+            "level": 1,
+            "armorer_rank": 31,
+            "gold": 3,
+            "training_schema": 1,
+            "training_level": 1,
+            "lessons_used_this_level": 1,
+            "progression_schema": 1,
+            "leveling_experience_pool": 5101.74169921875,
+            "legacy_pending_level_awards": 0,
+            "level_up_pending": true,
+            "cell": "Atlas:Oblivion.esm:02C170",
+            "attributes": {
+              "Strength": 55,
+              "Intelligence": 40,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 55,
+              "Personality": 50,
+              "Luck": 50
+            }
+          }
+        },
+        "pass": true,
+        "check_count": 28,
+        "limits": "Sourced room static render meshes are used as candidate collision, not native cooked collision. The Market District exterior includes only one remaster heightmap component and exact door render parts; no buildings/streaming/foliage. The trainer is a visible non-colliding proxy box with exact placed identity, not a reconstructed NPC mesh/AI/schedule. Only the observed rank 30 and 31 quote points are implemented. The public exterior pose is a staged stock saved pose; no full city walk is claimed."
+      },
+      "missing_checks": [],
+      "false_checks": [],
+      "scenario_pass": true,
+      "report_check_count_matches": true
+    },
+    {
+      "phase": "training-world-read",
+      "args": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-NoSteam",
+        "-usefixedtimestep",
+        "-fps=60",
+        "-benchmark",
+        "-UserDir=C:\\Dev\\gp-qual-training06\\profile-case8-shared-save",
+        "-AbsLog=C:\\Dev\\gp-qual-training06\\training-world-read.log",
+        "-ParityScenario=training-world-read",
+        "-ParityReport=C:\\Dev\\gp-qual-training06\\training-world-read.json"
+      ],
+      "pid": 29188,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 1.651,
+      "crash_reports": [],
+      "log_exists": false,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "progress_path": "C:\\Dev\\gp-qual-training06\\training-world-read.json.progress.txt",
+      "progress_sha256": "584ebfe268fbe99c243506854cd68fd88b5db7f271e7f158869352d6c684d90f",
+      "progress_text": "utc=2026-11-29T12:05:29.723Z schema=1 phase=training-world-read event=scenario_entered cell=0002C1C1 page=0 position_ue_cm=X=-37.456 Y=-751.165 Z=-212.116\nutc=2026-11-29T12:05:29.724Z schema=1 phase=training-world-read event=before_normal_load_confirm_sequence cell=0002C1C1 page=3 position_ue_cm=X=-37.456 Y=-751.165 Z=-212.116\nutc=2026-11-29T12:05:30.196Z schema=1 phase=training-world-read event=after_normal_load_confirm_sequence cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:30.199Z schema=1 phase=training-world-read event=stage_4_callback_entered cell=Atlas:Oblivion.esm:02C170 page=0 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:30.200Z schema=1 phase=training-world-read event=finish_before_report_write cell=Atlas:Oblivion.esm:02C170 page=11 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:30.200Z schema=1 phase=training-world-read event=finish_after_stage_timer_clear cell=Atlas:Oblivion.esm:02C170 page=11 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:30.200Z schema=1 phase=training-world-read event=finish_after_movement_timer_clear cell=Atlas:Oblivion.esm:02C170 page=11 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\nutc=2026-11-29T12:05:30.201Z schema=1 phase=training-world-read event=finish_report_written cell=Atlas:Oblivion.esm:02C170 page=11 position_ue_cm=X=-524.786 Y=603.665 Z=56.369\n",
+      "report_sha256": "c748f22be6727fbbf0360b40bbca266ccbce315fab67a171f0e771dce46abd74",
+      "receipt": {
+        "schema": "case8-sourced-market-training-v1",
+        "phase": "training-world-read",
+        "candidate_claim": "candidate-only sourced remaster room/landscape and exact Rohssan placement; normal menu, portal, aim/use, walk, transaction, save and fresh-process load paths",
+        "retail_source_boundary": "The 30-to-31 Armorer lesson and 303-to-3 gold change are seeded from the typed stock fixture; this runtime does not read or modify retail saves.",
+        "fixture_key_used": "after_fresh_process_reload",
+        "stock_fixture_save": "Sol8ReloadLesson29",
+        "stock_fixture_save_sha256": "de9fdddff35366c5a5b5ff06fd63b6016541b23bb349c4eaec9af7b77252769b",
+        "checks": {
+          "source_offer_and_fixtures_loaded": true,
+          "normal_menu_load_confirms_slot1": true,
+          "fresh_load_reconstructs_exact_shop_cell": true,
+          "fresh_load_restores_observed_training_state": true,
+          "fresh_load_has_eligible_rest_without_reseeding": true,
+          "fresh_load_rebuilds_rohssan_target": true,
+          "fresh_load_restores_room_support": true,
+          "fresh_load_normal_aim_selects_rohssan": true,
+          "fresh_load_normal_talk_opens_conversation": true,
+          "fresh_load_reopens_only_observed_310_quote": true
+        },
+        "observations": {
+          "after_fresh_process_menu_load": {
+            "level": 1,
+            "armorer_rank": 31,
+            "gold": 3,
+            "training_schema": 1,
+            "training_level": 1,
+            "lessons_used_this_level": 1,
+            "progression_schema": 1,
+            "leveling_experience_pool": 5101.74169921875,
+            "legacy_pending_level_awards": 0,
+            "level_up_pending": true,
+            "cell": "Atlas:Oblivion.esm:02C170",
+            "attributes": {
+              "Strength": 55,
+              "Intelligence": 40,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 55,
+              "Personality": 50,
+              "Luck": 50
+            }
+          },
+          "final_after_reload_interaction": {
+            "level": 1,
+            "armorer_rank": 31,
+            "gold": 3,
+            "training_schema": 1,
+            "training_level": 1,
+            "lessons_used_this_level": 1,
+            "progression_schema": 1,
+            "leveling_experience_pool": 5101.74169921875,
+            "legacy_pending_level_awards": 0,
+            "level_up_pending": true,
+            "cell": "Atlas:Oblivion.esm:02C170",
+            "attributes": {
+              "Strength": 55,
+              "Intelligence": 40,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 55,
+              "Personality": 50,
+              "Luck": 50
+            }
+          }
+        },
+        "pass": true,
+        "check_count": 10,
+        "limits": "Sourced room static render meshes are used as candidate collision, not native cooked collision. The Market District exterior includes only one remaster heightmap component and exact door render parts; no buildings/streaming/foliage. The trainer is a visible non-colliding proxy box with exact placed identity, not a reconstructed NPC mesh/AI/schedule. Only the observed rank 30 and 31 quote points are implemented. The public exterior pose is a staged stock saved pose; no full city walk is claimed."
+      },
+      "missing_checks": [],
+      "false_checks": [],
+      "scenario_pass": true,
+      "report_check_count_matches": true
+    },
+    {
+      "phase": "training-controls",
+      "args": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-NoSteam",
+        "-usefixedtimestep",
+        "-fps=60",
+        "-benchmark",
+        "-UserDir=C:\\Dev\\gp-qual-training06\\profile-case8-controls",
+        "-AbsLog=C:\\Dev\\gp-qual-training06\\training-controls.log",
+        "-ParityScenario=training-controls",
+        "-ParityReport=C:\\Dev\\gp-qual-training06\\training-controls.json"
+      ],
+      "pid": 54384,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 1.634,
+      "crash_reports": [],
+      "log_exists": false,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report_sha256": "6273eddab725d657209302a2abf1ec3566761be6c987a530dab98f3ba7f4d903",
+      "receipt": {
+        "schema": "case8-training-candidate-v1",
+        "phase": "training-controls",
+        "source_scope": "training-controls only; transaction-state checks use an injected identity fixture; the normal source-placed trainer route is exercised separately by training-world-write/read",
+        "synthetic_target_fixture_scope": "training-controls phase only; test controls are not route acceptance",
+        "source_trainer_route_tested_in_this_phase": false,
+        "public_interaction_test_method": "This phase uses an injected fixture target for transaction controls. training-world-write/read exercises the loaded source trainer through menu travel, collision, aim, Talk, Train, save and fresh-process load.",
+        "checks": {
+          "synthetic_target_injection_confined_to_training_controls": true,
+          "source_offer_loaded": true,
+          "source_fixture_loaded": true,
+          "public_use_wrong_cell_rejected": true,
+          "public_use_wrong_ref_rejected": true,
+          "public_use_wrong_base_rejected": true,
+          "public_use_wrong_action_rejected": true,
+          "public_talk_then_train_exact_fixture_opened": true,
+          "baseline_rank30_enabled": true,
+          "modified_quote_data_invalid": true,
+          "modified_quote_purchase_rejected": true,
+          "modified_quote_no_mutation": true,
+          "set_equal_gold": true,
+          "strict_equal_gold_disables": true,
+          "equal_gold_purchase_rejected": true,
+          "equal_gold_no_mutation": true,
+          "set_underfunded": true,
+          "underfunded_rejected": true,
+          "underfunded_purchase_rejected": true,
+          "underfunded_no_mutation": true,
+          "set_unobserved_rank": true,
+          "unobserved_rank_fails_closed": true,
+          "unobserved_rank_purchase_rejected": true,
+          "unobserved_rank_no_mutation": true,
+          "reset_cancel_fixture": true,
+          "training_cancel_returns_without_award": true,
+          "set_full_limit": true,
+          "five_of_five_disables": true,
+          "set_skill_cap": true,
+          "skill_cap_disables": true,
+          "service_off_disables": true,
+          "reset_disabled_fixture": true,
+          "public_talk_then_train_opens_disabled_offer": true,
+          "disabled_training_confirm_rejected": true,
+          "disabled_training_confirm_no_mutation": true,
+          "reset_pending_fixture": true,
+          "purchase_preserves_unmeasured_pending_state": true,
+          "reset_legacy_pending_save_fixture": true,
+          "legacy_pending_only_slot_written": true,
+          "legacy_pending_only_slot_migrated": true,
+          "legacy_pending_training_preserves_earned_level": true,
+          "legacy_pending_reject_and_cancel_preserve_xp": true,
+          "reset_gold_fixture": true,
+          "gold_cannot_enter_uncounted_inventory": true,
+          "good_slot_written_before_conflict": true,
+          "gold_conflict_write_rejected_without_overwrite": true,
+          "legacy_schema_fixture_written": true,
+          "legacy_save_migrated": true,
+          "legacy_slot_preview_migrated": true,
+          "partial_legacy_fixture_written": true,
+          "partial_legacy_state_rejected": true,
+          "partial_legacy_load_no_mutation": true,
+          "legacy_gold_item_fixture_written": true,
+          "legacy_gold_stack_ambiguous_load_rejected": true,
+          "legacy_gold_stack_preview_rejected": true,
+          "legacy_gold_stack_load_no_mutation": true,
+          "new_game_sets_typed_ragnarock_attributes": true,
+          "custom_save_fixture_seeded": true,
+          "customized_attributes_saved": true,
+          "new_game_resets_to_observed_default": true,
+          "new_game_does_not_overwrite_custom_saved_attributes": true
+        },
+        "observations": {
+          "legacy_pending_cancel_debug": {
+            "rest_opened": true,
+            "empty_confirm_rejected": true,
+            "temporary_allocation_accepted": true,
+            "level": 1,
+            "pending": true,
+            "legacy_awards": 1,
+            "xp_before_cancel": 164.3167724609375,
+            "xp_after_cancel": 164.3167724609375,
+            "rest_open_after_cancel": false,
+            "allocations_after_cancel": 0
+          },
+          "after_controls": {
+            "level": 1,
+            "armorer_rank": 30,
+            "gold": 303,
+            "training_schema": 1,
+            "training_level": 1,
+            "lessons_used_this_level": 0,
+            "progression_schema": 1,
+            "leveling_experience_pool": 4937.4248046875,
+            "legacy_pending_level_awards": 0,
+            "level_up_pending": true,
+            "cell": "Atlas:Oblivion.esm:02C170",
+            "attributes": {
+              "Strength": 56,
+              "Intelligence": 40,
+              "Willpower": 40,
+              "Agility": 30,
+              "Speed": 30,
+              "Endurance": 55,
+              "Personality": 50,
+              "Luck": 50
+            }
+          }
+        },
+        "pass": true,
+        "check_count": 61,
+        "limits": "The candidate contains no Market District cell or placed Rohssan actor, so the injected target is not a normal walk-up route. Rank prices beyond 30/31, upstream availability, XP/pending level handoff, and level-reset parity are unresolved."
+      },
+      "missing_checks": [],
+      "false_checks": [],
+      "scenario_pass": true,
+      "report_check_count_matches": true
+    }
+  ],
+  "save_inventory_after_each_phase": {
+    "training-world-write": [
+      {
+        "path": "C:\\Dev\\gp-qual-training06\\profile-case8-shared-save\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+        "size": 5836,
+        "sha256": "b776109f20275f1663d297fdf435dc4efad94a67082996f33d5f8f07421d2156"
+      }
+    ],
+    "training-world-read": [
+      {
+        "path": "C:\\Dev\\gp-qual-training06\\profile-case8-shared-save\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+        "size": 5836,
+        "sha256": "b776109f20275f1663d297fdf435dc4efad94a67082996f33d5f8f07421d2156"
+      }
+    ],
+    "training-controls": [
+      {
+        "path": "C:\\Dev\\gp-qual-training06\\profile-case8-controls\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+        "size": 5420,
+        "sha256": "a4672abf0a4dfedeb34de6d98eed70434ee776930f46dec805eae2558b269cf8"
+      },
+      {
+        "path": "C:\\Dev\\gp-qual-training06\\profile-case8-controls\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+        "size": 5550,
+        "sha256": "7b066a54ee52912f919de571dad079d63357d0407aaf57a189ecf42b91f15ae5"
+      }
+    ]
+  }
+}

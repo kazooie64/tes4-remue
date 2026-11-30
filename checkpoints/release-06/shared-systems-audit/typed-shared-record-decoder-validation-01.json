@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "purpose": "Read-only validation of typed shared slot decoder after empty Unreal FString fix",
+  "run_output": "C:\\Dev\\gp-qual-negative04",
+  "shared_write_report_sha256": "aff5791f5e67113cd9ca532446e3e269fb2e971eb611fc994dc05f26723936e6",
+  "shared_read_report_sha256": "acd120385163f59b62c7ece66e887bc86e47a472e00116760e13ca32be64e89c",
+  "shared_write_report_passed": null,
+  "shared_read_report_passed": null,
+  "note": "This release04 run is a behavioral negative: the Orange and Una gameplay interactions failed. Decoder success is independent and is not a gameplay pass.",
+  "parser_source": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\inventory-and-actor-independent\\read_candidate_actor.py",
+  "parser_sha256": "ac9d759fe54415bd1738b7afa710c3f5713fc623fff61e3a88d301b37cfa59a0",
+  "slot_decoder": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\read_shared_slot.py",
+  "slot_decoder_sha256": "f41cabac371696a78356e204bdf035f76773e5c78930d2103c1cea159f5b75fc",
+  "runner": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\check_shared_end_to_end.py",
+  "runner_sha256": "f1b3e93bbb9f82ef7c9d12573bae866c1d08208500c5bdeaf2d6fe14573d70dc",
+  "inputs": {
+    "shared_write_slot_b": {
+      "path": "C:\\Dev\\gp-qual-negative04\\profile\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+      "sha256": "4ad5bbf3b027e8317b8ebb6e752431c584cadc5ad6a5a07a1127979dc95a84f9"
+    },
+    "unowned_item_positive": {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\theft-report-path-20261129\\runtime-candidate-02\\profiles\\unowned\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+      "sha256": "2087df902962e82671caba8bdb8b1ab8bef51f4f7bbe6a342c8f4e27688f2212"
+    },
+    "owned_item_control": {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\theft-report-path-20261129\\runtime-candidate-02\\profiles\\detected\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+      "sha256": "0c3a850f94ad95b6bcef1cdef3f234766c375e60fbc5e118a919b44607372a2a"
+    },
+    "typed_actor_fixture_control": {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\theft-report-path-20261129\\runtime-candidate-02\\profiles\\legacy-v1\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+      "sha256": "9b28faba415939e61fd3cce8d61a8d6b22031fcdf4b6379f7865f464d60191a7"
+    }
+  },
+  "decoded": {
+    "shared_write_slot_b": {
+      "sha256": "4ad5bbf3b027e8317b8ebb6e752431c584cadc5ad6a5a07a1127979dc95a84f9",
+      "attribute_count": 8,
+      "inventory": [],
+      "actors": [
+        {
+          "RefKey": "Oblivion.esm:00BC82",
+          "BaseKey": "Oblivion.esm:00A27B",
+          "Cell": "Oblivion.esm:0308D3",
+          "Transform": {
+            "Rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "Translation": [
+              83.91922359466552,
+              -1162.377596282959,
+              241.1211789226532
+            ],
+            "Scale3D": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Health": 86.0,
+          "bDead": {
+            "serialized_bool_flag": 0,
+            "payload_bytes": 0
+          },
+          "ActivePackageKey": ""
+        }
+      ]
+    },
+    "unowned_item_positive": {
+      "sha256": "2087df902962e82671caba8bdb8b1ab8bef51f4f7bbe6a342c8f4e27688f2212",
+      "attribute_count": 0,
+      "inventory": [
+        {
+          "RefKey": "DLCBattlehornCastle.esp:005A71",
+          "BaseKey": "Oblivion.esm:03365D",
+          "OwnerKey": "",
+          "DisplayName": "Apple"
+        }
+      ],
+      "actors": []
+    },
+    "owned_item_control": {
+      "sha256": "0c3a850f94ad95b6bcef1cdef3f234766c375e60fbc5e118a919b44607372a2a",
+      "attribute_count": 0,
+      "inventory": [
+        {
+          "RefKey": "0003EFE7",
+          "BaseKey": "00033668",
+          "OwnerKey": "Oblivion.esm:00016057",
+          "DisplayName": "Cheese Wedge"
+        }
+      ],
+      "actors": []
+    },
+    "typed_actor_fixture_control": {
+      "sha256": "9b28faba415939e61fd3cce8d61a8d6b22031fcdf4b6379f7865f464d60191a7",
+      "attribute_count": 1,
+      "inventory": [
+        {
+          "RefKey": "fixture:carried-wedge",
+          "BaseKey": "00033668",
+          "OwnerKey": "",
+          "DisplayName": "Cheese Wedge"
+        },
+        {
+          "RefKey": "0003EFE7",
+          "BaseKey": "00033668",
+          "OwnerKey": "Oblivion.esm:00016057",
+          "DisplayName": "Cheese Wedge"
+        },
+        {
+          "RefKey": "Oblivion.esm:0564EE",
+          "BaseKey": "Oblivion.esm:03365D",
+          "OwnerKey": "Oblivion.esm:000007",
+          "DisplayName": "Apple"
+        }
+      ],
+      "actors": [
+        {
+          "RefKey": "fixture:witness",
+          "BaseKey": "",
+          "Cell": "Oblivion.esm:0560A4",
+          "Transform": {
+            "Rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "Translation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Scale3D": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Health": 0.0,
+          "bDead": {
+            "serialized_bool_flag": 16,
+            "payload_bytes": 0
+          },
+          "ActivePackageKey": ""
+        }
+      ]
+    }
+  },
+  "Q_report_saved_ulfgar": {
+    "ref": "Oblivion.esm:00BC82",
+    "base": "Oblivion.esm:00A27B",
+    "cell": "Oblivion.esm:0308D3",
+    "transform": {
+      "location": [
+        83.91922359466552,
+        -1162.377596282959,
+        241.1211789226532
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "health": 86,
+    "dead": false,
+    "active_package": ""
+  },
+  "typed_decoder_ulfgar_matches_Q_report": true,
+  "controls": {
+    "source_A_matches_paired_hash": true,
+    "source_B_matches_paired_hash": true,
+    "unowned_typed_item_blank_owner": true,
+    "owned_typed_item_owner_retained": true,
+    "actor_false_boolean_flag_retained": true,
+    "fixture_true_boolean_flag_retained": true,
+    "empty_active_package_decoded": true,
+    "Q_shared_read_actor_record_matches_typed_decoder": true,
+    "same_B_bytes_after_write_and_read": true
+  },
+  "passed": true,
+  "repro_commands": [
+    "python \"C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\read_shared_slot.py\" \"C:\\Dev\\gp-qual-negative04\\profile\\Saved\\SaveGames\\OblivionParitySlot2.sav\"",
+    "python \"C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\read_shared_slot.py\" \"C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\theft-report-path-20261129\\runtime-candidate-02\\profiles\\unowned\\Saved\\SaveGames\\OblivionParitySlot1.sav\"",
+    "python \"C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\read_shared_slot.py\" \"C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\theft-report-path-20261129\\runtime-candidate-02\\profiles\\detected\\Saved\\SaveGames\\OblivionParitySlot1.sav\"",
+    "python \"C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\read_shared_slot.py\" \"C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\theft-report-path-20261129\\runtime-candidate-02\\profiles\\legacy-v1\\Saved\\SaveGames\\OblivionParitySlot2.sav\""
+  ]
+}

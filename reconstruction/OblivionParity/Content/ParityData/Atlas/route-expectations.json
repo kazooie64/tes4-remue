@@ -1,0 +1,181 @@
+{
+  "method": "independent raw plugin offset reread; conversion and runtime rebase calculations; not a running-game test",
+  "routes": [
+    {
+      "source_ref": "DLCBattlehornCastle.esp:0011A0",
+      "destination_ref": "DLCBattlehornCastle.esp:012EDE",
+      "source_cell": "DLCBattlehornCastle.esp:001197",
+      "destination_cell": "DLCBattlehornCastle.esp:00125B",
+      "destination_origin_cm": [
+        1303.716498184204,
+        495.33813720703125,
+        -155.72
+      ],
+      "arrival_world_cm": [
+        299.3976626014709,
+        129.6795118331909,
+        -45.72
+      ],
+      "expected_pawn_center_cm": [
+        -1004.3188355827331,
+        -365.6586253738403,
+        200.0
+      ],
+      "expected_yaw_degrees": 2.5044781608585254e-06
+    },
+    {
+      "source_ref": "DLCBattlehornCastle.esp:012EDE",
+      "destination_ref": "DLCBattlehornCastle.esp:0011A0",
+      "source_cell": "DLCBattlehornCastle.esp:00125B",
+      "destination_cell": "DLCBattlehornCastle.esp:001197",
+      "destination_origin_cm": [
+        3739.6387133789062,
+        409.85033203125,
+        -155.72
+      ],
+      "arrival_world_cm": [
+        3669.992731933594,
+        413.2102141571045,
+        -45.72
+      ],
+      "expected_pawn_center_cm": [
+        -69.64598144531237,
+        3.359882125854483,
+        200.0
+      ],
+      "expected_yaw_degrees": -179.99996152334313
+    },
+    {
+      "source_ref": "Oblivion.esm:003894",
+      "destination_ref": "Oblivion.esm:0362D4",
+      "source_cell": "Oblivion.esm:03041C",
+      "destination_cell": "Oblivion.esm:0353E3",
+      "destination_origin_cm": [
+        -0.48869110107421876,
+        -1807.9024383544922,
+        -294.8739407920838
+      ],
+      "arrival_world_cm": [
+        -91.44,
+        -1737.36,
+        -182.88
+      ],
+      "expected_pawn_center_cm": [
+        -90.95130889892577,
+        70.54243835449233,
+        201.99394079208378
+      ],
+      "expected_yaw_degrees": -179.99999567428898
+    },
+    {
+      "source_ref": "Oblivion.esm:0362D4",
+      "destination_ref": "Oblivion.esm:003894",
+      "source_cell": "Oblivion.esm:0353E3",
+      "destination_cell": "Oblivion.esm:03041C",
+      "destination_origin_cm": [
+        348.61720190048214,
+        -263.03650268554685,
+        -816.996845703125
+      ],
+      "arrival_world_cm": [
+        416.8678978729248,
+        -206.97312967300414,
+        -701.7775131225586
+      ],
+      "expected_pawn_center_cm": [
+        68.25069597244266,
+        56.06337301254271,
+        205.2193325805664
+      ],
+      "expected_yaw_degrees": -265.6898960954898
+    },
+    {
+      "source_ref": "Oblivion.esm:00505C",
+      "destination_ref": "Oblivion.esm:00517B",
+      "source_cell": "Oblivion.esm:003AAF",
+      "destination_cell": "Oblivion.esm:0302ED",
+      "destination_origin_cm": [
+        -1273.084792327881,
+        -1204.1820503997803,
+        -155.90371698379516
+      ],
+      "arrival_world_cm": [
+        -1220.9161452484132,
+        -1202.0890676879883,
+        -165.91871698379515
+      ],
+      "expected_pawn_center_cm": [
+        52.168647079467746,
+        2.0929827117920468,
+        79.98500000000001
+      ],
+      "expected_yaw_degrees": 2.5044781608585254e-06
+    },
+    {
+      "source_ref": "Oblivion.esm:00517B",
+      "destination_ref": "Oblivion.esm:00505C",
+      "source_cell": "Oblivion.esm:0302ED",
+      "destination_cell": "Oblivion.esm:003AAF",
+      "destination_origin_cm": [
+        1351.235516281128,
+        1130.5756130218506,
+        -434.02548347473146
+      ],
+      "arrival_world_cm": [
+        1283.667780075073,
+        1134.5524633026123,
+        -430.7656832885742
+      ],
+      "expected_pawn_center_cm": [
+        -67.56773620605486,
+        3.9768502807617097,
+        93.25980018615724
+      ],
+      "expected_yaw_degrees": -167.5901156882661
+    },
+    {
+      "source_ref": "Oblivion.esm:00967D",
+      "destination_ref": "Oblivion.esm:035DB6",
+      "source_cell": "Oblivion.esm:035DB0",
+      "destination_cell": "Oblivion.esm:0308D3",
+      "destination_origin_cm": [
+        114.26025678634643,
+        784.4759246063232,
+        -209.59519625663756
+      ],
+      "arrival_world_cm": [
+        -204.00594886779785,
+        -272.6421300315857,
+        33.66244746208191
+      ],
+      "expected_pawn_center_cm": [
+        -318.2662056541443,
+        -1057.118054637909,
+        333.25764371871946
+      ],
+      "expected_yaw_degrees": 86.99999468018999
+    },
+    {
+      "source_ref": "Oblivion.esm:035DB6",
+      "destination_ref": "Oblivion.esm:00967D",
+      "source_cell": "Oblivion.esm:0308D3",
+      "destination_cell": "Oblivion.esm:035DB0",
+      "destination_origin_cm": [
+        9.583024483323097,
+        580.4757312011718,
+        -421.0243511772156
+      ],
+      "arrival_world_cm": [
+        7.866290153861046,
+        505.0263249206543,
+        -419.18647727966305
+      ],
+      "expected_pawn_center_cm": [
+        -1.7167343294620512,
+        -75.44940628051751,
+        91.83787389755253
+      ],
+      "expected_yaw_degrees": -90.65339692017946
+    }
+  ]
+}

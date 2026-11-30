@@ -1,0 +1,56 @@
+{
+	"schema": 1,
+	"phase": "actor-seed",
+	"engine": "5.9.0-60738873+++UE5+Release-5.9",
+	"save_dir": "C:/Dev/gp-qual-actor06/profile/Saved/",
+	"source_ref": "Oblivion.esm:00BC82",
+	"source_base": "Oblivion.esm:00A27B",
+	"source_cell": "Oblivion.esm:0308D3",
+	"fresh_actor_present": true,
+	"fresh_actor_ref_key": "Oblivion.esm:00BC82",
+	"fresh_actor_base_key": "Oblivion.esm:00A27B",
+	"fresh_actor_cell_key": "Oblivion.esm:0308D3",
+	"fresh_actor_identity_kind": "sourced placed reference; diagnostic visual proxy",
+	"fresh_actor_class": "/Script/OblivionParity.ParityPlacedActor",
+	"fresh_actor_instance_unique_id": 38129,
+	"fresh_actor_diagnostic_health_field": 86,
+	"fresh_actor_diagnostic_dead_field": false,
+	"fresh_actor_live_world_cm": [
+		83.919223594665525,
+		-1162.3775962829591,
+		241.1211789226532
+	],
+	"fresh_actor_live_rotation_degrees": [
+		0,
+		0,
+		0
+	],
+	"fresh_health_matches_selected_retail_actor": true,
+	"live_actor_before_save_present": true,
+	"live_actor_before_save_ref_key": "Oblivion.esm:00BC82",
+	"live_actor_before_save_base_key": "Oblivion.esm:00A27B",
+	"live_actor_before_save_cell_key": "Oblivion.esm:0308D3",
+	"live_actor_before_save_identity_kind": "sourced placed reference; diagnostic visual proxy",
+	"live_actor_before_save_class": "/Script/OblivionParity.ParityPlacedActor",
+	"live_actor_before_save_instance_unique_id": 38129,
+	"live_actor_before_save_diagnostic_health_field": 63.5,
+	"live_actor_before_save_diagnostic_dead_field": false,
+	"live_actor_before_save_live_world_cm": [
+		100.91922359466552,
+		-1171.3775962829591,
+		245.1211789226532
+	],
+	"live_actor_before_save_live_rotation_degrees": [
+		0,
+		0,
+		0
+	],
+	"entered_supported_source_cell": true,
+	"source_identity_and_actual_actor_instance": true,
+	"source_placement_transform_matches": true,
+	"diagnostic_slot_a_saved": true,
+	"slot_a_values_are_diagnostic_only": true,
+	"retained_legacy_ref_and_rejected_wrong_base": true,
+	"passed": true,
+	"claim_boundary": "Fresh Ulfgar health uses the retail house observation. Subsequent trial changes to health, death state and pose exercise save restoration."
+}

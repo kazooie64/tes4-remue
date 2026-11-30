@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "build": 19115871,
+  "cell": "Oblivion.esm:029571",
+  "cell_editor_id": "WarehouseBooks",
+  "source_plan_sha256": "868db50cbaeb38290be1d4816aa65095843cc1bea847444cfd476830634884e4",
+  "source_census_sha256": "b43d760028032be6f0488b6e6331d669f8b0453b2747a88bbc292a64d0ed4451",
+  "verified_plugins": {
+    "AltarESPMain.esp": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+    "Oblivion.esm": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70"
+  },
+  "architecture": {
+    "mesh": "warehousebooks.bin",
+    "mesh_sha256": "eaa761ac41b646d2ccb071270b7ec6bd7b7f50b98a87b19a492c0b614e047b6e",
+    "receipt_sha256": "6cb6eb6a1ca0a13d1148e54a097bfe8ca067416c67181953b6c8f166caf61736",
+    "limits": [
+      "Original legacy NIF architecture; remastered cooked geometry is not recovered.",
+      "Triangle collision is generated from visible render geometry, not authored Havok.",
+      "Textures and shader materials are omitted.",
+      "Only unconditional selected references with source BSA and supported transforms are included; props do not have runtime collision."
+    ]
+  },
+  "books": [
+    {
+      "ref": "Oblivion.esm:02963A",
+      "base": "Oblivion.esm:024401",
+      "name": "Book",
+      "name_source": "generic BOOK record label; localized FULL key has no resolved text in the available source set",
+      "record_type": "BOOK",
+      "source_edid": "SKLxHeavyArmor1",
+      "source_full_key": "LOC_FN_SKLxHeavyArmor1",
+      "source_description_key": "LOC_BK_SKLxHeavyArmor1",
+      "book_skill_index": 6,
+      "book_data_hex": "0006190000000000803f",
+      "xyz": [
+        242.79391479492188,
+        -297.81982421875,
+        3.256103515625
+      ],
+      "mesh": "item-02963A.bin",
+      "source_plugin": "AltarESPMain.esp",
+      "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "source_base_record_offset": 2954033,
+      "source_reference_plugin": "Oblivion.esm",
+      "source_reference_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "source_reference_record_offset": 35402652,
+      "source_nif_path": "meshes/clutter/books/octavo01.nif",
+      "source_nif_sha256": "449d7b05983467445ca82eec63da3bb7af04b5710ed6ab85ab6e7e1fa47c2171",
+      "render_mesh_sha256": "275cc35c0304857b6066189f1b8a0322eec2c8429b7fd2501103de5589677ed8"
+    },
+    {
+      "ref": "Oblivion.esm:02963B",
+      "base": "Oblivion.esm:024402",
+      "name": "Book",
+      "name_source": "generic BOOK record label; localized FULL key has no resolved text in the available source set",
+      "record_type": "BOOK",
+      "source_edid": "SKLxHeavyArmor2",
+      "source_full_key": "LOC_FN_SKLxHeavyArmor2",
+      "source_description_key": "LOC_BK_SKLxHeavyArmor2",
+      "book_skill_index": 6,
+      "book_data_hex": "0006640000000000803f",
+      "xyz": [
+        265.64605712890625,
+        -293.80767822265625,
+        3.256101608276367
+      ],
+      "mesh": "item-02963B.bin",
+      "source_plugin": "AltarESPMain.esp",
+      "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "source_base_record_offset": 2954274,
+      "source_reference_plugin": "Oblivion.esm",
+      "source_reference_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "source_reference_record_offset": 35402592,
+      "source_nif_path": "meshes/clutter/books/folio04.nif",
+      "source_nif_sha256": "000881d8e207b02dd8c13eaf6ca4ccdaaa1a822d40485ad16f074cfa734d886e",
+      "render_mesh_sha256": "b8e3ca302c6088448cb3b1d982c1d62165fa358d912ae747a80bcb43ecb0a3da"
+    },
+    {
+      "ref": "Oblivion.esm:02963C",
+      "base": "Oblivion.esm:024403",
+      "name": "Book",
+      "name_source": "generic BOOK record label; localized FULL key has no resolved text in the available source set",
+      "record_type": "BOOK",
+      "source_edid": "SKLxHeavyArmor3",
+      "source_full_key": "LOC_FN_SKLxHeavyArmor3",
+      "source_description_key": "LOC_BK_SKLxHeavyArmor3",
+      "book_skill_index": 6,
+      "book_data_hex": "0006190000000000803f",
+      "xyz": [
+        289.4763488769531,
+        -297.5212707519531,
+        3.2560997009277344
+      ],
+      "mesh": "item-02963C.bin",
+      "source_plugin": "AltarESPMain.esp",
+      "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "source_base_record_offset": 2954697,
+      "source_reference_plugin": "Oblivion.esm",
+      "source_reference_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "source_reference_record_offset": 35402532,
+      "source_nif_path": "meshes/clutter/books/octavo03.nif",
+      "source_nif_sha256": "09bc7c67dec0bf42505137314fbb403645388c44dc0a2c2c01b4b6c123cc2985",
+      "render_mesh_sha256": "571b41e29b3998df944112aa5325726d29769d4cd7bf1a8ab314ccf7b21bf711"
+    },
+    {
+      "ref": "Oblivion.esm:02963D",
+      "base": "Oblivion.esm:024404",
+      "name": "Book",
+      "name_source": "generic BOOK record label; localized FULL key has no resolved text in the available source set",
+      "record_type": "BOOK",
+      "source_edid": "SKLxHeavyArmor4",
+      "source_full_key": "LOC_FN_SKLxHeavyArmor4",
+      "source_description_key": "LOC_BK_SKLxHeavyArmor4",
+      "book_skill_index": 6,
+      "book_data_hex": "0006190000000000803f",
+      "xyz": [
+        313.6224060058594,
+        -296.6376953125,
+        3.256101608276367
+      ],
+      "mesh": "item-02963D.bin",
+      "source_plugin": "AltarESPMain.esp",
+      "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "source_base_record_offset": 2955195,
+      "source_reference_plugin": "Oblivion.esm",
+      "source_reference_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "source_reference_record_offset": 35402472,
+      "source_nif_path": "meshes/clutter/books/octavo04.nif",
+      "source_nif_sha256": "b560f0c09b2be550f2ee20b93558963acb50bb9e852be72cc49a78a4f662dfa0",
+      "render_mesh_sha256": "36e9cf079d73a409fd67b02c4082ecaf12436f8f8e3f188374ce8e09cb5da7ec"
+    },
+    {
+      "ref": "Oblivion.esm:02963E",
+      "base": "Oblivion.esm:024405",
+      "name": "Book",
+      "name_source": "generic BOOK record label; localized FULL key has no resolved text in the available source set",
+      "record_type": "BOOK",
+      "source_edid": "SKLxHeavyArmor5",
+      "source_full_key": "LOC_FN_SKLxHeavyArmor5",
+      "source_description_key": "LOC_BK_SKLxHeavyArmor5",
+      "book_skill_index": 6,
+      "book_data_hex": "0006190000000000803f",
+      "xyz": [
+        341.27288818359375,
+        -297.2415771484375,
+        3.256103515625
+      ],
+      "mesh": "item-02963E.bin",
+      "source_plugin": "AltarESPMain.esp",
+      "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "source_base_record_offset": 2955436,
+      "source_reference_plugin": "Oblivion.esm",
+      "source_reference_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+      "source_reference_record_offset": 35402412,
+      "source_nif_path": "meshes/clutter/books/octavo02.nif",
+      "source_nif_sha256": "abf39c0b356aa9658ab753ea19c666e187cdc00bb644e2dca01b35fcd0df94d3",
+      "render_mesh_sha256": "d10a1d6adab6e46004418f969a491eb90cfbb8d1e7544ad7aba037eae72e353e"
+    }
+  ],
+  "book_render_assets": [
+    {
+      "ref": "Oblivion.esm:02963A",
+      "base": "Oblivion.esm:024401",
+      "source_nif_path": "meshes/clutter/books/octavo01.nif",
+      "source_nif_sha256": "449d7b05983467445ca82eec63da3bb7af04b5710ed6ab85ab6e7e1fa47c2171",
+      "render_mesh": "item-02963A.bin",
+      "render_mesh_sha256": "275cc35c0304857b6066189f1b8a0322eec2c8429b7fd2501103de5589677ed8"
+    },
+    {
+      "ref": "Oblivion.esm:02963B",
+      "base": "Oblivion.esm:024402",
+      "source_nif_path": "meshes/clutter/books/folio04.nif",
+      "source_nif_sha256": "000881d8e207b02dd8c13eaf6ca4ccdaaa1a822d40485ad16f074cfa734d886e",
+      "render_mesh": "item-02963B.bin",
+      "render_mesh_sha256": "b8e3ca302c6088448cb3b1d982c1d62165fa358d912ae747a80bcb43ecb0a3da"
+    },
+    {
+      "ref": "Oblivion.esm:02963C",
+      "base": "Oblivion.esm:024403",
+      "source_nif_path": "meshes/clutter/books/octavo03.nif",
+      "source_nif_sha256": "09bc7c67dec0bf42505137314fbb403645388c44dc0a2c2c01b4b6c123cc2985",
+      "render_mesh": "item-02963C.bin",
+      "render_mesh_sha256": "571b41e29b3998df944112aa5325726d29769d4cd7bf1a8ab314ccf7b21bf711"
+    },
+    {
+      "ref": "Oblivion.esm:02963D",
+      "base": "Oblivion.esm:024404",
+      "source_nif_path": "meshes/clutter/books/octavo04.nif",
+      "source_nif_sha256": "b560f0c09b2be550f2ee20b93558963acb50bb9e852be72cc49a78a4f662dfa0",
+      "render_mesh": "item-02963D.bin",
+      "render_mesh_sha256": "36e9cf079d73a409fd67b02c4082ecaf12436f8f8e3f188374ce8e09cb5da7ec"
+    },
+    {
+      "ref": "Oblivion.esm:02963E",
+      "base": "Oblivion.esm:024405",
+      "source_nif_path": "meshes/clutter/books/octavo02.nif",
+      "source_nif_sha256": "abf39c0b356aa9658ab753ea19c666e187cdc00bb644e2dca01b35fcd0df94d3",
+      "render_mesh": "item-02963E.bin",
+      "render_mesh_sha256": "d10a1d6adab6e46004418f969a491eb90cfbb8d1e7544ad7aba037eae72e353e"
+    }
+  ],
+  "interaction_scope": "Candidate targets use the source BOOK DATA skill index and award only on closing the ordinary Read page. The per-reference NIFs are exact legacy render assets; legacy mesh collision is not claimed as remastered Havok."
+}

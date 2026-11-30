@@ -1,0 +1,92 @@
+{
+  "cell": "Oblivion.esm:0308D3",
+  "label": "item-0096AC",
+  "origin_cm": [
+    114.26025678634643,
+    784.4759246063232,
+    -209.59519625663756
+  ],
+  "vertices": 236,
+  "triangles": 240,
+  "textured_triangles": 0,
+  "architecture_triangles": 0,
+  "prop_triangles": 240,
+  "diffuse_source": null,
+  "bounds_min": [
+    -28.452890396118164,
+    -579.1848754882812,
+    98.5679702758789
+  ],
+  "bounds_max": [
+    -16.932199478149414,
+    -567.5025024414062,
+    110.88047790527344
+  ],
+  "binary_sha256": "15a13e1e373d8b12d48a7b443a562c3da3b12691f9947acadb1162da0c8c38ac",
+  "placements": [
+    {
+      "ref": "Oblivion.esm:0096AC",
+      "base": "Oblivion.esm:07588E",
+      "signature": "INGR",
+      "editor_id": "Orange",
+      "record_offset": 31479407,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/orange01.nif",
+      "nif_sha256": "3b5b6ed996798dd4d3c7549e3f014d4aacd309676f7e11bdd690016a5d40d55a",
+      "glb_sha256": "c9e2909713d38e7362dd41d2e1fbbe5ec0194f7a02070b23d7c926c9c73a03e9",
+      "placement": {
+        "tes_position": [
+          60.1199951171875,
+          -147.25314331054688,
+          -74.28919219970703
+        ],
+        "tes_rotation": [
+          -1.4135116338729858,
+          -0.5230271816253662,
+          1.8428512811660767
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 0,
+          "index_count": 648,
+          "vertex_start": 0,
+          "vertex_count": 187
+        },
+        {
+          "section": 2,
+          "index_start": 648,
+          "index_count": 36,
+          "vertex_start": 187,
+          "vertex_count": 13
+        },
+        {
+          "section": 2,
+          "index_start": 684,
+          "index_count": 36,
+          "vertex_start": 200,
+          "vertex_count": 36
+        }
+      ],
+      "details": {
+        "meshes": 3,
+        "vertices": 236,
+        "triangles": 240,
+        "nodes": 5,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    }
+  ],
+  "skipped": [],
+  "limits": [
+    "Original legacy NIF architecture; remastered cooked geometry is not recovered.",
+    "Triangle collision is generated from visible render geometry, not authored Havok.",
+    "Textures and shader materials are omitted.",
+    "Only unconditional selected references with source BSA and supported transforms are included; props do not have runtime collision."
+  ]
+}

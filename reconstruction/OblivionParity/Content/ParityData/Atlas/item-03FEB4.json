@@ -1,0 +1,48 @@
+{
+  "cell": "Oblivion.esm:00C1F3",
+  "label": "item-03FEB4",
+  "ref": "Oblivion.esm:03FEB4",
+  "base": "Oblivion.esm:07588E",
+  "name": "Orange",
+  "source_plugin": "Oblivion.esm",
+  "source_record_offset": 16583558,
+  "source_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+  "nif_path": "meshes/clutter/orange01.nif",
+  "nif_sha256": "3b5b6ed996798dd4d3c7549e3f014d4aacd309676f7e11bdd690016a5d40d55a",
+  "glb_sha256": "c9e2909713d38e7362dd41d2e1fbbe5ec0194f7a02070b23d7c926c9c73a03e9",
+  "placement": {
+    "tes_position": [
+      -105.5399169921875,
+      -184.98655700683594,
+      495.4861145019531
+    ],
+    "tes_rotation": [
+      0.0,
+      0.7853981256484985,
+      0.0
+    ],
+    "scale": 1.0
+  },
+  "source_cell_origin_cm": [
+    -3.8586016845703126,
+    -642.1097598266601,
+    617.7218306732177
+  ],
+  "vertices": 236,
+  "triangles": 240,
+  "bounds_min": [
+    -148.5828857421875,
+    900.9239501953125,
+    88.49152374267578
+  ],
+  "bounds_max": [
+    -136.66493225097656,
+    912.934814453125,
+    100.53346252441406
+  ],
+  "binary_sha256": "ec98a2d7aa899b15abdbaecac411960433ae8cd6e715e56adcca7207b647e331",
+  "limitations": [
+    "Legacy source NIF render geometry; not the retail remaster cooked mesh or collision.",
+    "Props-only source mesh; player interaction uses the exact placed reference."
+  ]
+}

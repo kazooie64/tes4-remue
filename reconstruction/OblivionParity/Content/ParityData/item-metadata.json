@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "build": 19115871,
+  "source": "winning INGR records in records.sqlite, decoded DATA float as weight and first ENIT uint32 as value; installed plugin hashes checked",
+  "records_sqlite": "C:\\Dev\\reverse-games\\oblivion-research\\19115871\\legacy\\records.sqlite",
+  "records_sqlite_sha256": "3b7598ab3696fe68888a4204506e731d78b3f776e017174198f5feeecd516794",
+  "items": [
+    {
+      "base": "Oblivion.esm:023D89",
+      "signature": "INGR",
+      "editor_id": "Breadloaf",
+      "source_plugin": "AltarESPMain.esp",
+      "source_record_offset": 4002658,
+      "source_record_flags": "0x00000000",
+      "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "data_field_payload_offset": 139,
+      "data_field_bytes_hex": "0000003f",
+      "weight": 0.5,
+      "enit_field_payload_offset": 149,
+      "enit_field_bytes_hex": "0100000003000000",
+      "value": 1,
+      "used_by_refs": [
+        "Oblivion.esm:0A2030",
+        "Oblivion.esm:0A2031",
+        "Oblivion.esm:0A20A8",
+        "Oblivion.esm:0A20A9"
+      ]
+    },
+    {
+      "base": "Oblivion.esm:03365D",
+      "signature": "INGR",
+      "editor_id": "Apple",
+      "source_plugin": "AltarESPMain.esp",
+      "source_record_offset": 3958472,
+      "source_record_flags": "0x00000000",
+      "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "data_field_payload_offset": 179,
+      "data_field_bytes_hex": "cdcc4c3e",
+      "weight": 0.20000000298023224,
+      "enit_field_payload_offset": 189,
+      "enit_field_bytes_hex": "0100000003eed801",
+      "value": 1,
+      "used_by_refs": [
+        "Oblivion.esm:0564D0",
+        "Oblivion.esm:0564EE"
+      ]
+    },
+    {
+      "base": "Oblivion.esm:033668",
+      "signature": "INGR",
+      "editor_id": "CheeseWedge",
+      "source_plugin": "AltarESPMain.esp",
+      "source_record_offset": 3961303,
+      "source_record_flags": "0x00000000",
+      "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "data_field_payload_offset": 169,
+      "data_field_bytes_hex": "cdcc4c3e",
+      "weight": 0.20000000298023224,
+      "enit_field_payload_offset": 179,
+      "enit_field_bytes_hex": "0100000003000000",
+      "value": 1,
+      "used_by_refs": [
+        "0003EFE7",
+        "Oblivion.esm:053ED9",
+        "Oblivion.esm:08DFE0",
+        "Oblivion.esm:0A3958"
+      ]
+    },
+    {
+      "base": "Oblivion.esm:03369E",
+      "signature": "INGR",
+      "editor_id": "Tomato",
+      "source_plugin": "AltarESPMain.esp",
+      "source_record_offset": 3978170,
+      "source_record_flags": "0x00000000",
+      "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "data_field_payload_offset": 208,
+      "data_field_bytes_hex": "cdcc4c3e",
+      "weight": 0.20000000298023224,
+      "enit_field_payload_offset": 218,
+      "enit_field_bytes_hex": "0200000003ffff00",
+      "value": 2,
+      "used_by_refs": [
+        "Oblivion.esm:009672",
+        "Oblivion.esm:009673"
+      ]
+    },
+    {
+      "base": "Oblivion.esm:07588E",
+      "signature": "INGR",
+      "editor_id": "Orange",
+      "source_plugin": "AltarESPMain.esp",
+      "source_record_offset": 3976748,
+      "source_record_flags": "0x00000000",
+      "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+      "data_field_payload_offset": 183,
+      "data_field_bytes_hex": "cdcc4c3e",
+      "weight": 0.20000000298023224,
+      "enit_field_payload_offset": 193,
+      "enit_field_bytes_hex": "0200000003000000",
+      "value": 2,
+      "used_by_refs": [
+        "Oblivion.esm:0096AA",
+        "Oblivion.esm:0096AC"
+      ]
+    }
+  ]
+}

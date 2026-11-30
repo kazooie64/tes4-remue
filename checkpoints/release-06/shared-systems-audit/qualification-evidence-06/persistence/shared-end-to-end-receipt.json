@@ -1,0 +1,1457 @@
+{
+  "schema": 1,
+  "purpose": "independent shared-write/shared-read case qualification on authentic trainer/bed slots",
+  "exe": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+  "exe_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "trainer_output": "C:\\Dev\\gp-qual-bed06",
+  "trainer_producer_exe_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "trainer_pair_receipt": "C:\\Dev\\gp-qual-bed06\\paired-trainer-bed.json",
+  "trainer_pair_receipt_sha256": "52cd65c7c66035e491c2e261f23cdfe01b8c96abd0ad923e12b98a5608e8cdbb",
+  "stock_journal_receipt_sha256": "ede87675f37f21e24d2135cb69f5450ad9abc7b1286726f95258336e2375214f",
+  "stock_oranges_receipt_sha256": "4aa9211043f5db36e843cfeaa2816411a24f817f19ad2a305984548d639b5660",
+  "authentic_source_slots": {
+    "A": {
+      "path": "C:\\Dev\\gp-qual-bed06\\profile\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+      "sha256": "b776109f20275f1663d297fdf435dc4efad94a67082996f33d5f8f07421d2156"
+    },
+    "B": {
+      "path": "C:\\Dev\\gp-qual-bed06\\profile\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+      "sha256": "a53c4c1bf682f1082d5ee6d3ef8c3582ed6e0e400416bfc734a2f0d80665e763"
+    }
+  },
+  "output": "C:\\Dev\\gp-qual-independent06c",
+  "profile": "C:\\Dev\\gp-qual-independent06c\\profile",
+  "phases": {
+    "shared-write": {
+      "phase": "shared-write",
+      "args": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-NoSteam",
+        "-usefixedtimestep",
+        "-fps=60",
+        "-benchmark",
+        "-UserDir=C:\\Dev\\gp-qual-independent06c\\profile",
+        "-AbsLog=C:\\Dev\\gp-qual-independent06c\\shared-write.log",
+        "-ParityScenario=shared-write",
+        "-ParityReport=C:\\Dev\\gp-qual-independent06c\\shared-write.json"
+      ],
+      "profile": "C:\\Dev\\gp-qual-independent06c\\profile",
+      "pid": 33800,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 1.746,
+      "log_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report_sha256": "c4f58d299894ccd4dbf429bacd1839ab713bea5f16a830ce941bd02a09de792e",
+      "receipt": {
+        "schema": 1,
+        "phase": "shared-write",
+        "engine": "5.9.0-60738873+++UE5+Release-5.9",
+        "save_dir": "C:/Dev/gp-qual-independent06c/profile/Saved/",
+        "cell_id": "0002C1C1",
+        "visual_triangles": 245995,
+        "collision_components": 17,
+        "interaction_basis": "Packaged candidate normal title-load/save handlers, Atlas page travel, UCharacterMovementComponent movement input, normal Aim/Use, sourced placed references. No inventory or quest state is injected.",
+        "slot2_start_snapshot": {
+          "format_version": 1,
+          "player_cell": "Atlas:Oblivion.esm:0477C9",
+          "player_transform": {
+            "location": [
+              -147.6923900136478,
+              -411.0173792966563,
+              98.0063661461515
+            ],
+            "rotation": [
+              -39.34525580722692,
+              -116.02488791177673,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "level": 2,
+          "skill_schema_version": 1,
+          "training_state_schema_version": 1,
+          "player_gold": 3,
+          "training_level": 2,
+          "training_lessons_used_this_level": 0,
+          "progression_state_schema_version": 1,
+          "leveling_experience_pool": 3101.74169921875,
+          "legacy_pending_level_awards": 0,
+          "level_up_pending": true,
+          "rest_level_up_open": false,
+          "se38_stage": 0,
+          "se38_complete": false,
+          "museum_contributions": 0,
+          "museum_target": false,
+          "game_weekday": 0,
+          "game_minute_of_day": 782,
+          "game_clock_remainder_seconds": 48.5,
+          "schedule_reevaluation_count": 0,
+          "attributes": {
+            "Strength": 59,
+            "Intelligence": 44,
+            "Willpower": 40,
+            "Agility": 30,
+            "Speed": 30,
+            "Endurance": 59,
+            "Personality": 50,
+            "Luck": 50
+          },
+          "level_up_allocations": {},
+          "quest_stages": {},
+          "museum_items": {},
+          "skills": [
+            {
+              "key": "armorer",
+              "rank": 31
+            },
+            {
+              "key": "athletics",
+              "rank": 18
+            },
+            {
+              "key": "blade",
+              "rank": 35
+            },
+            {
+              "key": "block",
+              "rank": 34
+            },
+            {
+              "key": "blunt",
+              "rank": 22
+            },
+            {
+              "key": "hand_to_hand",
+              "rank": 15
+            },
+            {
+              "key": "heavy_armor",
+              "rank": 43
+            },
+            {
+              "key": "alchemy",
+              "rank": 7
+            },
+            {
+              "key": "alteration",
+              "rank": 26
+            },
+            {
+              "key": "conjuration",
+              "rank": 5
+            },
+            {
+              "key": "destruction",
+              "rank": 28
+            },
+            {
+              "key": "illusion",
+              "rank": 5
+            },
+            {
+              "key": "mysticism",
+              "rank": 5
+            },
+            {
+              "key": "restoration",
+              "rank": 17
+            },
+            {
+              "key": "acrobatics",
+              "rank": 20
+            },
+            {
+              "key": "light_armor",
+              "rank": 14
+            },
+            {
+              "key": "marksman",
+              "rank": 12
+            },
+            {
+              "key": "mercantile",
+              "rank": 15
+            },
+            {
+              "key": "security",
+              "rank": 10
+            },
+            {
+              "key": "sneak",
+              "rank": 12
+            },
+            {
+              "key": "speechcraft",
+              "rank": 36
+            }
+          ],
+          "inventory": [],
+          "npcs": [],
+          "collected_refs": [],
+          "se38_done": [],
+          "se38_journal": [],
+          "se38_journal_keys": []
+        },
+        "slot2_start_live_actor_location_cm": [
+          -147.6923900136478,
+          -411.0173792966563,
+          98.00636614615152
+        ],
+        "slot2_start_live_actor_rotation_degrees": [
+          0,
+          -116.02488791177673,
+          0
+        ],
+        "slot2_start_live_control_rotation_degrees": [
+          -39.34525580722692,
+          -116.02488791177673,
+          0
+        ],
+        "slot2_start_snapshot_player_location_cm": [
+          -147.6923900136478,
+          -411.0173792966563,
+          98.0063661461515
+        ],
+        "slot2_start_snapshot_player_rotation_degrees": [
+          -39.34525580722692,
+          -116.02488791177673,
+          0
+        ],
+        "slot2_start_live_minus_snapshot_location_cm": [
+          0,
+          0,
+          1.4210854715202004e-14
+        ],
+        "slot2_start_live_actor_yaw_error_degrees": 0,
+        "slot2_start_live_position_matches_snapshot": true,
+        "slot2_start_live_actor_yaw_matches_snapshot": true,
+        "slot2_start_live_pose_matches_snapshot": true,
+        "authentic_slot2_loaded_by_title_menu": true,
+        "authentic_post_bed_start_state_matches_receipt": true,
+        "float_entry_route": "Selected Bloated Float interior from the ordinary atlas. Spawn uses the 0355F0 arrival. The capsule follows original PGRD 01571B to the first orange.",
+        "atlas_menu_entered_real_bloated_float_cell": true,
+        "both_independent_unowned_same_base_source_refs_present": true,
+        "first_orange_walk_steps": 307,
+        "first_orange_walk_start": [
+          -523.6199138259888,
+          505.91037706375124,
+          213.63896400451665
+        ],
+        "first_orange_walk_end": [
+          209.25228663758168,
+          807.5711493174808,
+          88.60938560464146
+        ],
+        "first_orange_authored_path_node_positions": [
+          [
+            -523.6199138259888,
+            505.91037706375124,
+            213.63896400451665
+          ],
+          [
+            -352.1156986784626,
+            504.70374358660075,
+            95.46945561192636
+          ],
+          [
+            -255.6868166575427,
+            587.8991260458561,
+            88.85964214303257
+          ],
+          [
+            -77.30485578536839,
+            776.7933589568081,
+            88.60938560464146
+          ],
+          [
+            53.32192845062736,
+            782.5592171677052,
+            88.60938560464146
+          ],
+          [
+            209.25228663758168,
+            807.5711493174808,
+            88.60938560464146
+          ]
+        ],
+        "first_orange_path_source": "Oblivion.esm PGRD 01571B, held-out route for ref 03FEA3 in review/shared-systems-audit/actor-source-pathgrid-02.json",
+        "first_orange_prompt": "Take  Orange",
+        "first_orange_aimed_ref": "Oblivion.esm:03FEA3",
+        "first_orange_aimed_base": "Oblivion.esm:07588E",
+        "first_orange_inventory_owner": "",
+        "orange_stack_count_after_first_use": 1,
+        "walked_aimed_and_used_first_orange_normally": true,
+        "first_orange_ref_added_unowned_and_removed": true,
+        "same_base_second_ref_remained_after_first_pickup": true,
+        "left_and_returned_through_atlas_menu": true,
+        "picked_ref_stays_removed_after_return": true,
+        "held_out_same_base_ref_stays_present_after_return": true,
+        "museum_access_route": "Selected the museum interior from the ordinary atlas. The player starts at the 0451D4 arrival and follows the original PGRD 013143 toward Una.",
+        "una_walk_steps": 989,
+        "una_walk_start": [
+          -47.95207305908207,
+          1.862251882553096,
+          46.69283153533934
+        ],
+        "una_walk_end": [
+          -890.5050461739454,
+          70.25962523517603,
+          -677.2558357082806
+        ],
+        "una_authored_path_node_positions": [
+          [
+            -47.95207305908207,
+            1.862251882553096,
+            46.69283153533934
+          ],
+          [
+            -140.9849410033882,
+            -6.362200624940179,
+            48.65901758193968
+          ],
+          [
+            -522.0646693667401,
+            -83.78819189135831,
+            48.65901758193968
+          ],
+          [
+            -865.7477707042267,
+            -305.9631754767004,
+            48.65901758193968
+          ],
+          [
+            -1118.0935112372736,
+            -324.38726756613437,
+            48.65901758193968
+          ],
+          [
+            -1550.924455406256,
+            -337.05935578604397,
+            -181.86409705030258
+          ],
+          [
+            -1601.4623867885987,
+            51.93335905828071,
+            -372.84125727047547
+          ],
+          [
+            -1457.1864910858808,
+            96.93458941137635,
+            -382.13392752041443
+          ],
+          [
+            -1412.430697531732,
+            22.792513226052762,
+            -382.13392752041443
+          ],
+          [
+            -1296.087032614258,
+            -88.95828957064384,
+            -463.61629217495545
+          ],
+          [
+            -1145.038507303272,
+            -93.95707097130256,
+            -562.5736800991498
+          ],
+          [
+            -1068.4210338048038,
+            81.96872453995323,
+            -677.2558357082806
+          ],
+          [
+            -890.5050461739454,
+            70.25962523517603,
+            -677.2558357082806
+          ]
+        ],
+        "una_path_source": "Winning Oblivion.esm PGRD 013143, route from review/shared-systems-audit/actor-source-pathgrid-01.json; movement follows the authored stair nodes through both landings.",
+        "una_prompt": "Talk  Una Armina",
+        "entered_source_museum_cell": true,
+        "una_sourced_target_found": true,
+        "ordinary_una_talk_opens_named_conversation": true,
+        "ordinary_greeting_sets_stage10_without_tour_stage5": true,
+        "ulfgar_walk_steps": 202,
+        "ulfgar_walk_start": [
+          -318.2662056541443,
+          -1057.1180546379092,
+          333.25764371871946
+        ],
+        "ulfgar_walk_end": [
+          91.52001898913481,
+          -1115.2839178358754,
+          333.25764371871946
+        ],
+        "ulfgar_authored_path_node_positions": [
+          [
+            -325.64904615227067,
+            -1036.7648800577847,
+            333.25764371871946
+          ],
+          [
+            -220.8220400143363,
+            -964.4371555359679,
+            333.25764371871946
+          ],
+          [
+            -49.49140416901787,
+            -956.6291469194437,
+            333.25764371871946
+          ],
+          [
+            91.52001898913481,
+            -1115.2839178358754,
+            333.25764371871946
+          ]
+        ],
+        "ulfgar_path_source": "Winning Oblivion.esm PGRD 0308E3, route for ref 00BC82 from review/shared-systems-audit/actor-source-pathgrid-01.json.",
+        "ulfgar_prompt": "Talk  Ulfgar Fog-Eye",
+        "ulfgar_source_target_and_identity_found": true,
+        "ordinary_ulfgar_talk_opens_named_conversation": true,
+        "other_actor_talk_leaves_se38_unchanged": true,
+        "slot2_saved_snapshot": {
+          "format_version": 1,
+          "player_cell": "Atlas:Oblivion.esm:0308D3",
+          "player_transform": {
+            "location": [
+              91.52001898913481,
+              -1115.2839178358754,
+              333.25764371871946
+            ],
+            "rotation": [
+              -54.60470262989185,
+              -99.16832426495459,
+              5.491153894274919e-15
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "level": 2,
+          "skill_schema_version": 1,
+          "training_state_schema_version": 1,
+          "player_gold": 3,
+          "training_level": 2,
+          "training_lessons_used_this_level": 0,
+          "progression_state_schema_version": 1,
+          "leveling_experience_pool": 3101.74169921875,
+          "legacy_pending_level_awards": 0,
+          "level_up_pending": true,
+          "rest_level_up_open": false,
+          "se38_stage": 10,
+          "se38_complete": false,
+          "museum_contributions": 0,
+          "museum_target": false,
+          "game_weekday": 0,
+          "game_minute_of_day": 782,
+          "game_clock_remainder_seconds": 48.5,
+          "schedule_reevaluation_count": 0,
+          "attributes": {
+            "Strength": 59,
+            "Intelligence": 44,
+            "Willpower": 40,
+            "Agility": 30,
+            "Speed": 30,
+            "Endurance": 59,
+            "Personality": 50,
+            "Luck": 50
+          },
+          "level_up_allocations": {},
+          "quest_stages": {},
+          "museum_items": {},
+          "skills": [
+            {
+              "key": "armorer",
+              "rank": 31
+            },
+            {
+              "key": "athletics",
+              "rank": 18
+            },
+            {
+              "key": "blade",
+              "rank": 35
+            },
+            {
+              "key": "block",
+              "rank": 34
+            },
+            {
+              "key": "blunt",
+              "rank": 22
+            },
+            {
+              "key": "hand_to_hand",
+              "rank": 15
+            },
+            {
+              "key": "heavy_armor",
+              "rank": 43
+            },
+            {
+              "key": "alchemy",
+              "rank": 7
+            },
+            {
+              "key": "alteration",
+              "rank": 26
+            },
+            {
+              "key": "conjuration",
+              "rank": 5
+            },
+            {
+              "key": "destruction",
+              "rank": 28
+            },
+            {
+              "key": "illusion",
+              "rank": 5
+            },
+            {
+              "key": "mysticism",
+              "rank": 5
+            },
+            {
+              "key": "restoration",
+              "rank": 17
+            },
+            {
+              "key": "acrobatics",
+              "rank": 20
+            },
+            {
+              "key": "light_armor",
+              "rank": 14
+            },
+            {
+              "key": "marksman",
+              "rank": 12
+            },
+            {
+              "key": "mercantile",
+              "rank": 15
+            },
+            {
+              "key": "security",
+              "rank": 10
+            },
+            {
+              "key": "sneak",
+              "rank": 12
+            },
+            {
+              "key": "speechcraft",
+              "rank": 36
+            }
+          ],
+          "inventory": [
+            {
+              "ref": "Oblivion.esm:03FEA3",
+              "base": "Oblivion.esm:07588E",
+              "owner": "",
+              "display": "Orange"
+            }
+          ],
+          "npcs": [
+            {
+              "ref": "Oblivion.esm:00BC82",
+              "base": "Oblivion.esm:00A27B",
+              "cell": "Oblivion.esm:0308D3",
+              "transform": {
+                "location": [
+                  83.91922359466552,
+                  -1162.377596282959,
+                  241.1211789226532
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "health": 86,
+              "dead": false,
+              "active_package": ""
+            }
+          ],
+          "collected_refs": [
+            "Oblivion.esm:03FEA3"
+          ],
+          "se38_done": [
+            10
+          ],
+          "se38_journal": [
+            "Una Armina, the proprietor of the Museum of Oddities in Crucible, told me that she is always looking for new exhibits for her museum. If I find anything \"odd,\" I should bring it to her."
+          ],
+          "se38_journal_keys": [
+            "LOC_LE_SE38_STAGE10_LOG0"
+          ]
+        },
+        "slot2_saved_format_version": 1,
+        "slot2_saved_ulfgar_health": 86,
+        "slot2_saved_ulfgar_ref": "Oblivion.esm:00BC82",
+        "slot2_saved_ulfgar_base": "Oblivion.esm:00A27B",
+        "slot2_saved_ulfgar_cell": "Oblivion.esm:0308D3",
+        "slot2_saved_ulfgar_live_health": 86,
+        "slot2_saved_orange_stack_count": 1,
+        "slot2_saved_by_normal_save_page": true,
+        "slot2_saved_only_first_orange_and_unowned": true,
+        "slot2_saved_greeting_journal_and_named_ulfgar": true,
+        "passed": true,
+        "samples": {}
+      }
+    },
+    "shared-read": {
+      "phase": "shared-read",
+      "args": [
+        "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\shared-release-06\\Windows\\OblivionParity\\Binaries\\Win64\\OblivionParity-Win64-Shipping.exe",
+        "-nullrhi",
+        "-unattended",
+        "-nosound",
+        "-nopause",
+        "-NoSplash",
+        "-NoSteam",
+        "-usefixedtimestep",
+        "-fps=60",
+        "-benchmark",
+        "-UserDir=C:\\Dev\\gp-qual-independent06c\\profile",
+        "-AbsLog=C:\\Dev\\gp-qual-independent06c\\shared-read.log",
+        "-ParityScenario=shared-read",
+        "-ParityReport=C:\\Dev\\gp-qual-independent06c\\shared-read.json"
+      ],
+      "profile": "C:\\Dev\\gp-qual-independent06c\\profile",
+      "pid": 76684,
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 1.74,
+      "log_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "report_sha256": "d82cff008ed0712e4ed4cf93fa215df06842a1e6b0f45325bd8b1c4cb9568805",
+      "receipt": {
+        "schema": 1,
+        "phase": "shared-read",
+        "engine": "5.9.0-60738873+++UE5+Release-5.9",
+        "save_dir": "C:/Dev/gp-qual-independent06c/profile/Saved/",
+        "cell_id": "0002C1C1",
+        "visual_triangles": 245995,
+        "collision_components": 17,
+        "interaction_basis": "Fresh process, normal title Load confirmation for A, ordinary Atlas travel and movement/Aim/Use mutation held out in A, then normal title Load confirmation for B.",
+        "slot1_loaded_snapshot": {
+          "format_version": 1,
+          "player_cell": "Atlas:Oblivion.esm:02C170",
+          "player_transform": {
+            "location": [
+              -524.7863545138622,
+              603.6653113393326,
+              56.36866440690146
+            ],
+            "rotation": [
+              -41.990475928039935,
+              121.45302980035193,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "level": 1,
+          "skill_schema_version": 1,
+          "training_state_schema_version": 1,
+          "player_gold": 3,
+          "training_level": 1,
+          "training_lessons_used_this_level": 1,
+          "progression_state_schema_version": 1,
+          "leveling_experience_pool": 5101.74169921875,
+          "legacy_pending_level_awards": 0,
+          "level_up_pending": true,
+          "rest_level_up_open": false,
+          "se38_stage": 0,
+          "se38_complete": false,
+          "museum_contributions": 0,
+          "museum_target": false,
+          "game_weekday": 0,
+          "game_minute_of_day": 721,
+          "game_clock_remainder_seconds": 30,
+          "schedule_reevaluation_count": 0,
+          "attributes": {
+            "Strength": 55,
+            "Intelligence": 40,
+            "Willpower": 40,
+            "Agility": 30,
+            "Speed": 30,
+            "Endurance": 55,
+            "Personality": 50,
+            "Luck": 50
+          },
+          "level_up_allocations": {},
+          "quest_stages": {},
+          "museum_items": {},
+          "skills": [
+            {
+              "key": "armorer",
+              "rank": 31
+            },
+            {
+              "key": "athletics",
+              "rank": 18
+            },
+            {
+              "key": "blade",
+              "rank": 35
+            },
+            {
+              "key": "block",
+              "rank": 34
+            },
+            {
+              "key": "blunt",
+              "rank": 22
+            },
+            {
+              "key": "hand_to_hand",
+              "rank": 15
+            },
+            {
+              "key": "heavy_armor",
+              "rank": 43
+            },
+            {
+              "key": "alchemy",
+              "rank": 7
+            },
+            {
+              "key": "alteration",
+              "rank": 26
+            },
+            {
+              "key": "conjuration",
+              "rank": 5
+            },
+            {
+              "key": "destruction",
+              "rank": 28
+            },
+            {
+              "key": "illusion",
+              "rank": 5
+            },
+            {
+              "key": "mysticism",
+              "rank": 5
+            },
+            {
+              "key": "restoration",
+              "rank": 17
+            },
+            {
+              "key": "acrobatics",
+              "rank": 20
+            },
+            {
+              "key": "light_armor",
+              "rank": 14
+            },
+            {
+              "key": "marksman",
+              "rank": 12
+            },
+            {
+              "key": "mercantile",
+              "rank": 15
+            },
+            {
+              "key": "security",
+              "rank": 10
+            },
+            {
+              "key": "sneak",
+              "rank": 12
+            },
+            {
+              "key": "speechcraft",
+              "rank": 36
+            }
+          ],
+          "inventory": [],
+          "npcs": [],
+          "collected_refs": [],
+          "se38_done": [],
+          "se38_journal": [],
+          "se38_journal_keys": []
+        },
+        "slot1_live_actor_location_cm": [
+          -524.7863545138622,
+          603.6653113393327,
+          56.368664406901445
+        ],
+        "slot1_live_actor_rotation_degrees": [
+          0,
+          121.45302980035196,
+          0
+        ],
+        "slot1_live_control_rotation_degrees": [
+          -41.990475928039935,
+          121.45302980035193,
+          0
+        ],
+        "slot1_snapshot_player_location_cm": [
+          -524.7863545138622,
+          603.6653113393326,
+          56.36866440690146
+        ],
+        "slot1_snapshot_player_rotation_degrees": [
+          -41.990475928039935,
+          121.45302980035193,
+          0
+        ],
+        "slot1_live_minus_snapshot_location_cm": [
+          0,
+          1.1368683772161603e-13,
+          -1.4210854715202004e-14
+        ],
+        "slot1_live_actor_yaw_error_degrees": -2.842170943040401e-14,
+        "slot1_live_position_matches_snapshot": true,
+        "slot1_live_actor_yaw_matches_snapshot": true,
+        "slot1_live_pose_matches_snapshot": true,
+        "slot1_loaded_through_title_menu": true,
+        "slot1_is_original_paid_trainer_state": true,
+        "slot1_unsaved_heldout_mutation_snapshot": {
+          "format_version": 1,
+          "player_cell": "Atlas:Oblivion.esm:00C1F3",
+          "player_transform": {
+            "location": [
+              -523.6199138259888,
+              505.9103770637512,
+              213.63896400451665
+            ],
+            "rotation": [
+              0,
+              4.3485613190341596e-05,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "level": 1,
+          "skill_schema_version": 1,
+          "training_state_schema_version": 1,
+          "player_gold": 3,
+          "training_level": 1,
+          "training_lessons_used_this_level": 1,
+          "progression_state_schema_version": 1,
+          "leveling_experience_pool": 5101.74169921875,
+          "legacy_pending_level_awards": 0,
+          "level_up_pending": true,
+          "rest_level_up_open": false,
+          "se38_stage": 0,
+          "se38_complete": false,
+          "museum_contributions": 0,
+          "museum_target": false,
+          "game_weekday": 0,
+          "game_minute_of_day": 721,
+          "game_clock_remainder_seconds": 30,
+          "schedule_reevaluation_count": 0,
+          "attributes": {
+            "Strength": 55,
+            "Intelligence": 40,
+            "Willpower": 40,
+            "Agility": 30,
+            "Speed": 30,
+            "Endurance": 55,
+            "Personality": 50,
+            "Luck": 50
+          },
+          "level_up_allocations": {},
+          "quest_stages": {},
+          "museum_items": {},
+          "skills": [
+            {
+              "key": "armorer",
+              "rank": 31
+            },
+            {
+              "key": "athletics",
+              "rank": 18
+            },
+            {
+              "key": "blade",
+              "rank": 35
+            },
+            {
+              "key": "block",
+              "rank": 34
+            },
+            {
+              "key": "blunt",
+              "rank": 22
+            },
+            {
+              "key": "hand_to_hand",
+              "rank": 15
+            },
+            {
+              "key": "heavy_armor",
+              "rank": 43
+            },
+            {
+              "key": "alchemy",
+              "rank": 7
+            },
+            {
+              "key": "alteration",
+              "rank": 26
+            },
+            {
+              "key": "conjuration",
+              "rank": 5
+            },
+            {
+              "key": "destruction",
+              "rank": 28
+            },
+            {
+              "key": "illusion",
+              "rank": 5
+            },
+            {
+              "key": "mysticism",
+              "rank": 5
+            },
+            {
+              "key": "restoration",
+              "rank": 17
+            },
+            {
+              "key": "acrobatics",
+              "rank": 20
+            },
+            {
+              "key": "light_armor",
+              "rank": 14
+            },
+            {
+              "key": "marksman",
+              "rank": 12
+            },
+            {
+              "key": "mercantile",
+              "rank": 15
+            },
+            {
+              "key": "security",
+              "rank": 10
+            },
+            {
+              "key": "sneak",
+              "rank": 12
+            },
+            {
+              "key": "speechcraft",
+              "rank": 36
+            }
+          ],
+          "inventory": [
+            {
+              "ref": "Oblivion.esm:03FEB4",
+              "base": "Oblivion.esm:07588E",
+              "owner": "",
+              "display": "Orange"
+            }
+          ],
+          "npcs": [],
+          "collected_refs": [
+            "Oblivion.esm:03FEB4"
+          ],
+          "se38_done": [],
+          "se38_journal": [],
+          "se38_journal_keys": []
+        },
+        "heldout_walk_steps": 144,
+        "heldout_walk_start": [
+          -523.6199138259888,
+          505.9103770637512,
+          213.63896400451665
+        ],
+        "heldout_walk_end": [
+          -262.2869628336112,
+          835.5545952557414,
+          96.52441340448509
+        ],
+        "heldout_prompt": "Take  Orange",
+        "slot1_unsaved_orange_stack_count": 1,
+        "slot1_heldout_used_second_same_base_ref_normally": true,
+        "slot1_heldout_identity_owner_and_removal": true,
+        "slot2_fresh_title_loaded_snapshot": {
+          "format_version": 1,
+          "player_cell": "Atlas:Oblivion.esm:0308D3",
+          "player_transform": {
+            "location": [
+              91.52001898913481,
+              -1115.2839178358754,
+              333.25764371871946
+            ],
+            "rotation": [
+              -54.60470262989185,
+              -99.16832426495459,
+              5.491153894274919e-15
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "level": 2,
+          "skill_schema_version": 1,
+          "training_state_schema_version": 1,
+          "player_gold": 3,
+          "training_level": 2,
+          "training_lessons_used_this_level": 0,
+          "progression_state_schema_version": 1,
+          "leveling_experience_pool": 3101.74169921875,
+          "legacy_pending_level_awards": 0,
+          "level_up_pending": true,
+          "rest_level_up_open": false,
+          "se38_stage": 10,
+          "se38_complete": false,
+          "museum_contributions": 0,
+          "museum_target": false,
+          "game_weekday": 0,
+          "game_minute_of_day": 782,
+          "game_clock_remainder_seconds": 48.5,
+          "schedule_reevaluation_count": 0,
+          "attributes": {
+            "Strength": 59,
+            "Intelligence": 44,
+            "Willpower": 40,
+            "Agility": 30,
+            "Speed": 30,
+            "Endurance": 59,
+            "Personality": 50,
+            "Luck": 50
+          },
+          "level_up_allocations": {},
+          "quest_stages": {},
+          "museum_items": {},
+          "skills": [
+            {
+              "key": "armorer",
+              "rank": 31
+            },
+            {
+              "key": "athletics",
+              "rank": 18
+            },
+            {
+              "key": "blade",
+              "rank": 35
+            },
+            {
+              "key": "block",
+              "rank": 34
+            },
+            {
+              "key": "blunt",
+              "rank": 22
+            },
+            {
+              "key": "hand_to_hand",
+              "rank": 15
+            },
+            {
+              "key": "heavy_armor",
+              "rank": 43
+            },
+            {
+              "key": "alchemy",
+              "rank": 7
+            },
+            {
+              "key": "alteration",
+              "rank": 26
+            },
+            {
+              "key": "conjuration",
+              "rank": 5
+            },
+            {
+              "key": "destruction",
+              "rank": 28
+            },
+            {
+              "key": "illusion",
+              "rank": 5
+            },
+            {
+              "key": "mysticism",
+              "rank": 5
+            },
+            {
+              "key": "restoration",
+              "rank": 17
+            },
+            {
+              "key": "acrobatics",
+              "rank": 20
+            },
+            {
+              "key": "light_armor",
+              "rank": 14
+            },
+            {
+              "key": "marksman",
+              "rank": 12
+            },
+            {
+              "key": "mercantile",
+              "rank": 15
+            },
+            {
+              "key": "security",
+              "rank": 10
+            },
+            {
+              "key": "sneak",
+              "rank": 12
+            },
+            {
+              "key": "speechcraft",
+              "rank": 36
+            }
+          ],
+          "inventory": [
+            {
+              "ref": "Oblivion.esm:03FEA3",
+              "base": "Oblivion.esm:07588E",
+              "owner": "",
+              "display": "Orange"
+            }
+          ],
+          "npcs": [
+            {
+              "ref": "Oblivion.esm:00BC82",
+              "base": "Oblivion.esm:00A27B",
+              "cell": "Oblivion.esm:0308D3",
+              "transform": {
+                "location": [
+                  83.91922359466552,
+                  -1162.377596282959,
+                  241.1211789226532
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "health": 86,
+              "dead": false,
+              "active_package": ""
+            }
+          ],
+          "collected_refs": [
+            "Oblivion.esm:03FEA3"
+          ],
+          "se38_done": [
+            10
+          ],
+          "se38_journal": [
+            "Una Armina, the proprietor of the Museum of Oddities in Crucible, told me that she is always looking for new exhibits for her museum. If I find anything \"odd,\" I should bring it to her."
+          ],
+          "se38_journal_keys": [
+            "LOC_LE_SE38_STAGE10_LOG0"
+          ]
+        },
+        "slot2_fresh_live_actor_location_cm": [
+          91.52001898913483,
+          -1115.2839178358754,
+          333.25764371871946
+        ],
+        "slot2_fresh_live_actor_rotation_degrees": [
+          0,
+          -99.16832426495462,
+          0
+        ],
+        "slot2_fresh_live_control_rotation_degrees": [
+          -54.60470262989185,
+          -99.16832426495459,
+          5.491153894274919e-15
+        ],
+        "slot2_fresh_snapshot_player_location_cm": [
+          91.52001898913481,
+          -1115.2839178358754,
+          333.25764371871946
+        ],
+        "slot2_fresh_snapshot_player_rotation_degrees": [
+          -54.60470262989185,
+          -99.16832426495459,
+          5.491153894274919e-15
+        ],
+        "slot2_fresh_live_minus_snapshot_location_cm": [
+          1.4210854715202004e-14,
+          0,
+          0
+        ],
+        "slot2_fresh_live_actor_yaw_error_degrees": 2.842170943040401e-14,
+        "slot2_fresh_live_position_matches_snapshot": true,
+        "slot2_fresh_live_actor_yaw_matches_snapshot": true,
+        "slot2_fresh_live_pose_matches_snapshot": true,
+        "live_slot_loads": [
+          {
+            "slot": "A",
+            "loaded": true,
+            "cold_load": true,
+            "cold_load_phase": "shared-read fresh packaged process",
+            "cold_load_event": "Fresh packaged process completed the normal title Load flow for this slot before this readback.",
+            "load_method": "title menu Load -> selected slot -> default Yes -> Confirm",
+            "cell": "Atlas:Oblivion.esm:02C170",
+            "loaded_cell": "Atlas:Oblivion.esm:02C170",
+            "player_location_cm": [
+              -524.7863545138622,
+              603.6653113393327,
+              56.368664406901445
+            ],
+            "player_yaw_degrees": 121.45302980035196,
+            "control_rotation_degrees": {
+              "pitch": -41.990475928039935,
+              "yaw": 121.45302980035193,
+              "roll": 0
+            },
+            "snapshot_player_location_cm": [
+              -524.7863545138622,
+              603.6653113393326,
+              56.36866440690146
+            ],
+            "snapshot_player_yaw_degrees": 121.45302980035193,
+            "live_values_finite": true,
+            "live_pose_matches_snapshot": true,
+            "live_npc_actors": []
+          },
+          {
+            "slot": "B",
+            "loaded": true,
+            "cold_load": true,
+            "cold_load_phase": "shared-read fresh packaged process",
+            "cold_load_event": "Fresh packaged process completed the normal title Load flow for this slot before this readback.",
+            "load_method": "title menu Load -> selected slot -> default Yes -> Confirm",
+            "cell": "Atlas:Oblivion.esm:0308D3",
+            "loaded_cell": "Atlas:Oblivion.esm:0308D3",
+            "player_location_cm": [
+              91.52001898913483,
+              -1115.2839178358754,
+              333.25764371871946
+            ],
+            "player_yaw_degrees": -99.16832426495462,
+            "control_rotation_degrees": {
+              "pitch": -54.60470262989185,
+              "yaw": -99.16832426495459,
+              "roll": 5.491153894274919e-15
+            },
+            "snapshot_player_location_cm": [
+              91.52001898913481,
+              -1115.2839178358754,
+              333.25764371871946
+            ],
+            "snapshot_player_yaw_degrees": -99.16832426495459,
+            "live_values_finite": true,
+            "live_pose_matches_snapshot": true,
+            "live_npc_actors": [
+              {
+                "ref": "Oblivion.esm:00BC82",
+                "base": "Oblivion.esm:00A27B",
+                "cell": "Oblivion.esm:0308D3",
+                "health": 86,
+                "dead": false,
+                "loaded_snapshot_record": true,
+                "live_world_actor_active": true,
+                "live_ref": "Oblivion.esm:00BC82",
+                "live_base": "Oblivion.esm:00A27B",
+                "live_cell": "Oblivion.esm:0308D3",
+                "live_health": 86,
+                "live_dead": false
+              }
+            ]
+          }
+        ],
+        "slot2_loaded_after_unsaved_slot1_mutation": true,
+        "slot2_restores_first_orange_and_keeps_second_uncollected": true,
+        "slot2_restores_named_ulfgar_identity_and_health": true,
+        "slot2_restores_exact_greeting_only_journal": true,
+        "fresh_loaded_ulfgar_use_does_not_change_quest": true,
+        "slot2_world_ref_state_matches_saved_inventory_after_return": true,
+        "passed": true,
+        "samples": {}
+      }
+    }
+  },
+  "slot_inventory": {
+    "before_write": {
+      "OblivionParitySlot1.sav": {
+        "path": "C:\\Dev\\gp-qual-independent06c\\profile\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+        "size": 5836,
+        "sha256": "b776109f20275f1663d297fdf435dc4efad94a67082996f33d5f8f07421d2156"
+      },
+      "OblivionParitySlot2.sav": {
+        "path": "C:\\Dev\\gp-qual-independent06c\\profile\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+        "size": 5825,
+        "sha256": "a53c4c1bf682f1082d5ee6d3ef8c3582ed6e0e400416bfc734a2f0d80665e763"
+      }
+    },
+    "after_write": {
+      "OblivionParitySlot1.sav": {
+        "path": "C:\\Dev\\gp-qual-independent06c\\profile\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+        "size": 5836,
+        "sha256": "b776109f20275f1663d297fdf435dc4efad94a67082996f33d5f8f07421d2156"
+      },
+      "OblivionParitySlot2.sav": {
+        "path": "C:\\Dev\\gp-qual-independent06c\\profile\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+        "size": 7578,
+        "sha256": "346ae07e0d99798e80a08e4554b6ed2544f540db1cff5cbbea6c8b68d3d15f04"
+      }
+    },
+    "after_read": {
+      "OblivionParitySlot1.sav": {
+        "path": "C:\\Dev\\gp-qual-independent06c\\profile\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+        "size": 5836,
+        "sha256": "b776109f20275f1663d297fdf435dc4efad94a67082996f33d5f8f07421d2156"
+      },
+      "OblivionParitySlot2.sav": {
+        "path": "C:\\Dev\\gp-qual-independent06c\\profile\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+        "size": 7578,
+        "sha256": "346ae07e0d99798e80a08e4554b6ed2544f540db1cff5cbbea6c8b68d3d15f04"
+      }
+    }
+  },
+  "decoded_files": {
+    "initial-A.json": "c38ee06148a360a4f9bf4904a70538f9bd87a76202256bc391baff0d4ddf0ede",
+    "initial-B.json": "664dca3c27022f5665ceed2c696ceaa5b6519cd5e4ec0f0b5485aca5f558d8eb",
+    "read-A.json": "c38ee06148a360a4f9bf4904a70538f9bd87a76202256bc391baff0d4ddf0ede",
+    "read-B.json": "4b78a0c5301ff07c0720ee86bfa1e76753b30253e901dfb08dbba4843608d81b",
+    "write-A.json": "c38ee06148a360a4f9bf4904a70538f9bd87a76202256bc391baff0d4ddf0ede",
+    "write-B.json": "4b78a0c5301ff07c0720ee86bfa1e76753b30253e901dfb08dbba4843608d81b"
+  },
+  "live_control_rotation_observed": {
+    "A": {
+      "pitch_degrees": -41.990475928039935,
+      "yaw_degrees": 121.45302980035193,
+      "roll_degrees": 0.0
+    },
+    "B": {
+      "pitch_degrees": -54.60470262989185,
+      "yaw_degrees": -99.16832426495459,
+      "roll_degrees": 5.491153894274919e-15
+    }
+  },
+  "validation_tools": {
+    "runner": {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\check_shared_end_to_end.py",
+      "sha256": "30d2858a217c264a5d4e53597dc77621a2915c119632d504b701a0cdbd93bf36"
+    },
+    "slot_decoder": {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\shared-systems-audit\\read_shared_slot.py",
+      "sha256": "f41cabac371696a78356e204bdf035f76773e5c78930d2103c1cea159f5b75fc"
+    },
+    "typed_record_parser": {
+      "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\review\\inventory-and-actor-independent\\read_candidate_actor.py",
+      "sha256": "ac9d759fe54415bd1738b7afa710c3f5713fc623fff61e3a88d301b37cfa59a0"
+    }
+  },
+  "tolerances": {
+    "position_axis_cm_strictly_less_than": 0.01,
+    "position_euclidean_cm_at_most": 0.1,
+    "wrapped_yaw_degrees_at_most": 0.01
+  },
+  "checks": {
+    "trainer_receipt_has_valid_producer_exe_hash": true,
+    "trainer_source_slot_hashes_match_receipt": true,
+    "both_authentic_slots_copied_without_change": true,
+    "initial_A_slot_decodes": true,
+    "initial_A_matches_pair_receipt": true,
+    "initial_B_slot_decodes": true,
+    "initial_B_matches_pair_receipt": true,
+    "two_distinct_unreal_processes": true,
+    "shared-write_report_passed": true,
+    "shared-write_process_completed": true,
+    "shared-read_report_passed": true,
+    "shared-read_process_completed": true,
+    "shared_write_preserves_A_bytes": true,
+    "shared_write_changes_B_once": true,
+    "shared_read_preserves_A_bytes": true,
+    "shared_read_preserves_B_bytes": true,
+    "authentic_source_saves_unchanged": true,
+    "A_slot_hash_unchanged_by_cold_read": true,
+    "B_slot_hash_unchanged_by_cold_read": true,
+    "decoder_A_initial_succeeded": true,
+    "decoder_B_initial_succeeded": true,
+    "decoder_A_after_write_succeeded": true,
+    "decoder_B_after_write_succeeded": true,
+    "decoder_A_after_read_succeeded": true,
+    "decoder_B_after_read_succeeded": true,
+    "slot_a_semantics_identical_initial_write_read": true,
+    "slot_b_semantics_identical_after_write_and_cold_read": true,
+    "slot_a_contains_none_of_shared_mutations": true,
+    "slot_a_semantics_unchanged_from_authentic_input": true,
+    "slot_b_training_and_level_state_preserved": true,
+    "slot_b_expected_level2_xp_rank_gold_attributes": true,
+    "slot_b_has_first_real_orange_only": true,
+    "slot_b_orange_owner_is_blank": true,
+    "slot_b_does_not_have_second_orange": true,
+    "slot_b_removed_only_first_orange": true,
+    "stock_orange_receipt_has_before_and_first_pickup_controls": true,
+    "candidate_first_orange_identity_matches_stock_control": true,
+    "slot_b_real_quest10_not_stage5": true,
+    "slot_b_journal_exact_stock_text": true,
+    "slot_b_ulfgar_identity_health_and_house_cell": true,
+    "slot_a_has_no_ulfgar_mutation": true,
+    "slot_b_final_player_cell_is_ulfgar_house": true,
+    "shared_read_cold_load_reports_both_slots": true,
+    "A_fresh_title_load_confirmed": true,
+    "A_live_cell_matches_snapshot": true,
+    "A_live_position_per_axis_lt_0_01cm": true,
+    "A_live_position_euclidean_le_0_1cm": true,
+    "A_live_pawn_yaw_wrapped_le_0_01deg": true,
+    "A_live_control_rotation_present_and_finite": true,
+    "A_control_yaw_wrapped_le_0_01deg": true,
+    "B_fresh_title_load_confirmed": true,
+    "B_live_cell_matches_snapshot": true,
+    "B_live_position_per_axis_lt_0_01cm": true,
+    "B_live_position_euclidean_le_0_1cm": true,
+    "B_live_pawn_yaw_wrapped_le_0_01deg": true,
+    "B_live_control_rotation_present_and_finite": true,
+    "B_control_yaw_wrapped_le_0_01deg": true,
+    "slot_b_learned_books_preserved": true,
+    "shared_read_live_cold_ulfgar_state_matches": true
+  },
+  "diagnostics": [],
+  "passed": true
+}

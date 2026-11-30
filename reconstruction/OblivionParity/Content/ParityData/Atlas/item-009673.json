@@ -1,0 +1,99 @@
+{
+  "cell": "Oblivion.esm:035DB0",
+  "label": "item-009673",
+  "origin_cm": [
+    9.583024483323097,
+    580.4757312011718,
+    -421.0243511772156
+  ],
+  "vertices": 246,
+  "triangles": 248,
+  "textured_triangles": 0,
+  "architecture_triangles": 0,
+  "prop_triangles": 248,
+  "diffuse_source": null,
+  "bounds_min": [
+    -283.179931640625,
+    -825.5721435546875,
+    94.73629760742188
+  ],
+  "bounds_max": [
+    -269.7457275390625,
+    -811.7586059570312,
+    108.91873931884766
+  ],
+  "binary_sha256": "dbbaf3e76ae354699849a0cc1dd0918a9ac0f66ab77e4e8e508821b794fbb9b5",
+  "placements": [
+    {
+      "ref": "Oblivion.esm:009673",
+      "base": "Oblivion.esm:03369E",
+      "signature": "INGR",
+      "editor_id": "Tomato",
+      "record_offset": 20268781,
+      "plugin": "Oblivion.esm",
+      "nif_path": "meshes/clutter/tomatoe01.nif",
+      "nif_sha256": "4da4b74322779f3c6d28ef595f79a50bba19a9058d82567032637f5db316bf20",
+      "glb_sha256": "67bed085fa895c471e64723fd323f6146f4db934924651aca420d30b7875b503",
+      "placement": {
+        "tes_position": [
+          -186.23849487304688,
+          165.98553466796875,
+          -224.13525390625
+        ],
+        "tes_rotation": [
+          -0.9678018093109131,
+          0.8776612877845764,
+          -1.1837040185928345
+        ],
+        "scale": 1.0
+      },
+      "segments": [
+        {
+          "section": 2,
+          "index_start": 0,
+          "index_count": 576,
+          "vertex_start": 0,
+          "vertex_count": 172
+        },
+        {
+          "section": 2,
+          "index_start": 576,
+          "index_count": 36,
+          "vertex_start": 172,
+          "vertex_count": 13
+        },
+        {
+          "section": 2,
+          "index_start": 612,
+          "index_count": 36,
+          "vertex_start": 185,
+          "vertex_count": 36
+        },
+        {
+          "section": 2,
+          "index_start": 648,
+          "index_count": 96,
+          "vertex_start": 221,
+          "vertex_count": 25
+        }
+      ],
+      "details": {
+        "meshes": 4,
+        "vertices": 246,
+        "triangles": 248,
+        "nodes": 6,
+        "source_skins": 0,
+        "exported_skins": 0,
+        "limitations": [],
+        "havok_blocks": 3
+      }
+    }
+  ],
+  "skipped": [],
+  "limits": [
+    "Original legacy NIF architecture; remastered cooked geometry is not recovered.",
+    "Triangle collision is generated from visible render geometry, not authored Havok.",
+    "Textures and shader materials are omitted.",
+    "Only unconditional selected references with source BSA and supported transforms are included; props do not have runtime collision."
+  ]
+}

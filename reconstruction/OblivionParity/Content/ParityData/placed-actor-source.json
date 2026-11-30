@@ -1,0 +1,132 @@
+{
+  "actor": {
+    "base_key": "Oblivion.esm:00A27B",
+    "cell_key": "Oblivion.esm:0308D3",
+    "reference_editor_id": "UlfgarFogEyeRef",
+    "reference_key": "Oblivion.esm:00BC82",
+    "initial_health": 86,
+    "signature": "ACHR",
+    "source_transform": [
+      138.7082977294922,
+      264.49810791015625,
+      22.0654296875,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "transform_space": "source interior cell coordinates",
+    "winning_offset": 31475883,
+    "winning_plugin": "Oblivion.esm",
+    "winning_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70"
+  },
+  "authority": {
+    "database": "C:\\Dev\\reverse-games\\oblivion-research\\19115871\\legacy\\records.sqlite",
+    "database_sha256": "3b7598ab3696fe68888a4204506e731d78b3f776e017174198f5feeecd516794",
+    "observed_plugin_order_sha256": "cb95471fec962a5d263687ead2206fb3ffd8575b024e01638fb6c4f52c1c1046",
+    "record_selection": "listed_winners view with the retained Plugins.txt order"
+  },
+  "base": {
+    "acbs": {
+      "auto_calc_enabled_flag_bit_4": true,
+      "barter_gold": 10,
+      "base_spell": 92,
+      "calc_max": 0,
+      "calc_min": 0,
+      "decoded_layout": "<I3Hh2H from retained Wrye Bash Oblivion NPC_ parser layout",
+      "fatigue": 199,
+      "flags": 18,
+      "level": 6,
+      "pc_level_offset_enabled_flag_bit_7": false,
+      "raw_hex": "120000005c00c7000a00060000000000"
+    },
+    "asset_model_note": "Source winner identifies the shared male skeleton; this does not supply Ulfgar's body mesh or runtime appearance.",
+    "asset_model_path": "Characters\\_Male\\skeleton.NIF",
+    "base_key": "Oblivion.esm:00A27B",
+    "data": {
+      "class_form_key": "Oblivion.esm:023C0D",
+      "decoded_layout": "<21BH2s8B from retained Wrye Bash Oblivion NPC_ parser layout",
+      "race_form_key": "Oblivion.esm:0224FD",
+      "raw_hex": "2306100a281e101e06060606060a260d0d260d0d26560000003d25212b2f3e1e32",
+      "record_health_field": 86
+    },
+    "editor_id": "UlfgarFogEye",
+    "record_payload_sha256": "8df6dba25ff3f8b175fec342b218146d1377ed5cf2960a4cacbcfda1ece4a975",
+    "runtime_health_assessment": {
+      "actual_runtime_baseline_established": true,
+      "auto_calc_enabled": true,
+      "evidence": "Selected Ulfgar inside his house at 07:00 with Ragnarock level 2. Retail reported 86 health before the trial and 86 again after loading the baseline in a fresh process.",
+      "evidence_file": "scenarios/gameplay-rules/factory-20261127/review/sol-native/live-waterfront-20261128/case16-house-runtime.json",
+      "evidence_sha256": "de49654dbc296f6fcf6ff147e26e5ded841aed3d72f961acdd1212ceeec2310a",
+      "source_record_data_health": 86
+    },
+    "signature": "NPC_",
+    "source_binary": "C:\\Dev\\reverse-games\\oblivion-research\\19115871\\snapshot\\OblivionRemastered\\Content\\Dev\\ObvData\\Data\\AltarESPMain.esp",
+    "source_binary_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+    "winning_offset": 5256818,
+    "winning_plugin": "AltarESPMain.esp",
+    "winning_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca"
+  },
+  "candidate_defaults": {
+    "diagnostic_dead_field": false,
+    "scope": "A new instance starts alive with the health recorded for this named actor. Loading a saved instance restores its own recorded health and death state."
+  },
+  "cell": {
+    "atlas_origin_file": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\placed-actor-restore\\candidate-project\\Content\\ParityData\\Atlas\\world-atlas.json",
+    "atlas_origin_sha256": "8a1cc7d05ea2db59013ff5516242c800913c2912f926e8c4bc25b1c1680a33aa",
+    "cell_key": "Oblivion.esm:0308D3",
+    "cell_origin_overrides_file": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\placed-actor-restore\\candidate-project\\Content\\ParityData\\Atlas\\cell-origins.json",
+    "cell_origin_overrides_sha256": "fc81b47d92d4dfcff14711e6883c61a9d85c983bb28b8d9ca840f30e5588620e",
+    "converted_source_position_ue_cm": [
+      198.17948038101196,
+      -377.9016716766357,
+      31.525982666015626
+    ],
+    "editor_id": "AnvilUlfgarFogEyesHouse",
+    "house_geometry_bounds_max_ue_cm": [
+      522.4188842773438,
+      62.679603576660156,
+      909.1976928710938
+    ],
+    "house_geometry_bounds_min_ue_cm": [
+      -750.9393920898438,
+      -1668.7613525390625,
+      -490.0072326660156
+    ],
+    "house_geometry_metadata_file": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\world\\placed-actor-restore\\candidate-project\\Content\\ParityData\\Atlas\\anvil-ulfgar.json",
+    "house_geometry_metadata_sha256": "d7552bf755a3976d255a5a9506604a7bdefab94eab515b7fe2ef5438de7442a2",
+    "origin_ue_cm": [
+      114.26025678634643,
+      784.4759246063232,
+      -209.59519625663756
+    ],
+    "position_relative_to_cell_origin_ue_cm": [
+      83.91922359466552,
+      -1162.377596282959,
+      241.1211789226532
+    ],
+    "source_actor_within_house_geometry_bounds": true,
+    "winning_offset": 22954678,
+    "winning_plugin": "AltarESPMain.esp",
+    "winning_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca"
+  },
+  "census_evidence": {
+    "file": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\persistence\\named-actor-restore\\named-actor-restore.json",
+    "selected_cell_named_actor_count": 1,
+    "sha256": "ae0de4b99dce1aabed46dd621c9639c51904cfd0d0b430c5cb76aa04a0b1b6e1"
+  },
+  "conversion": {
+    "rotation_handling": "The winning placement is unrotated; candidate copies zero rotation without claiming skeletal pose parity.",
+    "source_rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source_to_candidate": "(x, -y, z) * 1.42875 - indexed cell-origin UE cm"
+  },
+  "runtime_visual": {
+    "class": "AParityPlacedActor",
+    "representation": "Unreal engine capsule plus yellow text identity label",
+    "scope": "Diagnostic proxy only; not Oblivion retail art, animation, AI, combat or health behavior."
+  },
+  "schema": 1
+}

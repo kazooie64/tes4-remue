@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "build": 19115871,
+  "kind": "source-derived remastered Market District landscape and public door render",
+  "cell_key": "Oblivion.esm:01BD20",
+  "source_cell_id": "Oblivion.esm:02C12B",
+  "candidate_origin_ue_cm": [
+    47963.50026855469,
+    -97616.49741210937,
+    5156.614432128906
+  ],
+  "heightmap": {
+    "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\persistence\\case8-training\\source-export\\market-terrain\\ICMarketDistrict-Heightmap_28.mip0.bin",
+    "sha256": "cd02d66356f56d80f69b43a417f69186b8b7f2785f8a94ef6ccef05a4bd912df",
+    "channel": "R high/G low; local height=(u16-32768)/128 then Landscape scale Z",
+    "dimensions": [
+      256,
+      256
+    ],
+    "root_location_ue_cm": [
+      -5852.16,
+      -111191.05,
+      3480.435
+    ],
+    "root_scale": [
+      84.48,
+      92.159996,
+      20.873463
+    ],
+    "component_section_base_x": 508,
+    "component_relative_x": 508,
+    "collision_export_sha256": "f827f3eb36b6d6c6e128557780bcb8c56b8ce092da663c1fe1832cb1e0aafedc",
+    "render_component_sha256": "398b87855adb15085c714900424d52a1cbfbd37c826d10d823584cfbdc05ad9e",
+    "collision_values_not_decoded": true
+  },
+  "saved_player_ue_cm": [
+    47963.50026855469,
+    -97616.49741210937,
+    5156.614432128906
+  ],
+  "saved_player_surface_sample_ue_z": 5049.532351453125,
+  "saved_player_capsule_bottom_clearance_if_actor_center_cm": 17.08208067578107,
+  "door_ref": {
+    "base_id": "0001D357",
+    "editor_id": "ICDoor04",
+    "name": "LOC_FN_ICDoor04",
+    "plugin": "AltarESPMain.esp",
+    "position": [
+      479.2886982421875,
+      52.89182968139649,
+      -975.8187254882812
+    ],
+    "record_id": 51539807842,
+    "record_offset": 44933360,
+    "ref_id": "0002C3DB",
+    "role": "architecture",
+    "scale": 0.949999988079071,
+    "signature": "DOOR",
+    "tes_position": [
+      33546.015625,
+      68298.7734375,
+      3701.96533203125
+    ],
+    "tes_rotation": [
+      0.0,
+      0.0,
+      -2.356194496154785
+    ]
+  },
+  "door_visuals": [
+    {
+      "ref": "0002C3DB",
+      "name": "SM_Door1",
+      "mesh": "meshes/SM_icdoor04_Left-845d2083e96c.glb",
+      "mesh_sha256": "845d2083e96c6c3318b335894ea1f56321d2fc082f4194944987ac2a99ed57cf",
+      "vertices": 1794,
+      "indices": 5382,
+      "matrix": [
+        -0.6717514421,
+        0.0,
+        -0.6717514421,
+        0.0,
+        0.0,
+        0.98790025,
+        0.0,
+        0.0,
+        -0.6717514421,
+        0.0,
+        0.6717514421,
+        0.0,
+        478.6706886732,
+        52.89183,
+        -976.4367113268,
+        1.0
+      ]
+    },
+    {
+      "ref": "0002C3DB",
+      "name": "SM_Door2",
+      "mesh": "meshes/SM_icdoor04_Right-d1ee9357c3aa.glb",
+      "mesh_sha256": "d1ee9357c3aa14b4592c5e3d7f37e07efed4b6736dc9dd11bfecbe3f98619bfd",
+      "vertices": 1970,
+      "indices": 5784,
+      "matrix": [
+        -0.6717514421,
+        0.0,
+        -0.6717514421,
+        0.0,
+        0.0,
+        0.98790025,
+        0.0,
+        0.0,
+        -0.6717514421,
+        0.0,
+        0.6717514421,
+        0.0,
+        479.9067113268,
+        52.89183,
+        -975.2006886732,
+        1.0
+      ]
+    },
+    {
+      "ref": "0002C3DB",
+      "name": "SM_icdoor04_Lock",
+      "mesh": "meshes/SM_icdoor04_Lock-1759a50f25ec.glb",
+      "mesh_sha256": "1759a50f25ecb2f4c32b110fe69c111f79adfe4ef37391da4d0d11fa50308751",
+      "vertices": 1067,
+      "indices": 6054,
+      "matrix": [
+        -0.6717514421,
+        0.0,
+        -0.6717514421,
+        0.0,
+        0.0,
+        1.0273125305,
+        0.0,
+        0.0,
+        0.6717514421,
+        0.0,
+        -0.6717514421,
+        0.0,
+        479.3390813582,
+        52.8918300009,
+        -975.8690813582,
+        1.0
+      ]
+    }
+  ],
+  "geometry": {
+    "path": "C:\\Dev\\game-parity\\scenarios\\gameplay-rules\\factory-20261127\\persistence\\case8-training\\training-transaction-candidate-02\\OblivionParity\\Content\\ParityData\\Atlas\\market-exterior-geographic.bin",
+    "bytes": 3881244,
+    "sha256": "4c12c15fa92db6f762705c56b5d8fcb0c84db0db61da5f4a83cc6c164404a8ab",
+    "vertices": 70367,
+    "architecture_indices": 390150,
+    "render_only_indices": 17220
+  },
+  "collision_scope": "heightmap mesh triangles are enabled as simple collision in the candidate; door render parts are render-only; this is rendered landscape source data, not decoded native cooked landscape collision",
+  "limits": [
+    "No Market District buildings, collision objects, foliage, stream setup or player walk route are emitted by this mesh.",
+    "The saved player-to-floor clearance uses a nearest sample, not bilinear triangle interpolation.",
+    "Door mesh is source remaster render geometry only; activation uses exact typed XTEL record."
+  ]
+}

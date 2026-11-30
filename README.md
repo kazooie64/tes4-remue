@@ -16,3 +16,7 @@
 <p>Open <code>index.html</code> in a clone and select its <code>catalog</code> folder, or start the faster Python 3.11+ index below. Search 14,444,185 titles across 269 types, then use <b>Copy get</b> to retrieve an item. Downloads use your existing GitHub CLI sign-in.</p>
 <pre><code>python tools/parts.py serve</code></pre>
 <p>For terminal search, use <code>python tools/parts.py search SetStage</code>. For the complete offline tree, use <code>python tools/parts.py restore archive</code>. The <a href="catalog/volumes.json">release manifest</a> records filenames, volumes, sizes and SHA-256 checksums.</p>
+
+<h2>Unreal reconstruction</h2>
+<p><a href="reconstruction/OblivionParity">UE 5.9 Windows project</a> &middot; <a href="checkpoints/release-06/shared-systems-audit/qualification-release-06.json">Release 06 verification</a></p>
+<p>The November 29 checkpoint earned 68 of 100 weighted parity points. The project includes source, configuration, runtime content and local build tools. The qualification record lists the tested scenarios, limits and SHA-256 hashes for its supporting files. Paths in the original project notes and logs refer to the Nitro workspace.</p>

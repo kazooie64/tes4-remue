@@ -1,0 +1,470 @@
+{
+  "build": 19115871,
+  "source": "Original Atlas items plus the winning direct, unowned Apple reference 03FE91 in 00C1F3. Empty ownership fields encode known unowned; absent legacy ownership metadata remains unresolved.; added the two source-pinned, unowned Orange refs 03FEA3 and 03FEB4 in the normally reachable Bloated Float cell 00C1F3",
+  "cells": [
+    {
+      "cell": "Oblivion.esm:0008C1",
+      "owner": "",
+      "owner_type": "",
+      "owner_source": "unowned fields",
+      "items": [
+        {
+          "ref": "Oblivion.esm:0A3958",
+          "base": "Oblivion.esm:033668",
+          "name": "Cheese Wedge",
+          "name_source": "winning base EDID CheeseWedge / FULL LOC_FN_CheeseWedge; archived retail transcription",
+          "xyz": [
+            1796.8519287109375,
+            2130.642822265625,
+            -72.74120330810547
+          ],
+          "mesh": "item-0A3958.bin",
+          "reference_owner": "",
+          "reference_owner_type": "",
+          "effective_owner": "",
+          "effective_owner_source": "unowned fields",
+          "ref_record_flags": 0,
+          "cell_record_flags": 0,
+          "cell_data_flags_byte": 1,
+          "source_plugin": "Oblivion.esm",
+          "source_record_offset": 16432894,
+          "source_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+          "source_cell_plugin": "AltarESPMain.esp",
+          "source_cell_record_offset": 10406912,
+          "source_cell_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:003AAF",
+      "owner": "Oblivion.esm:02228F",
+      "items": [
+        {
+          "ref": "Oblivion.esm:0A20A9",
+          "base": "Oblivion.esm:023D89",
+          "name": "Bread Loaf",
+          "xyz": [
+            1250.3060302734375,
+            -635.3116455078125,
+            -432.4015197753906
+          ],
+          "mesh": "item-0A20A9.bin"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A8",
+          "base": "Oblivion.esm:023D89",
+          "name": "Bread Loaf",
+          "xyz": [
+            1252.840087890625,
+            -614.0751342773438,
+            -432.4219665527344
+          ],
+          "mesh": "item-0A20A8.bin"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:00C1F3",
+      "owner": "",
+      "owner_type": "",
+      "owner_source": "winning CELL 00C1F3 and both Orange REFR records have no XOWN field",
+      "items": [
+        {
+          "ref": "Oblivion.esm:03FE91",
+          "base": "Oblivion.esm:03365D",
+          "name": "Apple",
+          "name_source": "winning INGR EDID Apple / FULL LOC_FN_Apple",
+          "xyz": [
+            -5.026082515716553,
+            38.502357482910156,
+            490.86737060546875
+          ],
+          "tes_rotation": [
+            0.0,
+            0.7853984236717224,
+            0.0
+          ],
+          "scale": 1.0,
+          "visual_source": "ParityData/apple01-render.bin",
+          "reference_owner": "",
+          "reference_owner_type": "",
+          "effective_owner": "",
+          "effective_owner_source": "winning ref and cell have no XOWN owner field",
+          "ref_record_flags": 0,
+          "cell_record_flags": 0,
+          "source_plugin": "Oblivion.esm",
+          "source_record_offset": 16585558,
+          "source_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+          "source_cell_plugin": "AltarESPMain.esp",
+          "source_cell_record_offset": 10551170,
+          "source_cell_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca"
+        },
+        {
+          "ref": "Oblivion.esm:03FEA3",
+          "base": "Oblivion.esm:07588E",
+          "name": "Orange",
+          "name_source": "winning INGR EDID Orange / FULL Orange",
+          "xyz": [
+            141.2021026611328,
+            -184.3291015625,
+            489.91375732421875
+          ],
+          "mesh": "item-03FEA3.bin",
+          "reference_owner": "",
+          "reference_owner_type": "",
+          "effective_owner": "",
+          "effective_owner_source": "winning ref and cell have no XOWN owner field",
+          "source_plugin": "AltarESPMain.esp",
+          "source_record_offset": 10559303,
+          "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca"
+        },
+        {
+          "ref": "Oblivion.esm:03FEB4",
+          "base": "Oblivion.esm:07588E",
+          "name": "Orange",
+          "name_source": "winning INGR EDID Orange / FULL Orange",
+          "xyz": [
+            -105.5399169921875,
+            -184.98655700683594,
+            495.4861145019531
+          ],
+          "mesh": "item-03FEB4.bin",
+          "reference_owner": "",
+          "reference_owner_type": "",
+          "effective_owner": "",
+          "effective_owner_source": "winning ref and cell have no XOWN owner field",
+          "source_plugin": "Oblivion.esm",
+          "source_record_offset": 16583558,
+          "source_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:0302ED",
+      "owner": "Oblivion.esm:02228F",
+      "items": [
+        {
+          "ref": "Oblivion.esm:0A2030",
+          "base": "Oblivion.esm:023D89",
+          "name": "Bread Loaf",
+          "xyz": [
+            -289.7314453125,
+            1990.022705078125,
+            -16.02103042602539
+          ],
+          "mesh": "item-0A2030.bin"
+        },
+        {
+          "ref": "Oblivion.esm:0A2031",
+          "base": "Oblivion.esm:023D89",
+          "name": "Bread Loaf",
+          "xyz": [
+            -275.0224609375,
+            1987.66064453125,
+            -16.02147674560547
+          ],
+          "mesh": "item-0A2031.bin"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:0308BE",
+      "owner": "",
+      "owner_type": "",
+      "owner_source": "unowned fields",
+      "items": [
+        {
+          "ref": "Oblivion.esm:053ED9",
+          "base": "Oblivion.esm:033668",
+          "name": "Cheese Wedge",
+          "name_source": "winning base EDID CheeseWedge / FULL LOC_FN_CheeseWedge; archived retail transcription",
+          "xyz": [
+            -21.322303771972656,
+            884.6436767578125,
+            3.762732744216919
+          ],
+          "mesh": "item-053ED9.bin",
+          "reference_owner": "",
+          "reference_owner_type": "",
+          "effective_owner": "",
+          "effective_owner_source": "unowned fields",
+          "ref_record_flags": 0,
+          "cell_record_flags": 0,
+          "cell_data_flags_byte": 1,
+          "source_plugin": "Oblivion.esm",
+          "source_record_offset": 28634529,
+          "source_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+          "source_cell_plugin": "AltarESPMain.esp",
+          "source_cell_record_offset": 20694898,
+          "source_cell_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:0308D3",
+      "owner": "Oblivion.esm:00A27B",
+      "items": [
+        {
+          "ref": "Oblivion.esm:0096AA",
+          "base": "Oblivion.esm:07588E",
+          "name": "Orange",
+          "xyz": [
+            62.15713882446289,
+            -144.58642578125,
+            -76.00790405273438
+          ],
+          "mesh": "item-0096AA.bin"
+        },
+        {
+          "ref": "Oblivion.esm:0096AC",
+          "base": "Oblivion.esm:07588E",
+          "name": "Orange",
+          "xyz": [
+            60.1199951171875,
+            -147.25314331054688,
+            -74.28919219970703
+          ],
+          "mesh": "item-0096AC.bin"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:035DB0",
+      "owner": "Oblivion.esm:00A27B",
+      "items": [
+        {
+          "ref": "Oblivion.esm:009672",
+          "base": "Oblivion.esm:03369E",
+          "name": "Tomato",
+          "xyz": [
+            -181.51611328125,
+            155.60040283203125,
+            -223.12965393066406
+          ],
+          "mesh": "item-009672.bin"
+        },
+        {
+          "ref": "Oblivion.esm:009673",
+          "base": "Oblivion.esm:03369E",
+          "name": "Tomato",
+          "xyz": [
+            -186.23849487304688,
+            165.98553466796875,
+            -224.13525390625
+          ],
+          "mesh": "item-009673.bin"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:0477C9",
+      "owner": "",
+      "owner_type": "",
+      "owner_source": "Not an ownership claim; target is a stock sleeping surface.",
+      "items": [
+        {
+          "ref": "Oblivion.esm:0370ED",
+          "base": "Oblivion.esm:01D5BF",
+          "name": "Bedroll",
+          "action": "RestBed",
+          "prompt_action": "Sleep",
+          "xyz": [
+            2145.566650390625,
+            2201.187744140625,
+            7060.189453125
+          ],
+          "mesh": "",
+          "source_signature": "REFR",
+          "base_signature": "FURN",
+          "editor_id": "BedrollSideEntry",
+          "source_plugin": "AltarESPMain.esp",
+          "source_record_offset": 25647711,
+          "nif_path": "meshes/architecture/tents/sleepingmat01.nif",
+          "nif_sha256": "422e0f677899e290129e50f649ee2b440c334fb6259869a6e7e7b56c92a73e0d",
+          "source_rotation_tes": [
+            0.0,
+            0.0,
+            -0.6999977827072144
+          ],
+          "source_scale": 1.0,
+          "target_geometry_source": "The bed mesh is included in waterfront-abandoned-shack-legacy.bin section 2; target volume is an interaction proxy."
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:093CE0",
+      "owner": "Oblivion.esm:0897E7",
+      "owner_type": "NPC_",
+      "owner_source": "cell XOWN",
+      "items": [
+        {
+          "ref": "Oblivion.esm:08DFE0",
+          "base": "Oblivion.esm:033668",
+          "name": "Cheese Wedge",
+          "name_source": "winning base EDID CheeseWedge / FULL LOC_FN_CheeseWedge; archived retail transcription",
+          "xyz": [
+            300.28338623046875,
+            -109.92575073242188,
+            -57.53071975708008
+          ],
+          "mesh": "item-08DFE0.bin",
+          "reference_owner": "Oblivion.esm:0897E7",
+          "reference_owner_type": "NPC_",
+          "effective_owner": "Oblivion.esm:0897E7",
+          "effective_owner_source": "reference XOWN",
+          "ref_record_flags": 0,
+          "cell_record_flags": 0,
+          "cell_data_flags_byte": 33,
+          "source_plugin": "Oblivion.esm",
+          "source_record_offset": 32609924,
+          "source_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+          "source_cell_plugin": "AltarESPMain.esp",
+          "source_cell_record_offset": 23924333,
+          "source_cell_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:029571",
+      "owner": "",
+      "owner_type": "",
+      "items": [
+        {
+          "ref": "Oblivion.esm:02963A",
+          "base": "Oblivion.esm:024401",
+          "name": "Book",
+          "name_source": "generic BOOK record label; localized FULL key has no resolved text in the available source set",
+          "record_type": "BOOK",
+          "source_edid": "SKLxHeavyArmor1",
+          "source_full_key": "LOC_FN_SKLxHeavyArmor1",
+          "source_description_key": "LOC_BK_SKLxHeavyArmor1",
+          "book_skill_index": 6,
+          "book_data_hex": "0006190000000000803f",
+          "xyz": [
+            242.79391479492188,
+            -297.81982421875,
+            3.256103515625
+          ],
+          "mesh": "item-02963A.bin",
+          "source_plugin": "AltarESPMain.esp",
+          "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+          "source_base_record_offset": 2954033,
+          "source_reference_plugin": "Oblivion.esm",
+          "source_reference_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+          "source_reference_record_offset": 35402652,
+          "source_nif_path": "meshes/clutter/books/octavo01.nif",
+          "source_nif_sha256": "449d7b05983467445ca82eec63da3bb7af04b5710ed6ab85ab6e7e1fa47c2171",
+          "render_mesh_sha256": "275cc35c0304857b6066189f1b8a0322eec2c8429b7fd2501103de5589677ed8"
+        },
+        {
+          "ref": "Oblivion.esm:02963B",
+          "base": "Oblivion.esm:024402",
+          "name": "Book",
+          "name_source": "generic BOOK record label; localized FULL key has no resolved text in the available source set",
+          "record_type": "BOOK",
+          "source_edid": "SKLxHeavyArmor2",
+          "source_full_key": "LOC_FN_SKLxHeavyArmor2",
+          "source_description_key": "LOC_BK_SKLxHeavyArmor2",
+          "book_skill_index": 6,
+          "book_data_hex": "0006640000000000803f",
+          "xyz": [
+            265.64605712890625,
+            -293.80767822265625,
+            3.256101608276367
+          ],
+          "mesh": "item-02963B.bin",
+          "source_plugin": "AltarESPMain.esp",
+          "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+          "source_base_record_offset": 2954274,
+          "source_reference_plugin": "Oblivion.esm",
+          "source_reference_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+          "source_reference_record_offset": 35402592,
+          "source_nif_path": "meshes/clutter/books/folio04.nif",
+          "source_nif_sha256": "000881d8e207b02dd8c13eaf6ca4ccdaaa1a822d40485ad16f074cfa734d886e",
+          "render_mesh_sha256": "b8e3ca302c6088448cb3b1d982c1d62165fa358d912ae747a80bcb43ecb0a3da"
+        },
+        {
+          "ref": "Oblivion.esm:02963C",
+          "base": "Oblivion.esm:024403",
+          "name": "Book",
+          "name_source": "generic BOOK record label; localized FULL key has no resolved text in the available source set",
+          "record_type": "BOOK",
+          "source_edid": "SKLxHeavyArmor3",
+          "source_full_key": "LOC_FN_SKLxHeavyArmor3",
+          "source_description_key": "LOC_BK_SKLxHeavyArmor3",
+          "book_skill_index": 6,
+          "book_data_hex": "0006190000000000803f",
+          "xyz": [
+            289.4763488769531,
+            -297.5212707519531,
+            3.2560997009277344
+          ],
+          "mesh": "item-02963C.bin",
+          "source_plugin": "AltarESPMain.esp",
+          "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+          "source_base_record_offset": 2954697,
+          "source_reference_plugin": "Oblivion.esm",
+          "source_reference_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+          "source_reference_record_offset": 35402532,
+          "source_nif_path": "meshes/clutter/books/octavo03.nif",
+          "source_nif_sha256": "09bc7c67dec0bf42505137314fbb403645388c44dc0a2c2c01b4b6c123cc2985",
+          "render_mesh_sha256": "571b41e29b3998df944112aa5325726d29769d4cd7bf1a8ab314ccf7b21bf711"
+        },
+        {
+          "ref": "Oblivion.esm:02963D",
+          "base": "Oblivion.esm:024404",
+          "name": "Book",
+          "name_source": "generic BOOK record label; localized FULL key has no resolved text in the available source set",
+          "record_type": "BOOK",
+          "source_edid": "SKLxHeavyArmor4",
+          "source_full_key": "LOC_FN_SKLxHeavyArmor4",
+          "source_description_key": "LOC_BK_SKLxHeavyArmor4",
+          "book_skill_index": 6,
+          "book_data_hex": "0006190000000000803f",
+          "xyz": [
+            313.6224060058594,
+            -296.6376953125,
+            3.256101608276367
+          ],
+          "mesh": "item-02963D.bin",
+          "source_plugin": "AltarESPMain.esp",
+          "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+          "source_base_record_offset": 2955195,
+          "source_reference_plugin": "Oblivion.esm",
+          "source_reference_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+          "source_reference_record_offset": 35402472,
+          "source_nif_path": "meshes/clutter/books/octavo04.nif",
+          "source_nif_sha256": "b560f0c09b2be550f2ee20b93558963acb50bb9e852be72cc49a78a4f662dfa0",
+          "render_mesh_sha256": "36e9cf079d73a409fd67b02c4082ecaf12436f8f8e3f188374ce8e09cb5da7ec"
+        },
+        {
+          "ref": "Oblivion.esm:02963E",
+          "base": "Oblivion.esm:024405",
+          "name": "Book",
+          "name_source": "generic BOOK record label; localized FULL key has no resolved text in the available source set",
+          "record_type": "BOOK",
+          "source_edid": "SKLxHeavyArmor5",
+          "source_full_key": "LOC_FN_SKLxHeavyArmor5",
+          "source_description_key": "LOC_BK_SKLxHeavyArmor5",
+          "book_skill_index": 6,
+          "book_data_hex": "0006190000000000803f",
+          "xyz": [
+            341.27288818359375,
+            -297.2415771484375,
+            3.256103515625
+          ],
+          "mesh": "item-02963E.bin",
+          "source_plugin": "AltarESPMain.esp",
+          "source_plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+          "source_base_record_offset": 2955436,
+          "source_reference_plugin": "Oblivion.esm",
+          "source_reference_plugin_sha256": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70",
+          "source_reference_record_offset": 35402412,
+          "source_nif_path": "meshes/clutter/books/octavo02.nif",
+          "source_nif_sha256": "abf39c0b356aa9658ab753ea19c666e187cdc00bb644e2dca01b35fcd0df94d3",
+          "render_mesh_sha256": "d10a1d6adab6e46004418f969a491eb90cfbb8d1e7544ad7aba037eae72e353e"
+        }
+      ]
+    }
+  ]
+}

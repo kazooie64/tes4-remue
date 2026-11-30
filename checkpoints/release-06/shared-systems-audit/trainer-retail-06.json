@@ -1,0 +1,108 @@
+{
+  "executable_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "paired_receipt_sha256": "52cd65c7c66035e491c2e261f23cdfe01b8c96abd0ad923e12b98a5608e8cdbb",
+  "stock_receipt_sha256": "00f79cc24bb49450eacfaa049718bb052bab294657c07cb96bd7d74b153bdd32",
+  "cases": [
+    {
+      "stage": "postlesson",
+      "slot": "slot_a",
+      "checks": {
+        "cell": true,
+        "level": true,
+        "attributes": true,
+        "skills": true,
+        "xp": true
+      },
+      "retail_save_sha256": "1d92fc0757b3dea702ccfd8616ea282f2113cd96b70ea343d4d32ba45c6eeff8",
+      "retail_capture_sha256": "0aa70a412cc45e32dde9c2d0f6043cf26952e6c6356cd8c0b62e43bc65d71927",
+      "total_samples": 200,
+      "stable_samples": 197,
+      "level": 1,
+      "attributes": {
+        "Strength": 55,
+        "Intelligence": 40,
+        "Willpower": 40,
+        "Agility": 30,
+        "Speed": 30,
+        "Endurance": 55,
+        "Personality": 50,
+        "Luck": 50
+      },
+      "skill_ranks": {
+        "armorer": 31,
+        "athletics": 18,
+        "blade": 35,
+        "block": 34,
+        "blunt": 22,
+        "hand_to_hand": 15,
+        "heavy_armor": 43,
+        "alchemy": 7,
+        "alteration": 26,
+        "conjuration": 5,
+        "destruction": 28,
+        "illusion": 5,
+        "mysticism": 5,
+        "restoration": 17,
+        "acrobatics": 20,
+        "light_armor": 14,
+        "marksman": 12,
+        "mercantile": 15,
+        "security": 10,
+        "sneak": 12,
+        "speechcraft": 36
+      },
+      "xp": 5101.74169921875
+    },
+    {
+      "stage": "postlevel2",
+      "slot": "slot_b",
+      "checks": {
+        "cell": true,
+        "level": true,
+        "attributes": true,
+        "skills": true,
+        "xp": true
+      },
+      "retail_save_sha256": "96869f684d5d2f9850a878ee4ed244b4447a4a4537d86ee2da6563bd8b2c329c",
+      "retail_capture_sha256": "c3e2416c69301e209a5d5b84e5947d057316fab52450f2a5f4e9c8573e3e4869",
+      "total_samples": 200,
+      "stable_samples": 200,
+      "level": 2,
+      "attributes": {
+        "Strength": 59,
+        "Intelligence": 44,
+        "Willpower": 40,
+        "Agility": 30,
+        "Speed": 30,
+        "Endurance": 59,
+        "Personality": 50,
+        "Luck": 50
+      },
+      "skill_ranks": {
+        "armorer": 31,
+        "athletics": 18,
+        "blade": 35,
+        "block": 34,
+        "blunt": 22,
+        "hand_to_hand": 15,
+        "heavy_armor": 43,
+        "alchemy": 7,
+        "alteration": 26,
+        "conjuration": 5,
+        "destruction": 28,
+        "illusion": 5,
+        "mysticism": 5,
+        "restoration": 17,
+        "acrobatics": 20,
+        "light_armor": 14,
+        "marksman": 12,
+        "mercantile": 15,
+        "security": 10,
+        "sneak": 12,
+        "speechcraft": 36
+      },
+      "xp": 3101.74169921875
+    }
+  ],
+  "passed": true
+}

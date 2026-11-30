@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "ref": "Oblivion.esm:00BC82",
+      "base": "Oblivion.esm:00A27B",
+      "editor_id": "UlfgarFogEyeRef",
+      "signature": "ACHR",
+      "plugin": "Oblivion.esm",
+      "offset": 31475883,
+      "position": [
+        138.7082977294922,
+        264.49810791015625,
+        22.0654296875
+      ]
+    },
+    {
+      "ref": "Oblivion.esm:01586E",
+      "base": "Oblivion.esm:01559E",
+      "editor_id": "SEUnaArminaRef",
+      "signature": "ACHR",
+      "plugin": "Oblivion.esm",
+      "offset": 35072095,
+      "position": [
+        611.0828857421875,
+        61.79082489013672,
+        -248.09645080566406
+      ]
+    },
+    {
+      "ref": "Oblivion.esm:03FEA3",
+      "base": "Oblivion.esm:07588E",
+      "editor_id": null,
+      "signature": "REFR",
+      "plugin": "AltarESPMain.esp",
+      "offset": 10559303,
+      "position": [
+        141.2021026611328,
+        -184.3291015625,
+        489.91375732421875
+      ]
+    },
+    {
+      "ref": "Oblivion.esm:03FEB4",
+      "base": "Oblivion.esm:07588E",
+      "editor_id": null,
+      "signature": "REFR",
+      "plugin": "Oblivion.esm",
+      "offset": 16583558,
+      "position": [
+        -105.5399169921875,
+        -184.98655700683594,
+        495.4861145019531
+      ]
+    }
+  ],
+  "plugin_sha256": {
+    "AltarESPMain.esp": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+    "Oblivion.esm": "a26e21ea8c3041f8737ffb3a266129dedb7f8a88590625ecfecd5eb7f66b4a70"
+  },
+  "source_cell": "Oblivion.esm:00C1F3",
+  "orange_owner": ""
+}

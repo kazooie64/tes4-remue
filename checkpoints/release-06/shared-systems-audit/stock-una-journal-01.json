@@ -1,0 +1,106 @@
+{
+  "stock_build": 19115871,
+  "stage10": {
+    "key": "LOC_LE_SE38_STAGE10_LOG0",
+    "text": "Una Armina, the proprietor of the Museum of Oddities in Crucible, told me that she is always looking for new exhibits for her museum. If I find anything \"odd,\" I should bring it to her.",
+    "plugin": "AltarESPMain.esp",
+    "plugin_sha256": "1771d044249ccf20577711a0d5692dce785812a761cb46d0ac345224af2060ca",
+    "record_offset": 53500951,
+    "locres_sha256": "3ea35f3677c228c29992d597aa6dfb12975971e363addc5282a42a54b3b66deb",
+    "stage5_has_journal_text": false
+  },
+  "slots": [
+    {
+      "file": "SolUnaGreetingOnly29 53, Playing Time 12.38.43 - Ragnarock - LOC_FN_SENSMuseumofOddities, Level 1.sav",
+      "sha256": "9dd3ba047cc4f4034da792876aa1bf2ceae241f2403654480d6ef2073611c2b9",
+      "cell": "LOC_FN_SENSMuseumofOddities",
+      "done": [
+        10
+      ],
+      "complete": false,
+      "dated_entries": [
+        {
+          "stage": 10,
+          "entry_in_stage": 0,
+          "ordinal": 1,
+          "day": 244,
+          "year": 433,
+          "payload_offset": 13
+        }
+      ],
+      "journal": [
+        "Una Armina, the proprietor of the Museum of Oddities in Crucible, told me that she is always looking for new exhibits for her museum. If I find anything \"odd,\" I should bring it to her."
+      ],
+      "opaque_script_bytes": 3,
+      "opaque_script_sha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c"
+    },
+    {
+      "file": "SolUnaGreetingReload29 54, Playing Time 12.39.42 - Ragnarock - LOC_FN_SENSMuseumofOddities, Level 1.sav",
+      "sha256": "9dfd55087a4d374f7ce9c87c6285219b8f4808fdc75b4629352a643c4696fcbf",
+      "cell": "LOC_FN_SENSMuseumofOddities",
+      "done": [
+        10
+      ],
+      "complete": false,
+      "dated_entries": [
+        {
+          "stage": 10,
+          "entry_in_stage": 0,
+          "ordinal": 1,
+          "day": 244,
+          "year": 433,
+          "payload_offset": 13
+        }
+      ],
+      "journal": [
+        "Una Armina, the proprietor of the Museum of Oddities in Crucible, told me that she is always looking for new exhibits for her museum. If I find anything \"odd,\" I should bring it to her."
+      ],
+      "opaque_script_bytes": 3,
+      "opaque_script_sha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c"
+    },
+    {
+      "file": "SolUnaMuseumBefore29 51, Playing Time 12.35.36 - Ragnarock - LOC_FN_SENSMuseumofOddities, Level 1.sav",
+      "sha256": "6f5f6b2e009d6dbd4fc61d054e82abeb11b63527473dc46e800385977d6ee1b0",
+      "cell": "LOC_FN_SENSMuseumofOddities",
+      "done": [],
+      "complete": null,
+      "dated_entries": [],
+      "journal": [],
+      "opaque_script_bytes": 3,
+      "opaque_script_sha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c"
+    },
+    {
+      "file": "SolUnaTourAfter29 52, Playing Time 12.42.32 - Ragnarock - LOC_FN_SENSMuseumofOddities, Level 1.sav",
+      "sha256": "1da85b6cbad28a2b34f1c2a3a7e37bad661a6efff48199123e6c2a87daf27c07",
+      "cell": "LOC_FN_SENSMuseumofOddities",
+      "done": [
+        5,
+        10
+      ],
+      "complete": false,
+      "dated_entries": [
+        {
+          "stage": 5,
+          "entry_in_stage": 0,
+          "ordinal": 0,
+          "day": 244,
+          "year": 433,
+          "payload_offset": 5
+        },
+        {
+          "stage": 10,
+          "entry_in_stage": 0,
+          "ordinal": 1,
+          "day": 244,
+          "year": 433,
+          "payload_offset": 13
+        }
+      ],
+      "journal": [
+        "Una Armina, the proprietor of the Museum of Oddities in Crucible, told me that she is always looking for new exhibits for her museum. If I find anything \"odd,\" I should bring it to her."
+      ],
+      "opaque_script_bytes": 51,
+      "opaque_script_sha256": "0562ae6b1ab7b6f205733464c3153575c76f1f7b6513b05e7cb3d4dbbf2c151b"
+    }
+  ]
+}

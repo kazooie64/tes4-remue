@@ -1,0 +1,4659 @@
+{
+  "build": 19115871,
+  "description": "Winning placed refs with indexed model paths; status is implementation coverage, not gameplay parity.",
+  "cells": [
+    {
+      "cell": "Oblivion.esm:035DB0",
+      "counts": {
+        "imported_legacy_model": 20,
+        "model_available_not_imported_ALCH": 7,
+        "model_available_not_imported_MISC": 9,
+        "imported_individual_item": 2,
+        "model_available_not_imported_INGR": 1,
+        "no_indexed_nif_model": 1,
+        "model_available_not_imported_STAT": 1
+      },
+      "refs": [
+        {
+          "ref": "Oblivion.esm:009662",
+          "base": "Oblivion.esm:02445D",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009663",
+          "base": "Oblivion.esm:02445E",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009664",
+          "base": "Oblivion.esm:024452",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecrate06.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009665",
+          "base": "Oblivion.esm:024947",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/sack01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009666",
+          "base": "Oblivion.esm:024948",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/sack02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009667",
+          "base": "Oblivion.esm:010593",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/barset/middlewinerack05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009668",
+          "base": "Oblivion.esm:010593",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/barset/middlewinerack05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009669",
+          "base": "Oblivion.esm:037F81",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle03.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:00966A",
+          "base": "Oblivion.esm:010590",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/barset/middlewinerack02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00966B",
+          "base": "Oblivion.esm:037F7F",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle01.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:00966C",
+          "base": "Oblivion.esm:037F7F",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle01.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:00966D",
+          "base": "Oblivion.esm:037F7F",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle01.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:00966E",
+          "base": "Oblivion.esm:037F7F",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle01.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:00966F",
+          "base": "Oblivion.esm:037F7F",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle01.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:009670",
+          "base": "Oblivion.esm:037F7F",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle01.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:009671",
+          "base": "Oblivion.esm:024D92",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerthatchbasket02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:009672",
+          "base": "Oblivion.esm:03369E",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/tomatoe01.nif"
+          ],
+          "status": "imported_individual_item"
+        },
+        {
+          "ref": "Oblivion.esm:009673",
+          "base": "Oblivion.esm:03369E",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/tomatoe01.nif"
+          ],
+          "status": "imported_individual_item"
+        },
+        {
+          "ref": "Oblivion.esm:009674",
+          "base": "Oblivion.esm:033681",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/lettuce01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:009675",
+          "base": "Oblivion.esm:01F1DE",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowercuptan03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:009676",
+          "base": "Oblivion.esm:0104CB",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerclassmug01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:009677",
+          "base": "Oblivion.esm:0105D5",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerclassbowl01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:009678",
+          "base": "Oblivion.esm:01F1DE",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowercuptan03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:009679",
+          "base": "Oblivion.esm:01F1E1",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerjugtan03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00967A",
+          "base": "Oblivion.esm:019118",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerclassplate01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00967B",
+          "base": "Oblivion.esm:019118",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerclassplate01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00967C",
+          "base": "Oblivion.esm:0104C9",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerclasscup03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00967D",
+          "base": "Oblivion.esm:035F9B",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/anvil/anvildoormc01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00968C",
+          "base": "Oblivion.esm:024BB0",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/lampsconce01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00968D",
+          "base": "Oblivion.esm:00968A",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/ironlamphangingshort01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00968E",
+          "base": "Oblivion.esm:00968A",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/ironlamphangingshort01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00968F",
+          "base": "Oblivion.esm:024BB0",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/lampsconce01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009690",
+          "base": "Oblivion.esm:024BB0",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/lampsconce01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009692",
+          "base": "Oblivion.esm:009691",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:00975B",
+          "base": "Oblivion.esm:02F194",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/lowerclass/lowerclasschair02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00975C",
+          "base": "Oblivion.esm:024947",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/sack01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009762",
+          "base": "Oblivion.esm:01C69B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclassrugoval01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009767",
+          "base": "Oblivion.esm:024DAB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/farm/firelogpile01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:035DB7",
+          "base": "Oblivion.esm:009661",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/architecture/anvil/lighthousebase01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:035DBD",
+          "base": "Oblivion.esm:035F9B",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/anvil/anvildoormc01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0652AE",
+          "base": "Oblivion.esm:000003",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/marker_north.nif"
+          ],
+          "status": "model_available_not_imported_STAT"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:0308D3",
+      "counts": {
+        "imported_legacy_model": 40,
+        "model_available_not_imported_MISC": 23,
+        "no_indexed_nif_model": 4,
+        "imported_individual_item": 2,
+        "model_available_not_imported_INGR": 9,
+        "model_available_not_imported_ALCH": 3,
+        "model_available_not_imported_BOOK": 3,
+        "skipped: door outside filtered atlas": 1,
+        "model_available_not_imported_CLOT": 3,
+        "unsupported_npc": 1,
+        "model_available_not_imported_STAT": 1,
+        "model_available_not_imported_FLOR": 1
+      },
+      "refs": [
+        {
+          "ref": "Oblivion.esm:00356E",
+          "base": "Oblivion.esm:02ECFF",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlesinglebed02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00356F",
+          "base": "Oblivion.esm:02493F",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlecupboard01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:003570",
+          "base": "Oblivion.esm:0A496D",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlechest02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:003571",
+          "base": "Oblivion.esm:030222",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middletapestry11a.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:003572",
+          "base": "Oblivion.esm:030228",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middletapestry14a.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:003574",
+          "base": "Oblivion.esm:024465",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlecupboard01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:003575",
+          "base": "Oblivion.esm:029AFC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlebookshelf03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:003576",
+          "base": "Oblivion.esm:02ECE4",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:003577",
+          "base": "Oblivion.esm:02F1AF",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlestool01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00965F",
+          "base": "Oblivion.esm:01C756",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclassrugcircle01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009660",
+          "base": "Oblivion.esm:01C69B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclassrugoval01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009694",
+          "base": "Oblivion.esm:0105A8",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middletable02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009695",
+          "base": "Oblivion.esm:02F269",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlestool01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009696",
+          "base": "Oblivion.esm:02F269",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlestool01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009697",
+          "base": "Oblivion.esm:0930C6",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/paintings/middlepaintinglandscape01a.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009699",
+          "base": "Oblivion.esm:022537",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebowltan03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00969A",
+          "base": "Oblivion.esm:022547",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlepitchertan02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00969B",
+          "base": "Oblivion.esm:022548",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlepitchertan03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00969C",
+          "base": "Oblivion.esm:02253A",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecuptan01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00969D",
+          "base": "Oblivion.esm:01CB82",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/firewoodgrate.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00969E",
+          "base": "Oblivion.esm:02CF7C",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/fire/fireopensmall.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00969F",
+          "base": "Oblivion.esm:0242FC",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096A0",
+          "base": "Oblivion.esm:02FF16",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/middlecandlestickfloor02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096A1",
+          "base": "Oblivion.esm:024300",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096A2",
+          "base": "Oblivion.esm:024301",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096A3",
+          "base": "Oblivion.esm:02467C",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096A4",
+          "base": "Oblivion.esm:024D96",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/middlebowltancandles01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096A5",
+          "base": "Oblivion.esm:022536",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebowltan02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096A6",
+          "base": "Oblivion.esm:02253B",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecuptan02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096A7",
+          "base": "Oblivion.esm:022546",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlepitchertan01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096A8",
+          "base": "Oblivion.esm:02254F",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleplatetan02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096A9",
+          "base": "Oblivion.esm:022550",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middletankardtan01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096AA",
+          "base": "Oblivion.esm:07588E",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/orange01.nif"
+          ],
+          "status": "imported_individual_item"
+        },
+        {
+          "ref": "Oblivion.esm:0096AB",
+          "base": "Oblivion.esm:03369E",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/tomatoe01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0096AC",
+          "base": "Oblivion.esm:07588E",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/orange01.nif"
+          ],
+          "status": "imported_individual_item"
+        },
+        {
+          "ref": "Oblivion.esm:0096AD",
+          "base": "Oblivion.esm:033668",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/cheese01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0096AE",
+          "base": "Oblivion.esm:0008DA",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/foldedcloth01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096AF",
+          "base": "Oblivion.esm:037F81",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle03.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0096B0",
+          "base": "Oblivion.esm:037F80",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle02.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0096B1",
+          "base": "Oblivion.esm:022554",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleurntan01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096B2",
+          "base": "Oblivion.esm:022558",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlevasetan01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096B3",
+          "base": "Oblivion.esm:01C852",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middletable07.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096B4",
+          "base": "Oblivion.esm:01C75C",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclassrugsquare02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096B5",
+          "base": "Oblivion.esm:024448",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096B6",
+          "base": "Oblivion.esm:024D92",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerthatchbasket02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096B7",
+          "base": "Oblivion.esm:0250FF",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/farm/broomfarm01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096B8",
+          "base": "Oblivion.esm:03369B",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/ingredsweetroll.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0096BA",
+          "base": "Oblivion.esm:02456A",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/quarto01.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0096BB",
+          "base": "Oblivion.esm:024558",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo03.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0096BC",
+          "base": "Oblivion.esm:0008DC",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/foldedcloth02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096BD",
+          "base": "Oblivion.esm:01C666",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/magesguild/hourglass01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096BE",
+          "base": "Oblivion.esm:02507E",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/upperclass/upperpitchercermic02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096BF",
+          "base": "Oblivion.esm:02507F",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/upperclass/upperplateceramic01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096C1",
+          "base": "Oblivion.esm:025205",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/farm/yarn01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096C2",
+          "base": "Oblivion.esm:0A4975",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlechest01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096C3",
+          "base": "Oblivion.esm:024947",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/sack01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096C4",
+          "base": "Oblivion.esm:024947",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/sack01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096C5",
+          "base": "Oblivion.esm:01C621",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlelectern02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096C6",
+          "base": "Oblivion.esm:01C69B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclassrugoval01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096CA",
+          "base": "Oblivion.esm:0096C9",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/anvil/anvildoormcanim01.nif"
+          ],
+          "status": "skipped: door outside filtered atlas"
+        },
+        {
+          "ref": "Oblivion.esm:0096CB",
+          "base": "Oblivion.esm:02253B",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecuptan02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096CD",
+          "base": "Oblivion.esm:022556",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleurntan03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096CE",
+          "base": "Oblivion.esm:022535",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebowltan01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0096D0",
+          "base": "Oblivion.esm:03365D",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/apple01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0096D1",
+          "base": "Oblivion.esm:033663",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/blackberry01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0096D2",
+          "base": "Oblivion.esm:033663",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/blackberry01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0096D3",
+          "base": "Oblivion.esm:024945",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/sack01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0096D4",
+          "base": "Oblivion.esm:01C886",
+          "signature": "CLOT",
+          "model_paths": [
+            "meshes/clothes/middleclass/03/m/shoes.nif"
+          ],
+          "status": "model_available_not_imported_CLOT"
+        },
+        {
+          "ref": "Oblivion.esm:0096D5",
+          "base": "Oblivion.esm:000BEA",
+          "signature": "CLOT",
+          "model_paths": [
+            "meshes/clothes/middleclass/04/m/shoes.nif"
+          ],
+          "status": "model_available_not_imported_CLOT"
+        },
+        {
+          "ref": "Oblivion.esm:009758",
+          "base": "Oblivion.esm:0930B8",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/paintings/middlepaintingfarmhouse01c.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:009759",
+          "base": "Oblivion.esm:030226",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middletapestry13a.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00975A",
+          "base": "Oblivion.esm:0229AF",
+          "signature": "CLOT",
+          "model_paths": [
+            "meshes/clothes/middleclass/01/m/shoes.nif"
+          ],
+          "status": "model_available_not_imported_CLOT"
+        },
+        {
+          "ref": "Oblivion.esm:00BC82",
+          "base": "Oblivion.esm:00A27B",
+          "signature": "NPC_",
+          "model_paths": [
+            "meshes/characters/_male/skeleton.nif"
+          ],
+          "status": "unsupported_npc"
+        },
+        {
+          "ref": "Oblivion.esm:02700F",
+          "base": "Oblivion.esm:00000F",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/goldcoin01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0308E5",
+          "base": "Oblivion.esm:0034AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/architecture/anvil/anvillighthouseinterior01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0308E8",
+          "base": "Oblivion.esm:035F9B",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/anvil/anvildoormc01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:035DB4",
+          "base": "Oblivion.esm:035F9B",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/anvil/anvildoormc01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:035DB5",
+          "base": "Oblivion.esm:035F9B",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/anvil/anvildoormc01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:035DB6",
+          "base": "Oblivion.esm:035F9B",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/anvil/anvildoormc01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0652F7",
+          "base": "Oblivion.esm:000003",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/marker_north.nif"
+          ],
+          "status": "model_available_not_imported_STAT"
+        },
+        {
+          "ref": "Oblivion.esm:06F0C3",
+          "base": "Oblivion.esm:01DB09",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/dungeons/misc/rfdbowl01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:06F0C4",
+          "base": "Oblivion.esm:18535D",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/dungeons/sewers/sewertrashpile03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:06F0C5",
+          "base": "Oblivion.esm:18535D",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/dungeons/sewers/sewertrashpile03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:06F0C6",
+          "base": "Oblivion.esm:066A26",
+          "signature": "FLOR",
+          "model_paths": [
+            "meshes/plants/floranirnrootmini.nif"
+          ],
+          "status": "model_available_not_imported_FLOR"
+        },
+        {
+          "ref": "Oblivion.esm:06F0C7",
+          "base": "Oblivion.esm:06B1CF",
+          "signature": "SOUN",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0AE563",
+          "base": "Oblivion.esm:023D89",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/bread01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0AE569",
+          "base": "Oblivion.esm:03369B",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/ingredsweetroll.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0AE56A",
+          "base": "Oblivion.esm:03369B",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/ingredsweetroll.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0AE56C",
+          "base": "Oblivion.esm:0461B4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/upperclass/upperbench01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0AE56D",
+          "base": "Oblivion.esm:0B1200",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/alebottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0AE56E",
+          "base": "Oblivion.esm:0243F3",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo02.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:003AAF",
+      "counts": {
+        "imported_legacy_model": 102,
+        "skipped: door outside filtered atlas": 3,
+        "model_available_not_imported_WEAP": 5,
+        "model_available_not_imported_STAT": 2,
+        "no_indexed_nif_model": 6,
+        "model_available_not_imported_MISC": 7,
+        "model_available_not_imported_ARMO": 4,
+        "model_available_not_imported_ALCH": 6,
+        "model_available_not_imported_INGR": 4,
+        "imported_individual_item": 2,
+        "model_available_not_imported_CLOT": 4,
+        "model_available_not_imported_BOOK": 5,
+        "model_available_not_imported_AMMO": 1
+      },
+      "refs": [
+        {
+          "ref": "Oblivion.esm:003ABA",
+          "base": "Oblivion.esm:0191AC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:003ABB",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:003ABC",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:003AC1",
+          "base": "Oblivion.esm:000CD7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/bowrackwall01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0042D4",
+          "base": "Oblivion.esm:0191AC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0042D5",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0042D6",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0042D7",
+          "base": "Oblivion.esm:000CD7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/bowrackwall01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00483B",
+          "base": "Oblivion.esm:024446",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped04.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005053",
+          "base": "Oblivion.esm:02493F",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlecupboard01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005054",
+          "base": "Oblivion.esm:02493F",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlecupboard01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005055",
+          "base": "Oblivion.esm:024454",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlechest01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005056",
+          "base": "Oblivion.esm:024456",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlechest02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00505C",
+          "base": "Oblivion.esm:04D4A2",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/bruma/brumadoorupperload01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521F5",
+          "base": "Oblivion.esm:0521F4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/architecture/bruma/brumafightguildbase01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521F6",
+          "base": "Oblivion.esm:049180",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/bruma/brudoorupperfull02.nif"
+          ],
+          "status": "skipped: door outside filtered atlas"
+        },
+        {
+          "ref": "Oblivion.esm:0521F7",
+          "base": "Oblivion.esm:049180",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/bruma/brudoorupperfull02.nif"
+          ],
+          "status": "skipped: door outside filtered atlas"
+        },
+        {
+          "ref": "Oblivion.esm:0521F8",
+          "base": "Oblivion.esm:049180",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/bruma/brudoorupperfull02.nif"
+          ],
+          "status": "skipped: door outside filtered atlas"
+        },
+        {
+          "ref": "Oblivion.esm:0521FA",
+          "base": "Oblivion.esm:0298DC",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlesinglebed01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521FB",
+          "base": "Oblivion.esm:02ED06",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlesinglebed01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521FC",
+          "base": "Oblivion.esm:0298DC",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlesinglebed01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521FD",
+          "base": "Oblivion.esm:02ED06",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlesinglebed01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521FE",
+          "base": "Oblivion.esm:02ECE4",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521FF",
+          "base": "Oblivion.esm:02ECD0",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052200",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052201",
+          "base": "Oblivion.esm:000C4A",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052202",
+          "base": "Oblivion.esm:000C4A",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052203",
+          "base": "Oblivion.esm:01C821",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/shieldbronze.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052205",
+          "base": "Oblivion.esm:01C75C",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclassrugsquare02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052206",
+          "base": "Oblivion.esm:01C73B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclassrugsquare01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052207",
+          "base": "Oblivion.esm:01C758",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclassrugcircle02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052208",
+          "base": "Oblivion.esm:019208",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarrelopen01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052209",
+          "base": "Oblivion.esm:02493F",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlecupboard01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:05220A",
+          "base": "Oblivion.esm:01C75C",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclassrugsquare02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:05220B",
+          "base": "Oblivion.esm:024462",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middledrawers02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:05220C",
+          "base": "Oblivion.esm:02ECE4",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:05220D",
+          "base": "Oblivion.esm:000D7F",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/battleaxe.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:05220E",
+          "base": "Oblivion.esm:024458",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middledesk01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:05220F",
+          "base": "Oblivion.esm:02ECD0",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052210",
+          "base": "Oblivion.esm:02ECD0",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052211",
+          "base": "Oblivion.esm:024458",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middledesk01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:065F21",
+          "base": "Oblivion.esm:000003",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/marker_north.nif"
+          ],
+          "status": "model_available_not_imported_STAT"
+        },
+        {
+          "ref": "Oblivion.esm:06740C",
+          "base": "Oblivion.esm:00003B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/markerx.nif"
+          ],
+          "status": "model_available_not_imported_STAT"
+        },
+        {
+          "ref": "Oblivion.esm:0A2069",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A206A",
+          "base": "Oblivion.esm:01915B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A206B",
+          "base": "Oblivion.esm:0191AC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A206C",
+          "base": "Oblivion.esm:000CD7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/bowrackwall01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A206D",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A206E",
+          "base": "Oblivion.esm:01915B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A206F",
+          "base": "Oblivion.esm:0191AC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2070",
+          "base": "Oblivion.esm:000CD7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/bowrackwall01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2071",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2072",
+          "base": "Oblivion.esm:01915B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2073",
+          "base": "Oblivion.esm:0191AC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2074",
+          "base": "Oblivion.esm:000CD7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/bowrackwall01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2075",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2076",
+          "base": "Oblivion.esm:01915B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2077",
+          "base": "Oblivion.esm:0191AC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2078",
+          "base": "Oblivion.esm:000CD7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/bowrackwall01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2079",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A207A",
+          "base": "Oblivion.esm:01915B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A207B",
+          "base": "Oblivion.esm:0191AC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A207C",
+          "base": "Oblivion.esm:000CD7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/bowrackwall01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A207D",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A207E",
+          "base": "Oblivion.esm:01915B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A207F",
+          "base": "Oblivion.esm:0191AC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2080",
+          "base": "Oblivion.esm:000CD7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/bowrackwall01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2081",
+          "base": "Oblivion.esm:0191AB",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2082",
+          "base": "Oblivion.esm:01915B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2083",
+          "base": "Oblivion.esm:0191AC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/candlefat02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2084",
+          "base": "Oblivion.esm:000CD7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/bowrackwall01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2085",
+          "base": "Oblivion.esm:0247F6",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2086",
+          "base": "Oblivion.esm:028BF3",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2087",
+          "base": "Oblivion.esm:026F8B",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2088",
+          "base": "Oblivion.esm:024454",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlechest01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2089",
+          "base": "Oblivion.esm:024454",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlechest01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A208A",
+          "base": "Oblivion.esm:024454",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlechest01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A208B",
+          "base": "Oblivion.esm:024454",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlechest01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A208C",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A208D",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A208E",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A208F",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2090",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2091",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2092",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2093",
+          "base": "Oblivion.esm:028BF3",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2094",
+          "base": "Oblivion.esm:0247F6",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2095",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2096",
+          "base": "Oblivion.esm:0247F6",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2097",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2098",
+          "base": "Oblivion.esm:0A209A",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/middlebowltancandles01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2099",
+          "base": "Oblivion.esm:0105F9",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middletable05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A209B",
+          "base": "Oblivion.esm:0105F9",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middletable05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A209C",
+          "base": "Oblivion.esm:02ECD1",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A209D",
+          "base": "Oblivion.esm:01C5E0",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middleshelf02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A209E",
+          "base": "Oblivion.esm:01BBCB",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/artsupplies/paintbrushjar01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A209F",
+          "base": "Oblivion.esm:02319B",
+          "signature": "ARMO",
+          "model_paths": [
+            "meshes/armor/thief/m/boots.nif"
+          ],
+          "status": "model_available_not_imported_ARMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A0",
+          "base": "Oblivion.esm:025058",
+          "signature": "ARMO",
+          "model_paths": [
+            "meshes/armor/leather/shield.nif"
+          ],
+          "status": "model_available_not_imported_ARMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A1",
+          "base": "Oblivion.esm:01C624",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterbowl01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A2",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A3",
+          "base": "Oblivion.esm:033690",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/ingredrice01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A4",
+          "base": "Oblivion.esm:03369E",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/tomatoe01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A5",
+          "base": "Oblivion.esm:03369E",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/tomatoe01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A6",
+          "base": "Oblivion.esm:019171",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/dagger.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A7",
+          "base": "Oblivion.esm:02477F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/middlecandlestickfloor03off.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A8",
+          "base": "Oblivion.esm:023D89",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/bread01.nif"
+          ],
+          "status": "imported_individual_item"
+        },
+        {
+          "ref": "Oblivion.esm:0A20A9",
+          "base": "Oblivion.esm:023D89",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/bread01.nif"
+          ],
+          "status": "imported_individual_item"
+        },
+        {
+          "ref": "Oblivion.esm:0A20AA",
+          "base": "Oblivion.esm:033668",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/cheese01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A20AB",
+          "base": "Oblivion.esm:00FD93",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20AC",
+          "base": "Oblivion.esm:00FD93",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20AD",
+          "base": "Oblivion.esm:00FD93",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20AE",
+          "base": "Oblivion.esm:01C626",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20AF",
+          "base": "Oblivion.esm:000B86",
+          "signature": "CLOT",
+          "model_paths": [
+            "meshes/clothes/middleclass/04/m/shirt.nif"
+          ],
+          "status": "model_available_not_imported_CLOT"
+        },
+        {
+          "ref": "Oblivion.esm:0A20B0",
+          "base": "Oblivion.esm:0229AD",
+          "signature": "CLOT",
+          "model_paths": [
+            "meshes/clothes/middleclass/01/m/shirt.nif"
+          ],
+          "status": "model_available_not_imported_CLOT"
+        },
+        {
+          "ref": "Oblivion.esm:0A20B1",
+          "base": "Oblivion.esm:0930B3",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/paintings/middlepaintingelvenruins01b.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20B2",
+          "base": "Oblivion.esm:0930B6",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/paintings/middlepaintingfarmhouse01a.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20B3",
+          "base": "Oblivion.esm:000C4A",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20B4",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20B5",
+          "base": "Oblivion.esm:0930BC",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/paintings/middlepaintingforest01c.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20B6",
+          "base": "Oblivion.esm:0105F9",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middletable05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20B7",
+          "base": "Oblivion.esm:024558",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo03.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A20B8",
+          "base": "Oblivion.esm:024558",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo03.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A20B9",
+          "base": "Oblivion.esm:024945",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/sack01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20BA",
+          "base": "Oblivion.esm:024947",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/sack01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20BB",
+          "base": "Oblivion.esm:024948",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/sack02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20BC",
+          "base": "Oblivion.esm:024948",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/sack02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20BD",
+          "base": "Oblivion.esm:02ECE4",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20BE",
+          "base": "Oblivion.esm:02444D",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecrate01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20BF",
+          "base": "Oblivion.esm:02444E",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecrate02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20C0",
+          "base": "Oblivion.esm:02444F",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecrate03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20C1",
+          "base": "Oblivion.esm:024450",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecrate04.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20C2",
+          "base": "Oblivion.esm:024451",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecrate05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20C3",
+          "base": "Oblivion.esm:024452",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecrate06.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20C4",
+          "base": "Oblivion.esm:000E1F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/weaponracktall01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20C5",
+          "base": "Oblivion.esm:000C0D",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/shortsword.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A20C6",
+          "base": "Oblivion.esm:000C0D",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/shortsword.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A20C7",
+          "base": "Oblivion.esm:000C0D",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/shortsword.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A20C8",
+          "base": "Oblivion.esm:017829",
+          "signature": "AMMO",
+          "model_paths": [
+            "meshes/weapons/iron/arrow.nif"
+          ],
+          "status": "model_available_not_imported_AMMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A20C9",
+          "base": "Oblivion.esm:01C6CE",
+          "signature": "ARMO",
+          "model_paths": [
+            "meshes/armor/iron/m/helmet.nif"
+          ],
+          "status": "model_available_not_imported_ARMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A20CA",
+          "base": "Oblivion.esm:024764",
+          "signature": "ARMO",
+          "model_paths": [
+            "meshes/armor/fur/m/greaves.nif"
+          ],
+          "status": "model_available_not_imported_ARMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A2CEB",
+          "base": "Oblivion.esm:068C13",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/scroll04.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2CEE",
+          "base": "Oblivion.esm:154CD8",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/parchment01.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2DCB",
+          "base": "Oblivion.esm:0AA288",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/quarto02.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2E8E",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A2FED",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A3049",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A3459",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A381C",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A381D",
+          "base": "Oblivion.esm:064F7B",
+          "signature": "CLOT",
+          "model_paths": [
+            "meshes/clothes/middleclass/mcpantskungfublk/m/pants.nif"
+          ],
+          "status": "model_available_not_imported_CLOT"
+        },
+        {
+          "ref": "Oblivion.esm:0A3836",
+          "base": "Oblivion.esm:038012",
+          "signature": "CLOT",
+          "model_paths": [
+            "meshes/clothes/ring/ringcopper.nif"
+          ],
+          "status": "model_available_not_imported_CLOT"
+        },
+        {
+          "ref": "Oblivion.esm:0C85DF",
+          "base": "Oblivion.esm:00000C",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/repairhammer.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        }
+      ]
+    },
+    {
+      "cell": "Oblivion.esm:0302ED",
+      "counts": {
+        "imported_legacy_model": 95,
+        "skipped: conversion: converted archive digest mismatch meshes/furniture/upperclass/upperexecdesk01.nif": 1,
+        "model_available_not_imported_MISC": 56,
+        "model_available_not_imported_ALCH": 12,
+        "model_available_not_imported_STAT": 5,
+        "skipped: door outside filtered atlas": 3,
+        "unsupported_npc": 3,
+        "no_indexed_nif_model": 4,
+        "model_available_not_imported_ARMO": 5,
+        "model_available_not_imported_WEAP": 12,
+        "imported_individual_item": 2,
+        "model_available_not_imported_INGR": 8,
+        "model_available_not_imported_AMMO": 5,
+        "model_available_not_imported_BOOK": 16,
+        "model_available_not_imported_CLOT": 2
+      },
+      "refs": [
+        {
+          "ref": "Oblivion.esm:00508B",
+          "base": "Oblivion.esm:0930B8",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/paintings/middlepaintingfarmhouse01c.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00508C",
+          "base": "Oblivion.esm:0930AE",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/paintings/middlepaintingchorrolcath01a.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00508F",
+          "base": "Oblivion.esm:01C6A5",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middletablerround01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005093",
+          "base": "Oblivion.esm:01C5E0",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middleshelf02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005094",
+          "base": "Oblivion.esm:01C5E0",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middleshelf02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050A0",
+          "base": "Oblivion.esm:024BAC",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/chandelier04.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050A4",
+          "base": "Oblivion.esm:0930C8",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/paintings/middlepaintinglandscape01c.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050A6",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050AA",
+          "base": "Oblivion.esm:01C647",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/upperclass/upperclassrugcircle01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050B0",
+          "base": "Oblivion.esm:000C04",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/bowrackfloor01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050B8",
+          "base": "Oblivion.esm:024791",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/candlefat03fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050B9",
+          "base": "Oblivion.esm:02478F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/candlefat02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050BC",
+          "base": "Oblivion.esm:024951",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/upperclass/upperexecdesk01.nif"
+          ],
+          "status": "skipped: conversion: converted archive digest mismatch meshes/furniture/upperclass/upperexecdesk01.nif"
+        },
+        {
+          "ref": "Oblivion.esm:0050CB",
+          "base": "Oblivion.esm:024A7A",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/upperclass/upperchest02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050CF",
+          "base": "Oblivion.esm:01CA41",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarrelholder01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050D0",
+          "base": "Oblivion.esm:01CA46",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped04.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050F1",
+          "base": "Oblivion.esm:024801",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050F2",
+          "base": "Oblivion.esm:02445B",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0050F3",
+          "base": "Oblivion.esm:01C626",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0050F7",
+          "base": "Oblivion.esm:01C61F",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterpitcher01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0050FB",
+          "base": "Oblivion.esm:01C627",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0050FD",
+          "base": "Oblivion.esm:01C626",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0050FE",
+          "base": "Oblivion.esm:01C627",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:005105",
+          "base": "Oblivion.esm:01C624",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterbowl01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:005107",
+          "base": "Oblivion.esm:01C625",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterbowl02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:005109",
+          "base": "Oblivion.esm:01C620",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterknife01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00510C",
+          "base": "Oblivion.esm:01C620",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterknife01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:005114",
+          "base": "Oblivion.esm:01058D",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middletable04.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005117",
+          "base": "Oblivion.esm:024453",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlechest01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005119",
+          "base": "Oblivion.esm:037F81",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle03.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:00511A",
+          "base": "Oblivion.esm:0104C1",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtercup03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00511B",
+          "base": "Oblivion.esm:01C616",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtercup02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00511C",
+          "base": "Oblivion.esm:01C619",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtercup01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00511D",
+          "base": "Oblivion.esm:0104C0",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtercup04.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00511E",
+          "base": "Oblivion.esm:0104C0",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtercup04.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:00511F",
+          "base": "Oblivion.esm:024453",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlechest01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005122",
+          "base": "Oblivion.esm:023F6E",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/dungeons/misc/skull01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:005123",
+          "base": "Oblivion.esm:024795",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/candleskinny01fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005135",
+          "base": "Oblivion.esm:024A53",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/upperclass/uppercupboard01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00513F",
+          "base": "Oblivion.esm:00FDA4",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:005140",
+          "base": "Oblivion.esm:01C626",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:005141",
+          "base": "Oblivion.esm:037F7F",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle01.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:00516E",
+          "base": "Oblivion.esm:02ED06",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlesinglebed01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005172",
+          "base": "Oblivion.esm:02ECDE",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005173",
+          "base": "Oblivion.esm:02ECDE",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005174",
+          "base": "Oblivion.esm:02ECDE",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005175",
+          "base": "Oblivion.esm:02ECDE",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005176",
+          "base": "Oblivion.esm:02ECDE",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:005178",
+          "base": "Oblivion.esm:00003B",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/markerx.nif"
+          ],
+          "status": "model_available_not_imported_STAT"
+        },
+        {
+          "ref": "Oblivion.esm:00517A",
+          "base": "Oblivion.esm:02D0A5",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/bruma/brumaloaddoorupper01.nif"
+          ],
+          "status": "skipped: door outside filtered atlas"
+        },
+        {
+          "ref": "Oblivion.esm:00517B",
+          "base": "Oblivion.esm:04D4A2",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/bruma/brumadoorupperload01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:00519A",
+          "base": "Oblivion.esm:000034",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/markerxheading.nif"
+          ],
+          "status": "model_available_not_imported_STAT"
+        },
+        {
+          "ref": "Oblivion.esm:00519B",
+          "base": "Oblivion.esm:000034",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/markerxheading.nif"
+          ],
+          "status": "model_available_not_imported_STAT"
+        },
+        {
+          "ref": "Oblivion.esm:036273",
+          "base": "Oblivion.esm:035EC1",
+          "signature": "NPC_",
+          "model_paths": [
+            "meshes/characters/_male/skeletonbeast.nif"
+          ],
+          "status": "unsupported_npc"
+        },
+        {
+          "ref": "Oblivion.esm:0517B0",
+          "base": "Oblivion.esm:0517AF",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/architecture/bruma/brumafightersguildint.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521EA",
+          "base": "Oblivion.esm:0272E2",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521EB",
+          "base": "Oblivion.esm:0272E2",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521EC",
+          "base": "Oblivion.esm:024B71",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/chandelier03fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521ED",
+          "base": "Oblivion.esm:02E927",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/ironlamphanginglong01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521EE",
+          "base": "Oblivion.esm:02D206",
+          "signature": "LIGH",
+          "model_paths": [
+            "meshes/lights/ironlamphanginglong01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521EF",
+          "base": "Oblivion.esm:000CED",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/targetheavy01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521F0",
+          "base": "Oblivion.esm:0521F3",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/chaindoll02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521F1",
+          "base": "Oblivion.esm:0105EF",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/practicemat01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0521F2",
+          "base": "Oblivion.esm:049180",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/architecture/bruma/brudoorupperfull02.nif"
+          ],
+          "status": "skipped: door outside filtered atlas"
+        },
+        {
+          "ref": "Oblivion.esm:052214",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052215",
+          "base": "Oblivion.esm:024783",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/middlecandlestickfloor04off.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052216",
+          "base": "Oblivion.esm:02DD45",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/upperclass/upperchair04.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052217",
+          "base": "Oblivion.esm:02F1DA",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/upperclass/upperbench02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:052219",
+          "base": "Oblivion.esm:02ED35",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/upperclass/upperchair01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:05221A",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:05221B",
+          "base": "Oblivion.esm:000C4A",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:05221C",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:05221D",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:05221E",
+          "base": "Oblivion.esm:01C5E0",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middleshelf02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:065F20",
+          "base": "Oblivion.esm:000003",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/marker_north.nif"
+          ],
+          "status": "model_available_not_imported_STAT"
+        },
+        {
+          "ref": "Oblivion.esm:06740A",
+          "base": "Oblivion.esm:035EC2",
+          "signature": "NPC_",
+          "model_paths": [
+            "meshes/characters/_male/skeleton.nif"
+          ],
+          "status": "unsupported_npc"
+        },
+        {
+          "ref": "Oblivion.esm:06740B",
+          "base": "Oblivion.esm:000034",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/markerxheading.nif"
+          ],
+          "status": "model_available_not_imported_STAT"
+        },
+        {
+          "ref": "Oblivion.esm:067414",
+          "base": "Oblivion.esm:067407",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerclasscupboard01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:06E2DF",
+          "base": "Oblivion.esm:0947AC",
+          "signature": "NPC_",
+          "model_paths": [
+            "meshes/characters/_male/skeleton.nif"
+          ],
+          "status": "unsupported_npc"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FF3",
+          "base": "Oblivion.esm:01E7FD",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/dungeons/misc/blooddecal01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FF4",
+          "base": "Oblivion.esm:01E837",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/dungeons/misc/blooddecal02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FF5",
+          "base": "Oblivion.esm:02ECDE",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair03.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FF6",
+          "base": "Oblivion.esm:02319A",
+          "signature": "ARMO",
+          "model_paths": [
+            "meshes/armor/thief/m/cuirass.nif"
+          ],
+          "status": "model_available_not_imported_ARMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FF7",
+          "base": "Oblivion.esm:023199",
+          "signature": "ARMO",
+          "model_paths": [
+            "meshes/armor/thief/m/gauntlets.nif"
+          ],
+          "status": "model_available_not_imported_ARMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FF8",
+          "base": "Oblivion.esm:02319C",
+          "signature": "ARMO",
+          "model_paths": [
+            "meshes/armor/thief/helmet.nif"
+          ],
+          "status": "model_available_not_imported_ARMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FF9",
+          "base": "Oblivion.esm:000C0D",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/shortsword.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FFA",
+          "base": "Oblivion.esm:000C0D",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/shortsword.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FFB",
+          "base": "Oblivion.esm:000C0D",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/shortsword.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FFC",
+          "base": "Oblivion.esm:000D82",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/mace.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FFD",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FFE",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A1FFF",
+          "base": "Oblivion.esm:01C821",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/shieldbronze.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2000",
+          "base": "Oblivion.esm:000D45",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/targethay01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2001",
+          "base": "Oblivion.esm:0105F7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/practicepad01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2002",
+          "base": "Oblivion.esm:0105F7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/practicepad01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2003",
+          "base": "Oblivion.esm:0105F2",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/practicemat02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2004",
+          "base": "Oblivion.esm:01C821",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/shieldbronze.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2005",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2006",
+          "base": "Oblivion.esm:000C4A",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2007",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2008",
+          "base": "Oblivion.esm:01C821",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/shieldbronze.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2009",
+          "base": "Oblivion.esm:0105F7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/practicepad01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A200A",
+          "base": "Oblivion.esm:0105F7",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/practicepad01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A200B",
+          "base": "Oblivion.esm:0A20CB",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A200C",
+          "base": "Oblivion.esm:00FDA4",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A200D",
+          "base": "Oblivion.esm:00FDA4",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A200E",
+          "base": "Oblivion.esm:00FDA4",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A200F",
+          "base": "Oblivion.esm:00FDA4",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2010",
+          "base": "Oblivion.esm:01C61C",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtervase03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2011",
+          "base": "Oblivion.esm:01C61C",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtervase03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2012",
+          "base": "Oblivion.esm:022544",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlepitcherred02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2013",
+          "base": "Oblivion.esm:01C625",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterbowl02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2014",
+          "base": "Oblivion.esm:01C625",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterbowl02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2015",
+          "base": "Oblivion.esm:01C627",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2016",
+          "base": "Oblivion.esm:01C627",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2017",
+          "base": "Oblivion.esm:01C627",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2018",
+          "base": "Oblivion.esm:037F81",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle03.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A2019",
+          "base": "Oblivion.esm:037F7F",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/winebottle01.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A201A",
+          "base": "Oblivion.esm:02ECE4",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A201B",
+          "base": "Oblivion.esm:02F1AF",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlestool01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A201C",
+          "base": "Oblivion.esm:02F1AF",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlestool01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A201D",
+          "base": "Oblivion.esm:02F1AF",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlestool01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A201E",
+          "base": "Oblivion.esm:03CF79",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlestool01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A201F",
+          "base": "Oblivion.esm:01CA46",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped04.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2020",
+          "base": "Oblivion.esm:01CA41",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarrelholder01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2021",
+          "base": "Oblivion.esm:01CA46",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped04.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2022",
+          "base": "Oblivion.esm:01CA41",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarrelholder01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2023",
+          "base": "Oblivion.esm:01CA46",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped04.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2024",
+          "base": "Oblivion.esm:024462",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middledrawers02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2025",
+          "base": "Oblivion.esm:02445F",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2026",
+          "base": "Oblivion.esm:000C4A",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2027",
+          "base": "Oblivion.esm:000C4A",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2028",
+          "base": "Oblivion.esm:02445F",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2029",
+          "base": "Oblivion.esm:02445F",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlebarreltopped01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A202A",
+          "base": "Oblivion.esm:02ECE4",
+          "signature": "FURN",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlechair05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A202B",
+          "base": "Oblivion.esm:01C627",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A202C",
+          "base": "Oblivion.esm:01C627",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A202D",
+          "base": "Oblivion.esm:00FDA4",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A202E",
+          "base": "Oblivion.esm:00FDA4",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A202F",
+          "base": "Oblivion.esm:00FDA4",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2030",
+          "base": "Oblivion.esm:023D89",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/bread01.nif"
+          ],
+          "status": "imported_individual_item"
+        },
+        {
+          "ref": "Oblivion.esm:0A2031",
+          "base": "Oblivion.esm:023D89",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/bread01.nif"
+          ],
+          "status": "imported_individual_item"
+        },
+        {
+          "ref": "Oblivion.esm:0A2032",
+          "base": "Oblivion.esm:024D91",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerthatchbasket01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2033",
+          "base": "Oblivion.esm:024D92",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/lowerclass/lowerthatchbasket02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2034",
+          "base": "Oblivion.esm:033668",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/cheese01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A2035",
+          "base": "Oblivion.esm:033681",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/lettuce01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A2036",
+          "base": "Oblivion.esm:03369E",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/tomatoe01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A2037",
+          "base": "Oblivion.esm:03369E",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/tomatoe01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A2038",
+          "base": "Oblivion.esm:03368C",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/potato01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A2039",
+          "base": "Oblivion.esm:03368C",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/potato01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A203A",
+          "base": "Oblivion.esm:03368D",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/pumpkin01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A203B",
+          "base": "Oblivion.esm:0930AE",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/paintings/middlepaintingchorrolcath01a.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A203C",
+          "base": "Oblivion.esm:0930B2",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/middleclass/paintings/middlepaintingelvenruins01a.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A203D",
+          "base": "Oblivion.esm:0105F9",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middletable05.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A203E",
+          "base": "Oblivion.esm:025231",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/bow.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A203F",
+          "base": "Oblivion.esm:025231",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/bow.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A2040",
+          "base": "Oblivion.esm:025231",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/bow.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A2041",
+          "base": "Oblivion.esm:025231",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/iron/bow.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A2042",
+          "base": "Oblivion.esm:017829",
+          "signature": "AMMO",
+          "model_paths": [
+            "meshes/weapons/iron/arrow.nif"
+          ],
+          "status": "model_available_not_imported_AMMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A2043",
+          "base": "Oblivion.esm:017829",
+          "signature": "AMMO",
+          "model_paths": [
+            "meshes/weapons/iron/arrow.nif"
+          ],
+          "status": "model_available_not_imported_AMMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A2044",
+          "base": "Oblivion.esm:017829",
+          "signature": "AMMO",
+          "model_paths": [
+            "meshes/weapons/iron/arrow.nif"
+          ],
+          "status": "model_available_not_imported_AMMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A2045",
+          "base": "Oblivion.esm:017829",
+          "signature": "AMMO",
+          "model_paths": [
+            "meshes/weapons/iron/arrow.nif"
+          ],
+          "status": "model_available_not_imported_AMMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A2046",
+          "base": "Oblivion.esm:017829",
+          "signature": "AMMO",
+          "model_paths": [
+            "meshes/weapons/iron/arrow.nif"
+          ],
+          "status": "model_available_not_imported_AMMO"
+        },
+        {
+          "ref": "Oblivion.esm:0A2047",
+          "base": "Oblivion.esm:02444E",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecrate02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2048",
+          "base": "Oblivion.esm:02444D",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecrate01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2049",
+          "base": "Oblivion.esm:000C4A",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A204A",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A204B",
+          "base": "Oblivion.esm:000C4A",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A204C",
+          "base": "Oblivion.esm:000C4A",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A204D",
+          "base": "Oblivion.esm:024558",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo03.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A204E",
+          "base": "Oblivion.esm:02456A",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/quarto01.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2052",
+          "base": "Oblivion.esm:01C7C1",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/furniture/middleclass/middlebookshelf01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2053",
+          "base": "Oblivion.esm:023D61",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/inkwell01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2054",
+          "base": "Oblivion.esm:023D63",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/quill01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2055",
+          "base": "Oblivion.esm:02254D",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleplatered02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A2056",
+          "base": "Oblivion.esm:033668",
+          "signature": "INGR",
+          "model_paths": [
+            "meshes/clutter/cheese01.nif"
+          ],
+          "status": "model_available_not_imported_INGR"
+        },
+        {
+          "ref": "Oblivion.esm:0A2057",
+          "base": "Oblivion.esm:025220",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/silver/shortsword.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A2059",
+          "base": "Oblivion.esm:0229B9",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/steel/dagger.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A205A",
+          "base": "Oblivion.esm:0229B6",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/steel/battleaxe.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0A205B",
+          "base": "Oblivion.esm:024554",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo01.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A205C",
+          "base": "Oblivion.esm:024555",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo01.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A205D",
+          "base": "Oblivion.esm:024556",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo01.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A205E",
+          "base": "Oblivion.esm:024557",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo01.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A205F",
+          "base": "Oblivion.esm:024558",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo03.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2060",
+          "base": "Oblivion.esm:02455E",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo02.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2061",
+          "base": "Oblivion.esm:024562",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/octavo02.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2062",
+          "base": "Oblivion.esm:024563",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/quarto01.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2063",
+          "base": "Oblivion.esm:02456A",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/quarto01.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2064",
+          "base": "Oblivion.esm:02456C",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/quarto01.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2065",
+          "base": "Oblivion.esm:01F113",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/folio03.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2066",
+          "base": "Oblivion.esm:02319D",
+          "signature": "CLOT",
+          "model_paths": [
+            "meshes/clothes/upperclass/03/m/shirt.nif"
+          ],
+          "status": "model_available_not_imported_CLOT"
+        },
+        {
+          "ref": "Oblivion.esm:0A2067",
+          "base": "Oblivion.esm:01C888",
+          "signature": "CLOT",
+          "model_paths": [
+            "meshes/clothes/upperclass/02/m/shoes.nif"
+          ],
+          "status": "model_available_not_imported_CLOT"
+        },
+        {
+          "ref": "Oblivion.esm:0A2068",
+          "base": "Oblivion.esm:024A78",
+          "signature": "CONT",
+          "model_paths": [
+            "meshes/clutter/upperclass/upperchest02.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20CC",
+          "base": "Oblivion.esm:01DBF4",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/clutter/fightersguild/fguildbanner01.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20CD",
+          "base": "Oblivion.esm:00FDAC",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20CE",
+          "base": "Oblivion.esm:00FDA4",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20CF",
+          "base": "Oblivion.esm:00FD93",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20D0",
+          "base": "Oblivion.esm:01C61F",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterpitcher01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20D1",
+          "base": "Oblivion.esm:01C626",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20D2",
+          "base": "Oblivion.esm:01C627",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewterplate02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20D3",
+          "base": "Oblivion.esm:01C61A",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtervase01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20D4",
+          "base": "Oblivion.esm:01C61B",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtervase02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20D5",
+          "base": "Oblivion.esm:01C61C",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtervase03.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20D6",
+          "base": "Oblivion.esm:022538",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecupred01.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20D7",
+          "base": "Oblivion.esm:02253B",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middlecuptan02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20D8",
+          "base": "Oblivion.esm:02254D",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleplatered02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20D9",
+          "base": "Oblivion.esm:022555",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleurntan02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0A20DA",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A20DB",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A20DC",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20DD",
+          "base": "Oblivion.esm:02479F",
+          "signature": "STAT",
+          "model_paths": [
+            "meshes/lights/lampsconce02fake.nif"
+          ],
+          "status": "imported_legacy_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A20DE",
+          "base": "Oblivion.esm:005327",
+          "signature": "LIGH",
+          "model_paths": [],
+          "status": "no_indexed_nif_model"
+        },
+        {
+          "ref": "Oblivion.esm:0A2C76",
+          "base": "Oblivion.esm:06B5D4",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/scroll05.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2C96",
+          "base": "Oblivion.esm:06B5D9",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/scroll02.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A2C9D",
+          "base": "Oblivion.esm:06B5D5",
+          "signature": "BOOK",
+          "model_paths": [
+            "meshes/clutter/books/scroll06.nif"
+          ],
+          "status": "model_available_not_imported_BOOK"
+        },
+        {
+          "ref": "Oblivion.esm:0A3837",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A5AE1",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A6C46",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A6C47",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A6C49",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A6D96",
+          "base": "Oblivion.esm:0B1201",
+          "signature": "ALCH",
+          "model_paths": [
+            "meshes/clutter/meadbottle.nif"
+          ],
+          "status": "model_available_not_imported_ALCH"
+        },
+        {
+          "ref": "Oblivion.esm:0A6D9F",
+          "base": "Oblivion.esm:00FDA4",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/middleclass/middleclasspewtermug02.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0C5617",
+          "base": "Oblivion.esm:0A914F",
+          "signature": "DOOR",
+          "model_paths": [
+            "meshes/clutter/upperclass/upperclassdisplaycasered01.nif"
+          ],
+          "status": "skipped: door outside filtered atlas"
+        },
+        {
+          "ref": "Oblivion.esm:0C5618",
+          "base": "Oblivion.esm:0C561E",
+          "signature": "ARMO",
+          "model_paths": [
+            "meshes/armor/ebony/shield.nif"
+          ],
+          "status": "model_available_not_imported_ARMO"
+        },
+        {
+          "ref": "Oblivion.esm:0C5619",
+          "base": "Oblivion.esm:0C561F",
+          "signature": "WEAP",
+          "model_paths": [
+            "meshes/weapons/ebony/mace.nif"
+          ],
+          "status": "model_available_not_imported_WEAP"
+        },
+        {
+          "ref": "Oblivion.esm:0C561A",
+          "base": "Oblivion.esm:0C5615",
+          "signature": "ARMO",
+          "model_paths": [
+            "meshes/armor/ebony/m/gauntlets.nif"
+          ],
+          "status": "model_available_not_imported_ARMO"
+        },
+        {
+          "ref": "Oblivion.esm:0C561B",
+          "base": "Oblivion.esm:038B9C",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/gems/topaz.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0C561C",
+          "base": "Oblivion.esm:038BA2",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/gems/sapphire.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        },
+        {
+          "ref": "Oblivion.esm:0C561D",
+          "base": "Oblivion.esm:038BA9",
+          "signature": "MISC",
+          "model_paths": [
+            "meshes/clutter/gems/diamondflawless.nif"
+          ],
+          "status": "model_available_not_imported_MISC"
+        }
+      ]
+    }
+  ]
+}

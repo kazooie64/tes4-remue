@@ -1,0 +1,229 @@
+{
+  "executable_sha256": "be9c8f1bbeb3cb300f31816e9f502af994900063bff3c27d671e806a7418d314",
+  "earned_slots": [
+    "b776109f20275f1663d297fdf435dc4efad94a67082996f33d5f8f07421d2156",
+    "a53c4c1bf682f1082d5ee6d3ef8c3582ed6e0e400416bfc734a2f0d80665e763"
+  ],
+  "final_slots": [
+    "b776109f20275f1663d297fdf435dc4efad94a67082996f33d5f8f07421d2156",
+    "06e1fa221ab13e7b204490628b973ebfde4ff1ab3538c6cf01ba070440b63db1"
+  ],
+  "pids": [
+    22464,
+    31492
+  ],
+  "phase_digests": [
+    "3e3adf9f457055fd59e72e2abf5bc63af8c6b26c8530e3492f93b790339bb2e6",
+    "bef1fb67eea4c4ee1bd6fa12b86addb50bef76153054656d533496a41ddd422d"
+  ],
+  "saved_and_loaded_fields": [
+    "format_version",
+    "player_cell",
+    "player_transform",
+    "level",
+    "skill_schema_version",
+    "training_state_schema_version",
+    "player_gold",
+    "training_level",
+    "training_lessons_used_this_level",
+    "progression_state_schema_version",
+    "leveling_experience_pool",
+    "legacy_pending_level_awards",
+    "level_up_pending",
+    "rest_level_up_open",
+    "se38_stage",
+    "se38_complete",
+    "museum_contributions",
+    "museum_target",
+    "game_weekday",
+    "game_minute_of_day",
+    "game_clock_remainder_seconds",
+    "schedule_reevaluation_count",
+    "attributes",
+    "level_up_allocations",
+    "quest_stages",
+    "museum_items",
+    "skills",
+    "inventory",
+    "npcs",
+    "collected_refs",
+    "se38_done",
+    "se38_journal",
+    "se38_journal_keys"
+  ],
+  "complete_b_equal": true,
+  "live_pose_and_control_rotation_passed": true,
+  "raw_slots": [
+    {
+      "file": "C:\\Dev\\gp-qual-sol06\\profile\\Saved\\SaveGames\\OblivionParitySlot1.sav",
+      "sha256": "b776109f20275f1663d297fdf435dc4efad94a67082996f33d5f8f07421d2156",
+      "cell": "Atlas:Oblivion.esm:02C170",
+      "pose": {
+        "Rotation": [
+          -0.31253511909691895,
+          0.17519639875171678,
+          0.8143841251459358,
+          0.45651562723064854
+        ],
+        "Translation": [
+          -524.7863545138622,
+          603.6653113393326,
+          56.36866440690146
+        ]
+      },
+      "skills": {
+        "armorer": 31,
+        "athletics": 18,
+        "blade": 35,
+        "block": 34,
+        "blunt": 22,
+        "hand_to_hand": 15,
+        "heavy_armor": 43,
+        "alchemy": 7,
+        "alteration": 26,
+        "conjuration": 5,
+        "destruction": 28,
+        "illusion": 5,
+        "mysticism": 5,
+        "restoration": 17,
+        "acrobatics": 20,
+        "light_armor": 14,
+        "marksman": 12,
+        "mercantile": 15,
+        "security": 10,
+        "sneak": 12,
+        "speechcraft": 36
+      },
+      "attributes": {
+        "Strength": 55,
+        "Intelligence": 40,
+        "Willpower": 40,
+        "Agility": 30,
+        "Speed": 30,
+        "Endurance": 55,
+        "Personality": 50,
+        "Luck": 50
+      },
+      "level": 1,
+      "xp": 5101.74169921875,
+      "pending": true,
+      "gold": 3,
+      "lessons": 1,
+      "learned": [],
+      "inventory": [],
+      "removed": [],
+      "actors": [],
+      "stage": 0,
+      "done": [],
+      "journal": []
+    },
+    {
+      "file": "C:\\Dev\\gp-qual-sol06\\profile\\Saved\\SaveGames\\OblivionParitySlot2.sav",
+      "sha256": "06e1fa221ab13e7b204490628b973ebfde4ff1ab3538c6cf01ba070440b63db1",
+      "cell": "Atlas:Oblivion.esm:0308D3",
+      "pose": {
+        "Rotation": [
+          0.3492247870486653,
+          0.29738008386976506,
+          -0.6765425061670278,
+          0.5761053472913291
+        ],
+        "Translation": [
+          91.52001898913481,
+          -1115.2839178358754,
+          333.25764371871946
+        ]
+      },
+      "skills": {
+        "armorer": 31,
+        "athletics": 18,
+        "blade": 35,
+        "block": 34,
+        "blunt": 22,
+        "hand_to_hand": 15,
+        "heavy_armor": 43,
+        "alchemy": 7,
+        "alteration": 26,
+        "conjuration": 5,
+        "destruction": 28,
+        "illusion": 5,
+        "mysticism": 5,
+        "restoration": 17,
+        "acrobatics": 20,
+        "light_armor": 14,
+        "marksman": 12,
+        "mercantile": 15,
+        "security": 10,
+        "sneak": 12,
+        "speechcraft": 36
+      },
+      "attributes": {
+        "Strength": 59,
+        "Intelligence": 44,
+        "Willpower": 40,
+        "Agility": 30,
+        "Speed": 30,
+        "Endurance": 59,
+        "Personality": 50,
+        "Luck": 50
+      },
+      "level": 2,
+      "xp": 3101.74169921875,
+      "pending": true,
+      "gold": 3,
+      "lessons": 0,
+      "learned": [],
+      "inventory": [
+        {
+          "RefKey": "Oblivion.esm:03FEA3",
+          "BaseKey": "Oblivion.esm:07588E",
+          "OwnerKey": "",
+          "DisplayName": "Orange"
+        }
+      ],
+      "removed": [
+        "Oblivion.esm:03FEA3"
+      ],
+      "actors": [
+        {
+          "RefKey": "Oblivion.esm:00BC82",
+          "BaseKey": "Oblivion.esm:00A27B",
+          "Cell": "Oblivion.esm:0308D3",
+          "Transform": {
+            "Rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "Translation": [
+              83.91922359466552,
+              -1162.377596282959,
+              241.1211789226532
+            ],
+            "Scale3D": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Health": 86.0,
+          "bDead": {
+            "serialized_bool_flag": 0,
+            "payload_bytes": 0
+          },
+          "ActivePackageKey": ""
+        }
+      ],
+      "stage": 10,
+      "done": [
+        10
+      ],
+      "journal": [
+        "Una Armina, the proprietor of the Museum of Oddities in Crucible, told me that she is always looking for new exhibits for her museum. If I find anything \"odd,\" I should bring it to her."
+      ]
+    }
+  ],
+  "journal_source_sha256": "ede87675f37f21e24d2135cb69f5450ad9abc7b1286726f95258336e2375214f",
+  "passed": true
+}

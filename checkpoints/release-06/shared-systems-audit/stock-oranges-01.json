@@ -1,0 +1,110 @@
+[
+  {
+    "file": "SolOrangeBefore29 55, Playing Time 12.41.07 - Ragnarock - LOC_FN_ICWaterfrontTheBloatedFloat, Level 1.sav",
+    "sha256": "d1a4c1c430bfc2a7be46f4b57d4fc524b12f8a585d1160216ce61048797fe0ee",
+    "cell": "LOC_FN_ICWaterfrontTheBloatedFloat",
+    "refs": {
+      "0003FEA3": {
+        "flags": "00000004",
+        "bytes": 28,
+        "payload_sha256": "7080fa5e6f83f125fca2831a01f63c8485148afb28927861ded82e87656fa018"
+      },
+      "0003FEB4": {
+        "flags": "00000004",
+        "bytes": 28,
+        "payload_sha256": "48e2813e6f8097547066acfcc92dac8aa24eedba5255f4a0160389689b4bf74d"
+      }
+    },
+    "base_count": 0,
+    "stack_delta": [],
+    "count": 0
+  },
+  {
+    "file": "SolOrangeBoth29 58, Playing Time 12.44.54 - Ragnarock - LOC_FN_ICWaterfrontTheBloatedFloat, Level 1.sav",
+    "sha256": "58005b0dbf6f3d3164dea9e4f3ed74a5b52688b5174130daa7c69162fe701a49",
+    "cell": "LOC_FN_ICWaterfrontTheBloatedFloat",
+    "refs": {
+      "0003FEA3": {
+        "flags": "40000005",
+        "bytes": 32,
+        "payload_sha256": "a011b4078131b7b4b69253548ef2f75b90a0d7fc2dae692e091f5b31a75e8038"
+      },
+      "0003FEB4": {
+        "flags": "40000005",
+        "bytes": 32,
+        "payload_sha256": "6c55274451b5ec7a921ada5b8ed1581c31cf36de7a86f4c25fb45b3ec1feaec6"
+      }
+    },
+    "base_count": 0,
+    "stack_delta": [
+      2
+    ],
+    "count": 2
+  },
+  {
+    "file": "SolOrangeBothReload29 59, Playing Time 12.45.33 - Ragnarock - LOC_FN_ICWaterfrontTheBloatedFloat, Level 1.sav",
+    "sha256": "40fa9eb98f3eed915d4f131456f7382d83e7c324230c3916f32c8c9443478ccb",
+    "cell": "LOC_FN_ICWaterfrontTheBloatedFloat",
+    "refs": {
+      "0003FEA3": {
+        "flags": "40000005",
+        "bytes": 32,
+        "payload_sha256": "a011b4078131b7b4b69253548ef2f75b90a0d7fc2dae692e091f5b31a75e8038"
+      },
+      "0003FEB4": {
+        "flags": "40000005",
+        "bytes": 32,
+        "payload_sha256": "86fb0d2fb3f8a5c8275ce1d43262d239ce2452c27e40fe84293751cee4238845"
+      }
+    },
+    "base_count": 0,
+    "stack_delta": [
+      2
+    ],
+    "count": 2
+  },
+  {
+    "file": "SolOrangeOne29 56, Playing Time 12.41.39 - Ragnarock - LOC_FN_ICWaterfrontTheBloatedFloat, Level 1.sav",
+    "sha256": "e88c58f3650128369363f52fe8927d42bc023ebee1ae2e9dde5d7c60cb4c91c0",
+    "cell": "LOC_FN_ICWaterfrontTheBloatedFloat",
+    "refs": {
+      "0003FEA3": {
+        "flags": "40000005",
+        "bytes": 32,
+        "payload_sha256": "3dcacd2bd02bd94040b0c879fc827d49dd4cbde8485846809907b3fad3776b4b"
+      },
+      "0003FEB4": {
+        "flags": "00000004",
+        "bytes": 28,
+        "payload_sha256": "48e2813e6f8097547066acfcc92dac8aa24eedba5255f4a0160389689b4bf74d"
+      }
+    },
+    "base_count": 0,
+    "stack_delta": [
+      1
+    ],
+    "count": 1
+  },
+  {
+    "file": "SolOrangeReentry29 57, Playing Time 12.43.10 - Ragnarock - LOC_FN_ICWaterfrontTheBloatedFloat, Level 1.sav",
+    "sha256": "6a9922d6dbdf7758c879614a7877a925b2b0f2a82016b75c747704050a7a77a9",
+    "cell": "LOC_FN_ICWaterfrontTheBloatedFloat",
+    "refs": {
+      "0003FEA3": {
+        "flags": "40000005",
+        "bytes": 32,
+        "payload_sha256": "3dcacd2bd02bd94040b0c879fc827d49dd4cbde8485846809907b3fad3776b4b"
+      },
+      "0003FEB4": {
+        "flags": "00000004",
+        "bytes": 28,
+        "payload_sha256": "5c8376ca6dac35dd784e02c2f10b90245ff2b6b8bcac7837016e2575a23d0a01"
+      }
+    },
+    "base_count": 0,
+    "stack_delta": [
+      1
+    ],
+    "count": 1
+  }
+]
